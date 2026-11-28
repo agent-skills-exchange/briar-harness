@@ -17,6 +17,29 @@ Retain third-party licences/notices; do not relicense upstream work by assertion
 
 ## Independent skills
 
+Briar comprises both public and private skills and related information. The
+public collection is part of Briar's harness, not a replacement for the private
+collection. Both must be usable together, with source identity, task-scoped
+loading and existing authority boundaries preserved. This is a product
+requirement, not proof that every host currently supports multiple collections.
+
+Gradually promote appropriate reusable skills into independent public packages.
+Keep personal information, private operational history, credentials, deployment
+settings, private audio and voice-cloning references outside public packages.
+Review rights, dependencies, tests and callers before promotion. Preserve a
+recoverable source and verify replacement use before retiring private code;
+do not bulk-publish or delete the private library. Publication and live
+deployment retain their separate authority and review gates.
+
+Local speech generation belongs in the independent public
+[`phonon-voice`](https://github.com/agent-skills-exchange/phonon-voice) package,
+not inside private Briar operations. The selected ordinary voice recipe is
+Moonshine Voice 0.1.6, Phonon stock Bryony, `en-gb`, temperature 0.3. Host paths,
+addresses, credentials and site default routing remain private configuration.
+An explicit request for a personal cloned voice is separate, never an implicit
+fallback. Listener acceptance of short and long samples is not proof of a
+released package, completed migration or installed default discovery.
+
 Every skill is a standard [Agent Skills](https://agentskills.io/specification)
 package in its own repository, or an immutable reference to an external one.
 It must be usable without the Briar runtime unless its function actually needs
