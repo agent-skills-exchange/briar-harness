@@ -8,6 +8,28 @@ stack, LXC, Telegram or a particular model provider.
 This is a local development candidate for Agent Skills Exchange, not a published
 release or a deployed replacement for an existing harness.
 
+## Skills
+
+Briar uses public and private skills together. Reusable skills are gradually
+published as independent packages; personal information, credentials, deployment
+settings and private voice references stay private. Skills remain optional and
+task-scoped, not an always-loaded extension of the core.
+
+| Public skill | Purpose | Current state |
+| --- | --- | --- |
+| [Phonon voice](https://github.com/agent-skills-exchange/phonon-voice/tree/development/phonon-voice) | Local speech generation through Moonshine Voice; stock British Bryony voice, temperature 0.3. | Short/long listening tests and laptop generation passed. Development source published; release and automatic default installation pending. |
+| [Home Assistant status light](https://github.com/agent-skills-exchange/home-assistant-status-light) | Bounded task-status signals on a configured RGB light. | Public standalone source. Requires authorised site configuration and commissioning. |
+
+Existing upstream skills stay upstream, with pinned intake records here:
+
+| Upstream skill | Purpose | Briar intake state |
+| --- | --- | --- |
+| [Cloudflare security audit](integrations/cloudflare-security-audit/README.md) | Security-audit guidance and optional audit tooling. | Inspection findings block activation; the metadata-only guidance profile is not full-audit acceptance. |
+| [Game/app playtesting](integrations/game-playtesting/README.md) | Structured app/game testing. | Pinned intake candidate; not activated by this harness. Upstream CI is not host/runtime acceptance. |
+
+Published source, passing tests and installed default routing are separate
+states. Loading a public or private skill never grants permission to execute it.
+
 ## Start without installing anything
 
 Python 3.12 or newer is required. From this checkout:
