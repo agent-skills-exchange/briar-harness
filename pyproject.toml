@@ -11,6 +11,12 @@ license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/agent-skills-exchange/briar-harness"
+Repository = "https://github.com/agent-skills-exchange/briar-harness"
+Issues = "https://github.com/agent-skills-exchange/briar-harness/issues"
+Skills = "https://github.com/agent-skills-exchange"
+
 [project.optional-dependencies]
 skill-validation = ["jsonschema==4.19.2"]
 

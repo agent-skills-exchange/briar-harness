@@ -3,7 +3,7 @@ name: Core tests
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, docs/public-private-voice-20261128]
 
 permissions:
   contents: read

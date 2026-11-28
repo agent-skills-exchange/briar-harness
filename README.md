@@ -5,7 +5,7 @@ A small starting point for selecting and inspecting independent
 own repositories or stay upstream; they do not need Briar's communications
 stack, LXC, Telegram or a particular model provider.
 
-This is a local development candidate for Agent Skills Exchange, not a published
+This is an early development candidate for Agent Skills Exchange, not a published
 release or a deployed replacement for an existing harness.
 
 ## Skills
@@ -17,7 +17,7 @@ task-scoped, not an always-loaded extension of the core.
 
 | Public skill | Purpose | Current state |
 | --- | --- | --- |
-| [Phonon voice](https://github.com/agent-skills-exchange/phonon-voice/tree/development/phonon-voice) | Local speech generation through Moonshine Voice; stock British Bryony voice, temperature 0.3. | Short/long listening tests and laptop generation passed. Development source published; release and automatic default installation pending. |
+| [Phonon voice](https://github.com/agent-skills-exchange/phonon-voice) | Local speech generation through Moonshine Voice; stock British Bryony voice, temperature 0.3. | Short/long listening tests and laptop generation passed. Development source published; release and automatic default installation pending. |
 | [Home Assistant status light](https://github.com/agent-skills-exchange/home-assistant-status-light) | Bounded task-status signals on a configured RGB light. | Public standalone source. Requires authorised site configuration and commissioning. |
 
 Existing upstream skills stay upstream, with pinned intake records here:
@@ -104,6 +104,10 @@ versions and checks deployment drift without applying changes. See
 of an executed rollback or permission to migrate the live harness.
 
 ## Licence
+
+Original contributions use **GPL-3.0-or-later**. The complete text is in
+[LICENSE](LICENSE); [licensing notes](LICENSING.md) distinguish our work from
+upstream skills, optional tools and separately downloaded model assets.
 
 Original work is GPL-3.0-or-later; see [LICENSE](LICENSE). Upstream material
 keeps its own licence and notices. Cloudflare's pinned package includes its
