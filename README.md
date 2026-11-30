@@ -19,6 +19,7 @@ task-scoped, not an always-loaded extension of the core.
 | --- | --- | --- |
 | [Phonon voice](https://github.com/agent-skills-exchange/phonon-voice) | Local speech generation through Moonshine Voice; stock British Bryony voice, temperature 0.3. | Short/long listening tests and laptop generation passed. Development source published; release and automatic default installation pending. |
 | [Home Assistant status light](https://github.com/agent-skills-exchange/home-assistant-status-light) | Bounded task-status signals on a configured RGB light. | Public standalone source. Requires authorised site configuration and commissioning. |
+| [Home Assistant presence](https://github.com/agent-skills-exchange/home-assistant-presence) | Private-by-default phone/local presence evaluation and communication route proposals; optional Telegram notices. | Public standalone source; 66 synthetic tests and package CI pass. Private HA/Telegram commissioning is separate; no automatic activation. |
 
 Existing upstream skills stay upstream, with pinned intake records here:
 
