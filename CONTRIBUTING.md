@@ -5,7 +5,10 @@ deployment. Read [the product contract](docs/PRODUCT-REQUIREMENTS.md).
 
 ## Skills
 
-Each skill belongs in its own repository or remains upstream. Conform to the
+Each skill has one canonical source or remains at a pinned upstream revision.
+Related skills may share a themed repository while staying independently
+installable and loadable. Do not copy upstream skill implementations; record
+reviewed immutable commits, subpaths, content digests and licences. Conform to the
 [Agent Skills specification](https://agentskills.io/specification); Briar is
 not an implicit dependency. Use standard SKILL.md frontmatter and progressive
 disclosure. Reference the structured companion dependency declaration with:
@@ -33,6 +36,13 @@ of isolated exact package bytes before activation. Retain findings and package,
 scanner and policy identities. Missing/failed/incomplete checks and unresolved
 blocking findings deny activation. Do not generate suppressions to clear a
 failure. No LLM enrichment or running Briar service is required.
+
+Include and push all required first-party scripts, references, templates,
+schemas, assets and relevant tests. Declare complete dependencies and verify
+clean-checkout recovery without author-specific paths or caches. Keep private
+configuration and credentials in separately recoverable private custody, never
+public source. Validate a published replacement before retiring its private
+implementation; preserve host policy and update callers without maintained forks.
 
 ## Code and tests
 

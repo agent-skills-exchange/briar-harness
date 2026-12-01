@@ -17,6 +17,7 @@ task-scoped, not an always-loaded extension of the core.
 
 | Public skill | Purpose | Current state |
 | --- | --- | --- |
+| [Working practices](https://github.com/agent-skills-exchange/agent-working-practices) | Five independently loadable skills for uncertainty, delivery planning, waste reduction, readiness checks and risk presentation, maintained as one collection. | Public development source with references, dependency declaration and packaging tests. Private-policy preservation, review and installed migration remain separate. |
 | [Phonon voice](https://github.com/agent-skills-exchange/phonon-voice) | Local speech generation through Moonshine Voice; stock British Bryony voice, temperature 0.3. | Short/long listening tests and laptop generation passed. Development source published; release and automatic default installation pending. |
 | [Home Assistant status light](https://github.com/agent-skills-exchange/home-assistant-status-light) | Bounded task-status signals on a configured RGB light. | Public standalone source. Requires authorised site configuration and commissioning. |
 | [Home Assistant presence](https://github.com/agent-skills-exchange/home-assistant-presence) | Private-by-default phone/local presence evaluation and communication route proposals; optional Telegram notices. | Public standalone source; 66 synthetic tests and package CI pass. Private HA/Telegram commissioning is separate; no automatic activation. |
