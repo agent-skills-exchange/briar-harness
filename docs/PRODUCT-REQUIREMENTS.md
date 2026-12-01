@@ -46,7 +46,12 @@ Related skills may share a themed repository when their dependencies,
 maintenance and releases belong together. Keep each independently loadable in
 its own directory; sharing a repository must not load all siblings or make the
 collection part of the always-loaded core. The working-practices collection is
-one such block, not five separately maintained repositories.
+one such block, not a separately maintained repository per member. TWP is its
+thin navigation map; Kaizen and Hansei share the working-patterns owner. Respect
+for People, Kyosei and explicitly invoked karma feedback belong in the same
+collection. Feedback is not authority, reputation scoring or an automatic
+reflection job. Keep its complete helper/tests in source and its private ledger
+in separately recoverable private custody, never the public package.
 It must be usable without the Briar runtime unless its function actually needs
 that runtime. Neither LXC, Telegram, one model provider nor one editor is an
 implicit dependency. No special hosted registry or running Briar service is
