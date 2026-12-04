@@ -18,6 +18,22 @@ versioned CLI archive before extraction, and separates account/project setup
 from secure credential entry. Report missing prerequisites before proposing a
 run. A loaded skill is not evidence that the CLI or account has been set up.
 
+## Automate requested installation
+
+When the user asks for installation, carry out the approved setup steps in
+[setup.md](setup.md), rather than making them copy commands as the default.
+Check installed software and existing authorization first. Use the host's
+existing approval mechanism only for uncovered installation scope; do not
+repeat approval for covered steps or import another host's personal policy.
+
+Install the pinned CLI in its versioned user directory. Add a firmware target
+only when the requested example needs it and that toolchain change is covered.
+Missing service credentials do not block these local prerequisites. Verify
+archive/installed-file integrity, CLI help/version and any requested target;
+record what actually passed. Keep account login, secret provisioning and a
+simulation submission separate from installation. Do not silently upgrade an
+existing installation, change PATH globally, register MCP or start a daemon.
+
 ## Before a run
 
 1. Identify the requested board, exact ELF, test suite, expected assertion and

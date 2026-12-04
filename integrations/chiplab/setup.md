@@ -4,6 +4,14 @@ Read this only when setting up ChipLab. Execute setup only when requested and
 authorized, not automatically on skill load. This guide targets Ubuntu 24.04
 x86_64. Other hosts need their own reviewed installation procedure.
 
+An agent should perform these steps when the user requests installation and
+the host's applicable authorization covers them. The terminal commands below
+are the reproducible procedure, not a requirement for the human to do routine
+installation work. Reuse valid scope; request a single bounded amendment only
+for genuinely uncovered local software/toolchain changes. Do not make absent
+account credentials a reason to postpone local prerequisites, and do not infer
+permission for account or credential operations from installation permission.
+
 ## What to install
 
 For the client, use the pinned **ChipLab CLI 0.1.1** prebuilt Linux x86_64

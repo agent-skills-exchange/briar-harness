@@ -88,6 +88,12 @@ class ChiplabSkillTests(unittest.TestCase):
         self.assertNotIn("[mcp_servers.chiplab]", setup)
         self.assertNotIn("/latest/", setup)
 
+    def test_requested_installation_is_automated_but_does_not_authorize_service_use(self):
+        self.assertIn("When the user asks for installation, carry out the approved setup steps", self.skill)
+        self.assertIn("Missing service credentials do not block", self.skill)
+        self.assertIn("simulation submission separate from installation", self.skill)
+        self.assertIn("do not infer\npermission for account or credential operations", (PACKAGE / "setup.md").read_text())
+
 
 if __name__ == "__main__":
     unittest.main()
