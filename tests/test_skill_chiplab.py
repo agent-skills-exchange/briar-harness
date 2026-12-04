@@ -77,6 +77,7 @@ class ChiplabSkillTests(unittest.TestCase):
         lock = json.loads((PACKAGE / "upstream.lock.json").read_text())
         self.assertIn(lock["archive"]["url"], setup)
         self.assertIn(lock["archive"]["sha256"], setup)
+        self.assertIn("cli-setup", self.manifest["lockfiles"][0]["applies_to"])
         self.assertLess(setup.index("sha256sum --check"), setup.index("tar --extract"))
         self.assertLess(setup.index("tar --extract"), setup.index("install -m 0755"))
         self.assertIn("--proto-redir '=https'", setup)

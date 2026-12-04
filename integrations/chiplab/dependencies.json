@@ -112,7 +112,7 @@
       "path": "upstream.lock.json",
       "sha256": "f10ccaa54e8cfa2dc6bad72c2fa292bb1773e49cfdea7d74926ef49b95e1b81f",
       "format": "Pinned upstream release archive and immutable source/Cargo.lock references; no vendored runtime",
-      "applies_to": ["cli-run"]
+      "applies_to": ["cli-setup", "cli-run"]
     }
   ]
 }
