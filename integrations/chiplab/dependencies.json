@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "features": ["guidance", "cli-run"],
+  "features": ["guidance", "cli-setup", "cli-run"],
   "platforms": [
     {
       "id": "instruction-only",
@@ -17,12 +17,26 @@
       "distribution": "ubuntu",
       "version": {"scheme": "exact", "constraint": "24.04"},
       "architectures": ["x86_64"],
-      "applies_to": ["cli-run"],
+      "applies_to": ["cli-setup", "cli-run"],
       "support": {"status": "declared", "evidence": []}
     }
   ],
   "hosts": [],
   "software": [
+    {
+      "id": "ubuntu-setup-tools",
+      "kind": "os-package",
+      "version": {"scheme": "system", "constraint": "Ubuntu 24.04 supported distribution packages"},
+      "required": true,
+      "applies_to": ["cli-setup"],
+      "platforms": ["ubuntu-cli"],
+      "installation": {
+        "method": "system-package",
+        "package": "bash ca-certificates curl tar coreutils; operator-managed distribution dependency closure",
+        "source": "https://packages.ubuntu.com/noble/",
+        "instructions": "setup.md"
+      }
+    },
     {
       "id": "chiplab-cli",
       "kind": "tool",
@@ -34,7 +48,7 @@
         "method": "preinstalled",
         "package": "chiplab-cli-x86_64-unknown-linux-musl; archive and source lock in upstream.lock.json",
         "source": "https://github.com/veecle/chiplab-cli/releases/download/v0.1.1/chiplab-cli-x86_64-unknown-linux-musl.tar.gz",
-        "instructions": "reference.md"
+        "instructions": "setup.md"
       }
     },
     {
@@ -55,6 +69,20 @@
   "skills": [],
   "network": [
     {
+      "id": "cli-release-download",
+      "destination": "https://github.com",
+      "purpose": "Explicitly requested acquisition of the pinned release archive before local installation; redirects to the vendor release-asset CDN.",
+      "required": true,
+      "applies_to": ["cli-setup"]
+    },
+    {
+      "id": "cli-release-assets",
+      "destination": "https://release-assets.githubusercontent.com",
+      "purpose": "HTTPS release-archive redirect destination; verify the pinned archive digest before extraction or execution.",
+      "required": true,
+      "applies_to": ["cli-setup"]
+    },
+    {
       "id": "chiplab-api",
       "destination": "https://chiplab.veecle.ai",
       "purpose": "Upload authorized firmware/test inputs, submit one simulation, await its result and download its artifacts.",
@@ -74,7 +102,7 @@
       "id": "chiplab-token",
       "purpose": "Authenticate the short-lived CLI to the intended Veecle account/project using process-scoped CHIPLAB_TOKEN injection.",
       "permissions": ["Only the authorized project's firmware/test submission and result retrieval; token possession does not grant task authority."],
-      "provisioning": "reference.md",
+      "provisioning": "setup.md",
       "required": true,
       "applies_to": ["cli-run"]
     }
@@ -84,7 +112,7 @@
       "path": "upstream.lock.json",
       "sha256": "f10ccaa54e8cfa2dc6bad72c2fa292bb1773e49cfdea7d74926ef49b95e1b81f",
       "format": "Pinned upstream release archive and immutable source/Cargo.lock references; no vendored runtime",
-      "applies_to": ["cli-run"]
+      "applies_to": ["cli-setup", "cli-run"]
     }
   ]
 }

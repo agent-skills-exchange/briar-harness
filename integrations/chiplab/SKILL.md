@@ -13,6 +13,11 @@ Use only for an explicitly requested ChipLab simulation or setup task. Read
 the whole vendor catalogue. No Briar service or permanent MCP connection is
 required. Loading this skill does not install software or authorize uploads.
 
+For first use, read [setup.md](setup.md): it names the packages, verifies the
+versioned CLI archive before extraction, and separates account/project setup
+from secure credential entry. Report missing prerequisites before proposing a
+run. A loaded skill is not evidence that the CLI or account has been set up.
+
 ## Before a run
 
 1. Identify the requested board, exact ELF, test suite, expected assertion and
