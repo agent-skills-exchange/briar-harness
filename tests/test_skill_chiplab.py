@@ -25,11 +25,11 @@ class ChiplabSkillTests(unittest.TestCase):
         self.assertTrue(self.skill.startswith("---\nname: chiplab\n"))
         self.assertIn("license: GPL-3.0-or-later\n", self.skill)
         self.assertIn("agent-skills-exchange-dependencies: dependencies.json", self.skill)
-        self.assertEqual(self.manifest["features"], ["guidance", "cli-run"])
+        self.assertEqual(self.manifest["features"], ["guidance", "cli-setup", "cli-run"])
         self.assertEqual(self.manifest["skills"], [])
         self.assertEqual(self.manifest["hosts"], [])
         for field in ["software", "network", "credentials", "lockfiles"]:
-            self.assertTrue(all(item["applies_to"] == ["cli-run"]
+            self.assertTrue(all("guidance" not in item["applies_to"]
                                 for item in self.manifest[field]))
         self.assertTrue(all(item["support"]["status"] == "declared"
                             for item in self.manifest["platforms"]))
@@ -40,7 +40,8 @@ class ChiplabSkillTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(data).hexdigest(), record["sha256"])
         lock = json.loads(data)
         self.assertRegex(lock["commit"], r"^[0-9a-f]{40}$")
-        self.assertEqual(lock["version"], self.manifest["software"][0]["version"]["constraint"])
+        client = next(item for item in self.manifest["software"] if item["id"] == "chiplab-cli")
+        self.assertEqual(lock["version"], client["version"]["constraint"])
         self.assertIn("/download/" + lock["tag"] + "/", lock["archive"]["url"])
         self.assertRegex(lock["archive"]["sha256"], r"^[0-9a-f]{64}$")
         self.assertIn("Cargo.lock", [item["path"] for item in lock["source_files"]])
@@ -49,7 +50,7 @@ class ChiplabSkillTests(unittest.TestCase):
             self.assertRegex(item["sha256"], r"^[0-9a-f]{64}$")
 
     def test_all_package_local_references_are_recoverable(self):
-        for name in ["SKILL.md", "README.md", "reference.md"]:
+        for name in ["SKILL.md", "README.md", "reference.md", "setup.md"]:
             for link in re.findall(r"\]\(([^)]+)\)", (PACKAGE / name).read_text()):
                 if not link.startswith("https://"):
                     self.assertTrue((PACKAGE / link).is_file(), link)
@@ -70,6 +71,21 @@ class ChiplabSkillTests(unittest.TestCase):
         self.assertNotIn("[mcp_servers.chiplab]", self.skill + self.reference)
         self.assertFalse(any(PACKAGE.rglob("*.py")))
         self.assertFalse(any(PACKAGE.rglob("*.sh")))
+
+    def test_setup_uses_the_locked_download_and_no_global_mcp_installation(self):
+        setup = (PACKAGE / "setup.md").read_text()
+        lock = json.loads((PACKAGE / "upstream.lock.json").read_text())
+        self.assertIn(lock["archive"]["url"], setup)
+        self.assertIn(lock["archive"]["sha256"], setup)
+        self.assertLess(setup.index("sha256sum --check"), setup.index("tar --extract"))
+        self.assertLess(setup.index("tar --extract"), setup.index("install -m 0755"))
+        self.assertIn("--proto-redir '=https'", setup)
+        self.assertIn("thumbv7em-none-eabihf", setup)
+        self.assertIn("read -r -s", setup)
+        self.assertIn("trap 'unset task_chiplab_token' EXIT", setup)
+        self.assertNotIn("export CHIPLAB_TOKEN", setup)
+        self.assertNotIn("[mcp_servers.chiplab]", setup)
+        self.assertNotIn("/latest/", setup)
 
 
 if __name__ == "__main__":
