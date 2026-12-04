@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/veecle/chiplab-cli",
+  "license": "MIT",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "commit": "0aca917669e8c999f668c0666ba7e553bc10fa37",
+  "archive": {
+    "platform": "x86_64-unknown-linux-musl",
+    "url": "https://github.com/veecle/chiplab-cli/releases/download/v0.1.1/chiplab-cli-x86_64-unknown-linux-musl.tar.gz",
+    "sha256": "d209bd8b3242448b54918864ee9f9ca272564d787f130d9784900ab316ae747d"
+  },
+  "source_files": [
+    {
+      "path": "Cargo.lock",
+      "url": "https://raw.githubusercontent.com/veecle/chiplab-cli/0aca917669e8c999f668c0666ba7e553bc10fa37/Cargo.lock",
+      "sha256": "c8e12053badb4980c45ec959784ebfc6575bf032e2fa5bb4702a1318276b8abe"
+    },
+    {
+      "path": "chiplab-cli/src/app.rs",
+      "url": "https://raw.githubusercontent.com/veecle/chiplab-cli/0aca917669e8c999f668c0666ba7e553bc10fa37/chiplab-cli/src/app.rs",
+      "sha256": "a02521773d278bf862eef2c7c711f2b85553608ea4859da3a60e4e03d4f795dc"
+    },
+    {
+      "path": "chiplab-cli/src/command/run_test_suite.rs",
+      "url": "https://raw.githubusercontent.com/veecle/chiplab-cli/0aca917669e8c999f668c0666ba7e553bc10fa37/chiplab-cli/src/command/run_test_suite.rs",
+      "sha256": "40c3586cdb7c92b549062bc098d96b736b3f9d6090bddd200df9931ff3320319"
+    }
+  ],
+  "boundary": "Upstream references only; no vendored implementation, installed binary, dependency audit or live service qualification."
+}

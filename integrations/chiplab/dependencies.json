@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "features": ["guidance", "cli-run"],
+  "platforms": [
+    {
+      "id": "instruction-only",
+      "os": "any",
+      "distribution": "any",
+      "version": {"scheme": "none", "constraint": ""},
+      "architectures": ["any"],
+      "applies_to": ["guidance"],
+      "support": {"status": "declared", "evidence": []}
+    },
+    {
+      "id": "ubuntu-cli",
+      "os": "linux",
+      "distribution": "ubuntu",
+      "version": {"scheme": "exact", "constraint": "24.04"},
+      "architectures": ["x86_64"],
+      "applies_to": ["cli-run"],
+      "support": {"status": "declared", "evidence": []}
+    }
+  ],
+  "hosts": [],
+  "software": [
+    {
+      "id": "chiplab-cli",
+      "kind": "tool",
+      "version": {"scheme": "exact", "constraint": "0.1.1"},
+      "required": true,
+      "applies_to": ["cli-run"],
+      "platforms": ["ubuntu-cli"],
+      "installation": {
+        "method": "preinstalled",
+        "package": "chiplab-cli-x86_64-unknown-linux-musl; archive and source lock in upstream.lock.json",
+        "source": "https://github.com/veecle/chiplab-cli/releases/download/v0.1.1/chiplab-cli-x86_64-unknown-linux-musl.tar.gz",
+        "instructions": "reference.md"
+      }
+    },
+    {
+      "id": "chiplab-service",
+      "kind": "service",
+      "version": {"scheme": "none", "constraint": ""},
+      "required": true,
+      "applies_to": ["cli-run"],
+      "platforms": ["ubuntu-cli"],
+      "installation": {
+        "method": "manual",
+        "package": "Veecle hosted ChipLab; provider-managed simulation and TypeScript test runtime, no local install",
+        "source": "https://chiplab.veecle.ai",
+        "instructions": "reference.md"
+      }
+    }
+  ],
+  "skills": [],
+  "network": [
+    {
+      "id": "chiplab-api",
+      "destination": "https://chiplab.veecle.ai",
+      "purpose": "Upload authorized firmware/test inputs, submit one simulation, await its result and download its artifacts.",
+      "required": true,
+      "applies_to": ["cli-run"]
+    },
+    {
+      "id": "vendor-documents-and-release",
+      "destination": "https://github.com",
+      "purpose": "Optional current documentation or separately authorized acquisition of the pinned CLI release; not required to read guidance or run a provisioned client.",
+      "required": false,
+      "applies_to": ["cli-run"]
+    }
+  ],
+  "credentials": [
+    {
+      "id": "chiplab-token",
+      "purpose": "Authenticate the short-lived CLI to the intended Veecle account/project using process-scoped CHIPLAB_TOKEN injection.",
+      "permissions": ["Only the authorized project's firmware/test submission and result retrieval; token possession does not grant task authority."],
+      "provisioning": "reference.md",
+      "required": true,
+      "applies_to": ["cli-run"]
+    }
+  ],
+  "lockfiles": [
+    {
+      "path": "upstream.lock.json",
+      "sha256": "f10ccaa54e8cfa2dc6bad72c2fa292bb1773e49cfdea7d74926ef49b95e1b81f",
+      "format": "Pinned upstream release archive and immutable source/Cargo.lock references; no vendored runtime",
+      "applies_to": ["cli-run"]
+    }
+  ]
+}
