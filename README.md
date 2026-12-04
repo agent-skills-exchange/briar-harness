@@ -29,6 +29,11 @@ task-scoped, not an always-loaded extension of the core.
 | [Home Assistant status light](https://github.com/agent-skills-exchange/home-assistant-status-light) | Bounded task-status signals on a configured RGB light. | Public standalone source. Requires authorised site configuration and commissioning. |
 | [Home Assistant presence](https://github.com/agent-skills-exchange/home-assistant-presence) | Private-by-default phone/local presence evaluation and communication route proposals; optional Telegram notices. | Public standalone source; 66 synthetic tests and package CI pass. Private HA/Telegram commissioning is separate; no automatic activation. |
 
+The optional [ChipLab skill candidate](integrations/chiplab/README.md) runs
+requested firmware tests through a short-lived vendor CLI without registering
+an MCP server. It is not part of the default core; live service qualification,
+independent review and activation are not established by its offline checks.
+
 Existing upstream skills stay upstream, with pinned intake records here:
 
 | Upstream skill | Purpose | Briar intake state |
