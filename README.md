@@ -120,6 +120,10 @@ The optional [profile helpers](docs/PROFILE-PROPOSALS.md) generate fresh TOML
 proposals from explicitly selected policy, without private host configuration,
 automatic application or a third-party runtime dependency.
 
+The optional [saved-evidence reducers](docs/SAVED-EVIDENCE.md) select JSON fields,
+plain mail replies and text ranges, with explicit acquisition limits and local
+source-bound reuse receipts. They do not acquire remote evidence or run producers.
+
 See [commands and limits](docs/SKILL-COMMANDS.md),
 [product requirements](docs/PRODUCT-REQUIREMENTS.md),
 [Cloudflare intake](integrations/cloudflare-security-audit/README.md) and
