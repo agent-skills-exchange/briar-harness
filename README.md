@@ -112,6 +112,10 @@ lookup and pure discovery-configuration proposals from an explicit private
 layout. It has no installation or apply route and does not change host settings
 or active-chat exposure. Source extraction is not installed adoption.
 
+The optional [shared-skill projector](docs/SKILL-PROJECTION.md) preserves canonical
+links and legacy aliases. Its programmatic apply route requires explicit
+inspection and authorization before writing; no host is configured on import.
+
 See [commands and limits](docs/SKILL-COMMANDS.md),
 [product requirements](docs/PRODUCT-REQUIREMENTS.md),
 [Cloudflare intake](integrations/cloudflare-security-audit/README.md) and
