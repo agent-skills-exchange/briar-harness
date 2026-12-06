@@ -124,6 +124,10 @@ The optional [saved-evidence reducers](docs/SAVED-EVIDENCE.md) select JSON field
 plain mail replies and text ranges, with explicit acquisition limits and local
 source-bound reuse receipts. They do not acquire remote evidence or run producers.
 
+The optional [advisory-hook response helpers](docs/HOOK-ADAPTERS.md) preserve
+legacy response formatting without host paths, checker execution or notification
+routing. They are not authorization checks and do not install active hooks.
+
 See [commands and limits](docs/SKILL-COMMANDS.md),
 [product requirements](docs/PRODUCT-REQUIREMENTS.md),
 [Cloudflare intake](integrations/cloudflare-security-audit/README.md) and
