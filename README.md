@@ -107,6 +107,11 @@ and Cursor without reading/writing the project or exposing skill instructions.
 See [host onboarding](docs/HOST-ONBOARDING.md) for commands, vendor sources and
 the distinction between an offline plan and a tested admitted installation.
 
+The optional [local discovery module](docs/LOCAL-DISCOVERY.md) provides metadata
+lookup and pure discovery-configuration proposals from an explicit private
+layout. It has no installation or apply route and does not change host settings
+or active-chat exposure. Source extraction is not installed adoption.
+
 See [commands and limits](docs/SKILL-COMMANDS.md),
 [product requirements](docs/PRODUCT-REQUIREMENTS.md),
 [Cloudflare intake](integrations/cloudflare-security-audit/README.md) and
