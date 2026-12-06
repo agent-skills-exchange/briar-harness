@@ -116,6 +116,10 @@ The optional [shared-skill projector](docs/SKILL-PROJECTION.md) preserves canoni
 links and legacy aliases. Its programmatic apply route requires explicit
 inspection and authorization before writing; no host is configured on import.
 
+The optional [profile helpers](docs/PROFILE-PROPOSALS.md) generate fresh TOML
+proposals from explicitly selected policy, without private host configuration,
+automatic application or a third-party runtime dependency.
+
 See [commands and limits](docs/SKILL-COMMANDS.md),
 [product requirements](docs/PRODUCT-REQUIREMENTS.md),
 [Cloudflare intake](integrations/cloudflare-security-audit/README.md) and
