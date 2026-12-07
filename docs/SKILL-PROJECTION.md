@@ -44,6 +44,13 @@ do not use this content digest to waive core inspection or package admission.
 Private host wrappers retain real scanner/verifier integration. Later migration
 stages still own their installation, actual compatibility and caller switch.
 
+For a current managed-host evidence path, see [managed inspection](MANAGED-INSPECTION.md).
+The optional reader binds exact package bytes to the host's final SkillSpector
+2.13.9 evidence using independently provisioned canonical host verifiers. It does
+not route the managed wrapper through the legacy raw-scanner command, replace
+host containment, or supply projection permission. Real host qualification and
+operator-provided expected identities remain required.
+
 Qualification:36 original synthetic regressions and9 new gate tests,220 integrated
 tests locally on Python3.14.4/jsonschema4.19.2, no skips. Host registry/index/private
 business-source tests remain private, not copied or silently waived. New tests
