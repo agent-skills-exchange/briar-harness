@@ -116,6 +116,12 @@ The optional [shared-skill projector](docs/SKILL-PROJECTION.md) preserves canoni
 links and legacy aliases. Its programmatic apply route requires explicit
 inspection and authorization before writing; no host is configured on import.
 
+The optional [managed inspection reader](docs/MANAGED-INSPECTION.md) binds exact
+package bytes to current SkillSpector 2.13.9 managed evidence using independently
+provisioned host custody/report verifiers. It launches nothing, changes no host
+controls and grants no activation permission. The legacy raw-scanner command
+remains separate; real host and installed-package qualification are required.
+
 The optional [profile helpers](docs/PROFILE-PROPOSALS.md) generate fresh TOML
 proposals from explicitly selected policy, without private host configuration,
 automatic application or a third-party runtime dependency.

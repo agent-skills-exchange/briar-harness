@@ -125,9 +125,15 @@ ase inspect --lock integrations/cloudflare-security-audit/package-lock.json \
 
 SkillSpector is required for core-managed skill intake and updates, not for
 unrelated metadata commands or standalone consumption outside Briar. Provision
-the scanner separately; this command never installs or upgrades it. The initial
-adapter supports SkillSpector 2.8.2 on POSIX only, exercised on Linux. Other
+the scanner separately; this command never installs or upgrades it. The
+legacy raw-scanner adapter supports SkillSpector 2.8.2 on POSIX only, exercised
+on Linux. Other
 platforms and a complete pinned scanner installation profile remain work to do.
+
+An optional [managed evidence reader](MANAGED-INSPECTION.md) supports the current
+2.13.9 managed-host contract through independently provisioned host verifiers.
+It is a programmatic evidence check, not an upgrade of this raw-scanner command
+or a permission to bypass host containment. It adds no activation command.
 
 The scanner path is an operator-selected, trusted local executable. It must be
 regular, executable, owned by the caller or root and not group/other writable.
