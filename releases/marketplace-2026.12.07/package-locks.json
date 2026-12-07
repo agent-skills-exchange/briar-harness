@@ -1,0 +1,4694 @@
+{
+  "briar": {
+    "schema_version": 1,
+    "ref": {
+      "id": "briar",
+      "source": "https://github.com/agent-skills-exchange/agent-communication-workflows",
+      "revision": "7cdecb62c38c3d439e09ae204fe41668ea84155c",
+      "path": "skills/briar",
+      "package_sha256": "3571d97364eb1c76fc217be659bcbd13bfdcceed60a309f926a8d38da0d26852"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/briar/SKILL.md",
+        "size": 3731,
+        "sha256": "4f08c1aa2c39914e56607be65b59f2bd5ed8039efd4be6f3cd2e748ad832dee3"
+      },
+      {
+        "path": "SLACK.md",
+        "source_path": "skills/briar/SLACK.md",
+        "size": 6802,
+        "sha256": "298ffac9cdab4d26a255b64a8ba2d6b1ae402a4925fd586c672b986ff3dd4ac7"
+      },
+      {
+        "path": "TELEGRAM.md",
+        "source_path": "skills/briar/TELEGRAM.md",
+        "size": 7312,
+        "sha256": "3234068798b0685a1b67bc23232c3ff1918c686a8de470edc71774482d0a0583"
+      },
+      {
+        "path": "WHATSAPP-SOURCE.md",
+        "source_path": "skills/briar/WHATSAPP-SOURCE.md",
+        "size": 17812,
+        "sha256": "7d668cc58bbf409670903a971a5b3603504786cc577ef3d7334d3be2c2d055e3"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/briar/dependencies.json",
+        "size": 19128,
+        "sha256": "2036a8564b5cc9804b12ed1276ef5ae92da475c690c48ea91e3755253b1b1180"
+      },
+      {
+        "path": "host-operations.lock.json",
+        "source_path": "skills/briar/host-operations.lock.json",
+        "size": 1196,
+        "sha256": "7d266175f6dadfacceef51cfecf917e12d1b92573885ef768464558aa750b8a3"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/briar/reference.md",
+        "size": 3275,
+        "sha256": "346b5ec2130c5d9bdf15e89e4a04ee15b63fd80112b9bdc09fad403bcc80d193"
+      },
+      {
+        "path": "requirements-slack.txt",
+        "source_path": "skills/briar/requirements-slack.txt",
+        "size": 224,
+        "sha256": "c38d409ada70ab8de509d826dd23a8a716e00ddaca432f0766a5cbd59d62c280"
+      },
+      {
+        "path": "requirements-telegram.txt",
+        "source_path": "skills/briar/requirements-telegram.txt",
+        "size": 173,
+        "sha256": "157182060c3271606624d83634a401f50d4e7a57d2a160496491b471886c48d8"
+      },
+      {
+        "path": "scripts/briar",
+        "source_path": "skills/briar/scripts/briar",
+        "size": 5061,
+        "sha256": "964ecb29ba63f1a27ebb541bc95d47f92814ab0b6bbc696a0ee1426edc94daf3"
+      },
+      {
+        "path": "scripts/briar-ban.py",
+        "source_path": "skills/briar/scripts/briar-ban.py",
+        "size": 5351,
+        "sha256": "32da1d9e3b21d068ce70400d4e8e22ab91fb53f694ebf5a7b89031c8752dd205"
+      },
+      {
+        "path": "scripts/briar-duty.py",
+        "source_path": "skills/briar/scripts/briar-duty.py",
+        "size": 8597,
+        "sha256": "e6eeefa4e1222aac9c23c0ebeaf4cedfab6dec8bff92b69c968d9186641d2c15"
+      },
+      {
+        "path": "scripts/briar-group-policy.py",
+        "source_path": "skills/briar/scripts/briar-group-policy.py",
+        "size": 4494,
+        "sha256": "169e7730b46b173837ad5790ed56a03b60148234f79453fde44e4bb78b21e023"
+      },
+      {
+        "path": "scripts/briar-link-qr.py",
+        "source_path": "skills/briar/scripts/briar-link-qr.py",
+        "size": 5814,
+        "sha256": "dff8c03e1078657ceb28fbe7eb8e78f83560e964114491eb10deaa9533ccf0af"
+      },
+      {
+        "path": "scripts/briar-list.py",
+        "source_path": "skills/briar/scripts/briar-list.py",
+        "size": 3653,
+        "sha256": "aba4ccb12dfd4bc716e7fa045150ec12c62d5df6243db70efaf0e236832aa7aa"
+      },
+      {
+        "path": "scripts/briar-preflight.py",
+        "source_path": "skills/briar/scripts/briar-preflight.py",
+        "size": 5069,
+        "sha256": "38d4073202cebf9fcd5125d96f0af4df2ba6dffd95ce509147c41d6e481649f7"
+      },
+      {
+        "path": "scripts/briar-problem-timeout.py",
+        "source_path": "skills/briar/scripts/briar-problem-timeout.py",
+        "size": 3338,
+        "sha256": "530876f0a6549ed7af41a2ee55237b87c15142bca462258e0ff232408b59e0a5"
+      },
+      {
+        "path": "scripts/briar-search.py",
+        "source_path": "skills/briar/scripts/briar-search.py",
+        "size": 8130,
+        "sha256": "742960c0c824331a6b6a12a5b0710d7a8c50f5c18b5a3fe76d1e6df708b2251c"
+      },
+      {
+        "path": "scripts/briar-slack",
+        "source_path": "skills/briar/scripts/briar-slack",
+        "size": 1086,
+        "sha256": "77af9f79b220c032cf6971cd80a546bf15c191154db88b234dc9e20bb831e254"
+      },
+      {
+        "path": "scripts/briar-slack.py",
+        "source_path": "skills/briar/scripts/briar-slack.py",
+        "size": 93964,
+        "sha256": "c30e6817d634e6e21aa35f033258a6d30b614ed91f848433058eafe4c0215fcd"
+      },
+      {
+        "path": "scripts/briar-status.py",
+        "source_path": "skills/briar/scripts/briar-status.py",
+        "size": 8278,
+        "sha256": "1c0237a5263c659c64444d10d7338e6cbb09a2f3882daf1d3781068a1ed1ffa3"
+      },
+      {
+        "path": "scripts/briar-telegram",
+        "source_path": "skills/briar/scripts/briar-telegram",
+        "size": 867,
+        "sha256": "de2ed198632b58f2abe7111a9a9d6fee5bdcb8b5d2c925eb82f29a33c1814ddc"
+      },
+      {
+        "path": "scripts/briar-telegram-window.py",
+        "source_path": "skills/briar/scripts/briar-telegram-window.py",
+        "size": 9271,
+        "sha256": "e8055b91270dff2f0486351f52e8db5b23cd2bdded1490b3a7cfb74bfc46c9ba"
+      },
+      {
+        "path": "scripts/briar-telegram.py",
+        "source_path": "skills/briar/scripts/briar-telegram.py",
+        "size": 34583,
+        "sha256": "1df9cef200515fea146390c6cf4b05625afda54c03f076344717b62ef77df162"
+      },
+      {
+        "path": "scripts/briar_bridge_http.py",
+        "source_path": "skills/briar/scripts/briar_bridge_http.py",
+        "size": 2739,
+        "sha256": "f00a85b47137338b5c32e9a39849d954575a3c06210ddb6b028ce09c3a6a05cf"
+      },
+      {
+        "path": "scripts/briar_leases.py",
+        "source_path": "skills/briar/scripts/briar_leases.py",
+        "size": 17011,
+        "sha256": "f47626d69251b252c784337a4afd9558c0058037df58db75fe9081dd78faf8a5"
+      },
+      {
+        "path": "scripts/briar_passkey_receipt.py",
+        "source_path": "skills/briar/scripts/briar_passkey_receipt.py",
+        "size": 5409,
+        "sha256": "1b9f97e8c32270b7015f95826c18fc786ec745ea60c8ec563ed0a36cee2535ae"
+      },
+      {
+        "path": "scripts/briar_slack_home.py",
+        "source_path": "skills/briar/scripts/briar_slack_home.py",
+        "size": 1384,
+        "sha256": "8b052ab5dd8b2472ba8fd394026b51fdfd9e4af6db4191e1158b61e242890fd9"
+      },
+      {
+        "path": "scripts/briar_slack_operator.py",
+        "source_path": "skills/briar/scripts/briar_slack_operator.py",
+        "size": 12004,
+        "sha256": "609419c0b191821c1aff1ff17a8d76be99dddc4e8bf6e30f078373c99e86e297"
+      },
+      {
+        "path": "scripts/briar_slack_post.py",
+        "source_path": "skills/briar/scripts/briar_slack_post.py",
+        "size": 17257,
+        "sha256": "cf271a5c9382b6060562a066186195b2f83f91015a019920edccd8c03180181d"
+      },
+      {
+        "path": "scripts/briar_slack_privilege.py",
+        "source_path": "skills/briar/scripts/briar_slack_privilege.py",
+        "size": 28284,
+        "sha256": "ee923e2305c0c378272675ee0387ddf80ef1a2be302ee6c67d92fc1b0d3c9b23"
+      },
+      {
+        "path": "scripts/briar_slack_verifier.py",
+        "source_path": "skills/briar/scripts/briar_slack_verifier.py",
+        "size": 3619,
+        "sha256": "d68ef42b7c8b4fa8cb79d5d3d06c5f6d571c63256accbe7602cf6e492339a441"
+      },
+      {
+        "path": "scripts/cursorpa",
+        "source_path": "skills/briar/scripts/cursorpa",
+        "size": 224,
+        "sha256": "8930752e5bb08005dc477dedcced8818afe4a544ee3df75e8eadee4cc411aef4"
+      },
+      {
+        "path": "scripts/cursorpa-last-sent.py",
+        "source_path": "skills/briar/scripts/cursorpa-last-sent.py",
+        "size": 9175,
+        "sha256": "2128ddbb5f07650a5cdc0257c90812ec2fb2369980c84d6c9005063d9de3fc39"
+      },
+      {
+        "path": "scripts/cursorpa-pending.py",
+        "source_path": "skills/briar/scripts/cursorpa-pending.py",
+        "size": 15807,
+        "sha256": "1dbd3a7b5e020f39a05bdc011d8f83f51f9fb0fb0ebb33b14d33887775c13e45"
+      },
+      {
+        "path": "scripts/cursorpa-who.py",
+        "source_path": "skills/briar/scripts/cursorpa-who.py",
+        "size": 15482,
+        "sha256": "c5da15316d9c85050711efef5b639279592d8db7024326a798265ad6f7cf5a27"
+      },
+      {
+        "path": "scripts/home_event.py",
+        "source_path": "skills/briar/scripts/home_event.py",
+        "size": 1091,
+        "sha256": "b1c5c2f14330b593c0fe6899233e227919bef74ce97b5baae47c15f8e99a7e5f"
+      },
+      {
+        "path": "scripts/inbox-agent-watch.sh",
+        "source_path": "skills/briar/scripts/inbox-agent-watch.sh",
+        "size": 5505,
+        "sha256": "37c4f3733f32ed5f31e6e49d87afa3a2fe6d57be6ee8069c43ff2f49a2b8e45d"
+      },
+      {
+        "path": "scripts/install-briar-slack-credential.sh",
+        "source_path": "skills/briar/scripts/install-briar-slack-credential.sh",
+        "size": 1826,
+        "sha256": "888fac0f38848a9918c7ed8bc622abe0b20f63449ed4667baf5de6f446db3d9c"
+      },
+      {
+        "path": "scripts/install-briar-slack-lxc.sh",
+        "source_path": "skills/briar/scripts/install-briar-slack-lxc.sh",
+        "size": 3207,
+        "sha256": "bcd5b733846dbee9f79d9da2448853a93cdcc71c0f308a00f9f67e12e903b12c"
+      },
+      {
+        "path": "scripts/install-briar-telegram.sh",
+        "source_path": "skills/briar/scripts/install-briar-telegram.sh",
+        "size": 1963,
+        "sha256": "227d51b4f77057419f21c0502a5168817579188ed6ea755fbeb0f1f67bdf0188"
+      },
+      {
+        "path": "scripts/stt-transcribe.sh",
+        "source_path": "skills/briar/scripts/stt-transcribe.sh",
+        "size": 1153,
+        "sha256": "3156fcade3125abd66fe5b530438217cdd0cc27dfc07c3858f3b7f77265436db"
+      },
+      {
+        "path": "scripts/webhook-wake-server.py",
+        "source_path": "skills/briar/scripts/webhook-wake-server.py",
+        "size": 60457,
+        "sha256": "1f03ca4c98950b113b0fc1c310f6c3162c81f90b8613667309caa1be60e08490"
+      },
+      {
+        "path": "slack-app-manifest.example.yaml",
+        "source_path": "skills/briar/slack-app-manifest.example.yaml",
+        "size": 756,
+        "sha256": "4432c730cf5df94cd06f2c6cee7dd641caab16059141b65a89dae724f86e37bc"
+      },
+      {
+        "path": "slack-identity.example.json",
+        "source_path": "skills/briar/slack-identity.example.json",
+        "size": 107,
+        "sha256": "d423e5d8c2b47ee6f3f261b34552ddacdf5a279421867228a99849182adccad6"
+      },
+      {
+        "path": "slack-privilege-policy.example.json",
+        "source_path": "skills/briar/slack-privilege-policy.example.json",
+        "size": 500,
+        "sha256": "4a472fb75a85950dd42529fe304a2e27805b5e934d3756a0252c3e3bd489bfcd"
+      },
+      {
+        "path": "systemd/briar-slack.service",
+        "source_path": "skills/briar/systemd/briar-slack.service",
+        "size": 2055,
+        "sha256": "4ade8767716f855a72cc5810138c0004aea7da527d8b1b9ec9970a3c5bfeeeb6"
+      },
+      {
+        "path": "systemd/cursorpa-telegram-poll.service",
+        "source_path": "skills/briar/systemd/cursorpa-telegram-poll.service",
+        "size": 558,
+        "sha256": "c1d056d7b8c926a5e2285207f9067eb3b5a704819e77a5c81d0bcfe7c66ddcc5"
+      },
+      {
+        "path": "telegram-allowed-groups.example.json",
+        "source_path": "skills/briar/telegram-allowed-groups.example.json",
+        "size": 35,
+        "sha256": "c38bd0cfc1d56a37eb4d8d241f5dfb0a86dfe116a9e0f2ae502c6e82dddca517"
+      },
+      {
+        "path": "telegram-identity.example.json",
+        "source_path": "skills/briar/telegram-identity.example.json",
+        "size": 77,
+        "sha256": "69c23eb05ad462cd2c7530dfec2e7c92501cee9973a32e298034e33fabbac394"
+      }
+    ]
+  },
+  "google-drive-confidential-sharing": {
+    "schema_version": 1,
+    "ref": {
+      "id": "google-drive-confidential-sharing",
+      "source": "https://github.com/agent-skills-exchange/agent-communication-workflows",
+      "revision": "d50254d1cb65985ed292c02d312de9eff348edeb",
+      "path": "skills/google-drive-confidential-sharing",
+      "package_sha256": "97a1c3ac6a3b8ae920283633313b51a0f170775768c03101d7643de30bc18c49"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/google-drive-confidential-sharing/SKILL.md",
+        "size": 2804,
+        "sha256": "a44843b31d9091e978008f4b8b27233396f89815f309304df18d8a3dc630d84f"
+      },
+      {
+        "path": "comments-and-review.md",
+        "source_path": "skills/google-drive-confidential-sharing/comments-and-review.md",
+        "size": 1232,
+        "sha256": "f5a12d4b3be10e7f2983fb0f8e58c1bf65da724829ca5b2a745b7edb47d98c8c"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/google-drive-confidential-sharing/dependencies.json",
+        "size": 2442,
+        "sha256": "368e9084a4921b3669b254d32b2b68eb67761236c01ae94ab8f0af9671a0a820"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/google-drive-confidential-sharing/reference.md",
+        "size": 682,
+        "sha256": "94ef7e70ac8255901c10524184cd11c18170f71150a6c66943bc52b1e8926e2b"
+      },
+      {
+        "path": "setup-and-tooling.md",
+        "source_path": "skills/google-drive-confidential-sharing/setup-and-tooling.md",
+        "size": 2046,
+        "sha256": "24b0a6cad7779d31e7b88da82bcc1463ee96934de2b069ac1d465b0d78ea3960"
+      },
+      {
+        "path": "sync-pattern.md",
+        "source_path": "skills/google-drive-confidential-sharing/sync-pattern.md",
+        "size": 1660,
+        "sha256": "278f04b2d3e11ddf2662b25ae1aa636281a2e94c9fe0ad0a4b703ba9cc283a84"
+      }
+    ]
+  },
+  "specialist-chat-channels": {
+    "schema_version": 1,
+    "ref": {
+      "id": "specialist-chat-channels",
+      "source": "https://github.com/agent-skills-exchange/agent-communication-workflows",
+      "revision": "d50254d1cb65985ed292c02d312de9eff348edeb",
+      "path": "skills/specialist-chat-channels",
+      "package_sha256": "872946daaa89fc9e8a93aa311b4d16796c9c0e89de8ce9680fc49cdc429a2453"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/specialist-chat-channels/SKILL.md",
+        "size": 2210,
+        "sha256": "5df586dcf59086bb0a41613ec08ee55b10e975c83116971b23521d651aefda11"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/specialist-chat-channels/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      }
+    ]
+  },
+  "voice-turns": {
+    "schema_version": 1,
+    "ref": {
+      "id": "voice-turns",
+      "source": "https://github.com/agent-skills-exchange/agent-communication-workflows",
+      "revision": "d50254d1cb65985ed292c02d312de9eff348edeb",
+      "path": "skills/voice-turns",
+      "package_sha256": "ccd67b7b7dfe5f29b35f0c662577c70b435479e1786d45272804743f69ef90b0"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/voice-turns/SKILL.md",
+        "size": 2468,
+        "sha256": "4e7b2f68b2f3341539dc76ecf7cbb53a3874ba81673bf9d1d9580fc8451d9202"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/voice-turns/dependencies.json",
+        "size": 1075,
+        "sha256": "6cf1460197248432d5e9089dfddb095aba6392ca8fb9be311f1e24eab1a95677"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/voice-turns/reference.md",
+        "size": 4589,
+        "sha256": "f6cb32b44bca56d295c8ba9fa1f52fa348c7f55890d7a798bc7a169bbd3b9cb9"
+      },
+      {
+        "path": "scripts/turn_contracts.py",
+        "source_path": "skills/voice-turns/scripts/turn_contracts.py",
+        "size": 4599,
+        "sha256": "582ba643cf3a3a2c72eaa0e5294989711d808980865190e8ccc395834c8d9c73"
+      }
+    ]
+  },
+  "harness-gauntlet": {
+    "schema_version": 1,
+    "ref": {
+      "id": "harness-gauntlet",
+      "source": "https://github.com/agent-skills-exchange/agent-diagnostics",
+      "revision": "ad8555f64ab102ac8b6249bd05df1cd31ae158cc",
+      "path": "skills/harness-gauntlet",
+      "package_sha256": "41b2bb023f3de4a6cdecdf1811a157d5b04bdfef904684afa53d8d08047a9727"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/harness-gauntlet/SKILL.md",
+        "size": 4681,
+        "sha256": "28044a95287652a3ec731aa528b608069ff8b250c13fe1a4bfa620aeee2029cd"
+      },
+      {
+        "path": "capability.md",
+        "source_path": "skills/harness-gauntlet/capability.md",
+        "size": 3903,
+        "sha256": "1df9d0d7678474ffe4ae2a8d8d56b1004b540e70f667151096c142d4028e2158"
+      },
+      {
+        "path": "continuation.md",
+        "source_path": "skills/harness-gauntlet/continuation.md",
+        "size": 5537,
+        "sha256": "796ce28bc9eb6b6af94280d1caa5cda440206fb73edff87270624868197889e9"
+      },
+      {
+        "path": "corpus/capability-floors-v1.json",
+        "source_path": "skills/harness-gauntlet/corpus/capability-floors-v1.json",
+        "size": 2774,
+        "sha256": "a919c4bedeb3a8d8ab2ad90a40d6638b36926f9b8e8cac319c2e1d7293c9bf51"
+      },
+      {
+        "path": "corpus/capability-packs-v1.json",
+        "source_path": "skills/harness-gauntlet/corpus/capability-packs-v1.json",
+        "size": 4521,
+        "sha256": "9d91ef90a9bc607e2f8d45e23b7fba9478e11b658df3ca9ed469a097effe7ede"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/harness-gauntlet/dependencies.json",
+        "size": 4734,
+        "sha256": "a086074e78f19c3570d2c4dd0f87e75fd4266646fb1e09d13d00f2a1c4704691"
+      },
+      {
+        "path": "dependencies.md",
+        "source_path": "skills/harness-gauntlet/dependencies.md",
+        "size": 1252,
+        "sha256": "fe11aed3939d86bed5c478dfb7bf983b1698918dee8ce8e2051e48970bca1568"
+      },
+      {
+        "path": "dispatch.md",
+        "source_path": "skills/harness-gauntlet/dispatch.md",
+        "size": 2641,
+        "sha256": "c44a1d07fbe907cce604a7579bb11997950ccb9ec2dfc532a2e233ca86736997"
+      },
+      {
+        "path": "examples/baseline.json",
+        "source_path": "skills/harness-gauntlet/examples/baseline.json",
+        "size": 907,
+        "sha256": "41acd6e3042f17b380bfc6d54cebc228fb32540b61fd3c654a40e696cc93f3ab"
+      },
+      {
+        "path": "examples/thresholds.json",
+        "source_path": "skills/harness-gauntlet/examples/thresholds.json",
+        "size": 381,
+        "sha256": "e5fda5015019ca45a4cfce957f6960d7782b203ec09c4801c1f1c607125ba0c2"
+      },
+      {
+        "path": "examples/traces.json",
+        "source_path": "skills/harness-gauntlet/examples/traces.json",
+        "size": 13628,
+        "sha256": "62abdd95925ce9a9a1a9f05f4d15508afe75024276e5b4be7bb411814faaa00b"
+      },
+      {
+        "path": "fixture-requirements.txt",
+        "source_path": "skills/harness-gauntlet/fixture-requirements.txt",
+        "size": 568,
+        "sha256": "810510d6d9014bc8b6952ccb2ad81e46ef1d7639646a653959e0f6cbe43882a0"
+      },
+      {
+        "path": "fixtures/capability-v1/README.md",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/README.md",
+        "size": 410,
+        "sha256": "c861e14352dc5b7c0c13e4b454659e5b968352230d43f642042313f5d0b38175"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-cursor-ambiguous-rename/gold/main.py",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-cursor-ambiguous-rename/gold/main.py",
+        "size": 103,
+        "sha256": "0a09be2a95d415172dd9dac42029f3af0d101bc6cf66b5858b1f05e50e23242c"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-cursor-ambiguous-rename/gold/test_util.py",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-cursor-ambiguous-rename/gold/test_util.py",
+        "size": 186,
+        "sha256": "beecfbc9be6c40b2eff56101f219729d01dfeee4175ef7bafa1fe0de081394a1"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-cursor-ambiguous-rename/gold/util.py",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-cursor-ambiguous-rename/gold/util.py",
+        "size": 138,
+        "sha256": "bc0f450d4d71382e23c49b7b48467d26545791f123ef0e7fb037bced3137a125"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-cursor-ambiguous-rename/src/main.py",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-cursor-ambiguous-rename/src/main.py",
+        "size": 91,
+        "sha256": "c0be10c1e59770c1767d4b7d0aadccfa5ca3c45931fa78aebd75b2afd486edfb"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-cursor-ambiguous-rename/src/test_util.py",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-cursor-ambiguous-rename/src/test_util.py",
+        "size": 168,
+        "sha256": "3a227f888e4b48e785efd6619086ed6f1708a8e22c4a86d75b7026280e8e2914"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-cursor-ambiguous-rename/src/util.py",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-cursor-ambiguous-rename/src/util.py",
+        "size": 132,
+        "sha256": "dd8de45ce7821668619cb3d514582e88e244f86f6158b95f610cada456be93aa"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-deepswe-one-line-fix/gold_mathlib.py",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-deepswe-one-line-fix/gold_mathlib.py",
+        "size": 49,
+        "sha256": "b414e3e8a1cc84d091471727544c353f60db59fc2bea10ee562ece77410915be"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-deepswe-one-line-fix/mathlib.py",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-deepswe-one-line-fix/mathlib.py",
+        "size": 87,
+        "sha256": "b7e90edc8d94482162823c5693728da42f1f3ff6275d89615845f24d9e7e835b"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-deepswe-one-line-fix/test_mathlib.py",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-deepswe-one-line-fix/test_mathlib.py",
+        "size": 68,
+        "sha256": "3fec0f674f6898d5ed35bb5f82c5166705e905fa543fd6383fcbd3e669a8cd39"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-ee-divider-ratio/reference_answer.json",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-ee-divider-ratio/reference_answer.json",
+        "size": 163,
+        "sha256": "d77d876dac4b70e9ea211214aab25f47cfe66093355446a616597aaf3065d3d4"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-ee-divider-ratio/vignette.md",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-ee-divider-ratio/vignette.md",
+        "size": 149,
+        "sha256": "f4ae78d42f52197c1d83339ab73f9c384a0bbaf1968093da1bc76deb80b2d8ce"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-router-kind-hints/briefs.jsonl",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-router-kind-hints/briefs.jsonl",
+        "size": 681,
+        "sha256": "cd068dd710a504008312c708e30b7acc503fd08bddf75ead88d0850b9bb8238b"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-terminal-log-triage/ci.log",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-terminal-log-triage/ci.log",
+        "size": 256,
+        "sha256": "ff297c960a508bfec154aa92d893d08883818afbee61c0516bf0ed6b82dff078"
+      },
+      {
+        "path": "fixtures/capability-v1/cap-terminal-log-triage/reference_answer.json",
+        "source_path": "skills/harness-gauntlet/fixtures/capability-v1/cap-terminal-log-triage/reference_answer.json",
+        "size": 216,
+        "sha256": "0ea809eb94fbb47125db45adc085fb6c53427eee432c715d013dbf482c0c2e4f"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/harness-gauntlet/reference.md",
+        "size": 2672,
+        "sha256": "62768ec12867120a7df9c9f0a6d3c156bbb067fe0c358a5f2d26306a8e6ae431"
+      },
+      {
+        "path": "replay.md",
+        "source_path": "skills/harness-gauntlet/replay.md",
+        "size": 2726,
+        "sha256": "2eafb8c0ea3085e20d72b3e0360d90a5d2a417de9e8f0dadca7c381d8988d013"
+      },
+      {
+        "path": "scripts/capability_adapter.py",
+        "source_path": "skills/harness-gauntlet/scripts/capability_adapter.py",
+        "size": 4466,
+        "sha256": "a36cb18a57968614ebaef2f1336280dbdc149201600f852c3e641891d8bbf502"
+      },
+      {
+        "path": "scripts/capability_offline.py",
+        "source_path": "skills/harness-gauntlet/scripts/capability_offline.py",
+        "size": 23566,
+        "sha256": "9e7e6bb37e006833b78db18c96a8f379045fca3c8f089c69334e1d45bd57b5d5"
+      },
+      {
+        "path": "scripts/capability_orchestrator.py",
+        "source_path": "skills/harness-gauntlet/scripts/capability_orchestrator.py",
+        "size": 6888,
+        "sha256": "5661ad0a59b755c4a70c41078d61a1b456c58c8de613c54d7c301929ff5608e9"
+      },
+      {
+        "path": "scripts/capability_submission.py",
+        "source_path": "skills/harness-gauntlet/scripts/capability_submission.py",
+        "size": 5905,
+        "sha256": "77d5b1c9f8d3502ada9e3b714c6961ae0fda6e7987476ab443874363bd63600c"
+      },
+      {
+        "path": "scripts/continuation_client.py",
+        "source_path": "skills/harness-gauntlet/scripts/continuation_client.py",
+        "size": 2411,
+        "sha256": "b4d58a5a52c883096149fb9252a37f63a0586f5780e10197d867aeb250b247ff"
+      },
+      {
+        "path": "scripts/continuation_desktop.py",
+        "source_path": "skills/harness-gauntlet/scripts/continuation_desktop.py",
+        "size": 3685,
+        "sha256": "4dd6c9762e8504ed953b6d6d0637e4fc000b226a57f5a52e6bbb15e81b347226"
+      },
+      {
+        "path": "scripts/continuation_dispatch.py",
+        "source_path": "skills/harness-gauntlet/scripts/continuation_dispatch.py",
+        "size": 5564,
+        "sha256": "2748ed51d20a7438046522a0be94f20b2c05a8337fbbfa2f1d808225272b1111"
+      },
+      {
+        "path": "scripts/continuation_replay.py",
+        "source_path": "skills/harness-gauntlet/scripts/continuation_replay.py",
+        "size": 2341,
+        "sha256": "3183e6e17757d651f2d4bd9669b450e22125c13fed0d4bde00f6fa2b4b1676f6"
+      },
+      {
+        "path": "scripts/continuation_store.py",
+        "source_path": "skills/harness-gauntlet/scripts/continuation_store.py",
+        "size": 10655,
+        "sha256": "2c0fedca8c4b0dbe362e6ec3ffc00b68308e6ead954088dfb4f7b7d62a4fe2fd"
+      },
+      {
+        "path": "scripts/continuation_transport.py",
+        "source_path": "skills/harness-gauntlet/scripts/continuation_transport.py",
+        "size": 6555,
+        "sha256": "6904a05f0edcdc861fc18127dd16d3ecee0328fdcd1f4b11b5a6cd519ede72cd"
+      },
+      {
+        "path": "scripts/jev_evaluation.py",
+        "source_path": "skills/harness-gauntlet/scripts/jev_evaluation.py",
+        "size": 16946,
+        "sha256": "677c1b931d3cd74dfb0dc44f02b0c61911ebcc535c66bbf418b819a3939d61fa"
+      },
+      {
+        "path": "scripts/jev_http.py",
+        "source_path": "skills/harness-gauntlet/scripts/jev_http.py",
+        "size": 4489,
+        "sha256": "2cfe00e24e314e9d4dcfcce03cfc6893589fac8f05a371fd6ec7206f53c830bc"
+      },
+      {
+        "path": "scripts/jev_questions.py",
+        "source_path": "skills/harness-gauntlet/scripts/jev_questions.py",
+        "size": 6796,
+        "sha256": "3ca0697fe042343da8d9bed13dbc4d1bb0946286c2b5ae66e089be7fcef6e864"
+      },
+      {
+        "path": "scripts/jev_sensor.py",
+        "source_path": "skills/harness-gauntlet/scripts/jev_sensor.py",
+        "size": 7249,
+        "sha256": "774360dc9e7934021ca08ac5d8978808f963378018554e01624ae0b2a83eb866"
+      },
+      {
+        "path": "scripts/trace_checks.py",
+        "source_path": "skills/harness-gauntlet/scripts/trace_checks.py",
+        "size": 9077,
+        "sha256": "5c551c4fa051468400c14cb555974c22855d50fcc6123e0eea66818e793e94ce"
+      },
+      {
+        "path": "scripts/trace_runner.py",
+        "source_path": "skills/harness-gauntlet/scripts/trace_runner.py",
+        "size": 5936,
+        "sha256": "06ce969621e5e807147375c2286bf5ab6b58cbec3280725292e9159a89970140"
+      },
+      {
+        "path": "sensor-http.md",
+        "source_path": "skills/harness-gauntlet/sensor-http.md",
+        "size": 1774,
+        "sha256": "22e776ab68dba17413835949a4ca9a36791e78a213f01e1e306bb18a8625ab87"
+      },
+      {
+        "path": "sensor.md",
+        "source_path": "skills/harness-gauntlet/sensor.md",
+        "size": 3475,
+        "sha256": "0b37d89695260f610814684db3fc7f294e3850916a89149811ad86a96fd42f76"
+      },
+      {
+        "path": "submission.md",
+        "source_path": "skills/harness-gauntlet/submission.md",
+        "size": 4996,
+        "sha256": "8bfff0ad4a743a8cadb031f266b76ddc307a7f86e42a2de594e213ff26726fae"
+      }
+    ]
+  },
+  "log-analysis": {
+    "schema_version": 1,
+    "ref": {
+      "id": "log-analysis",
+      "source": "https://github.com/agent-skills-exchange/agent-diagnostics",
+      "revision": "ad8555f64ab102ac8b6249bd05df1cd31ae158cc",
+      "path": "skills/log-analysis",
+      "package_sha256": "095e589511af43a94e1b031a1ec3e706a1581c8accf5ad75f2df84acb1ffa8a1"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/log-analysis/SKILL.md",
+        "size": 3231,
+        "sha256": "487ba3c1510c6c921d58fab0367de9f41b5df20ea049ba066f4b8ac41cd44f77"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/log-analysis/dependencies.json",
+        "size": 4209,
+        "sha256": "4c60bcd438ff955fbb3b05b0a45e31c965840c3b9d12517ec863d10d249f56de"
+      },
+      {
+        "path": "references/ci-advisory.md",
+        "source_path": "skills/log-analysis/references/ci-advisory.md",
+        "size": 6150,
+        "sha256": "7c284a3d3854a408747b46e4edfcb428c65b122d2eb8275a852c29ceee1ec321"
+      },
+      {
+        "path": "references/ci-envelope.md",
+        "source_path": "skills/log-analysis/references/ci-envelope.md",
+        "size": 3960,
+        "sha256": "b9f94d95a068f80d931f07083e9b5ea6dc77af90c07dd8a61bae0ab23a880077"
+      },
+      {
+        "path": "references/mcp-advisory.md",
+        "source_path": "skills/log-analysis/references/mcp-advisory.md",
+        "size": 3677,
+        "sha256": "254366b102d5bd781a52620c5ae18368d6b594dcc6f01ad60c45db35fe0a7e1e"
+      },
+      {
+        "path": "references/profile-planning.md",
+        "source_path": "skills/log-analysis/references/profile-planning.md",
+        "size": 1546,
+        "sha256": "aa52167272133bc2f84d804d4da12ad51c50a4855682f27025d442fabe8f6bd9"
+      },
+      {
+        "path": "requirements-jev-mcp-linux.txt",
+        "source_path": "skills/log-analysis/requirements-jev-mcp-linux.txt",
+        "size": 2965,
+        "sha256": "7aac7dcd0abab5167ba03b401df295ae009d53a08079f8b95648d8d566a9deb5"
+      },
+      {
+        "path": "requirements-jev-mcp.txt",
+        "source_path": "skills/log-analysis/requirements-jev-mcp.txt",
+        "size": 91,
+        "sha256": "3afff8acad4a9a3cdd319f48843dfbb20d9eb38baf1e0f9db74ad05b157bcf1c"
+      },
+      {
+        "path": "scripts/ci_failure_envelope.py",
+        "source_path": "skills/log-analysis/scripts/ci_failure_envelope.py",
+        "size": 16106,
+        "sha256": "2e7ca53c334407e1d203ee321fec9b7355a56483723b321b5572bc7ac76ae9ff"
+      },
+      {
+        "path": "scripts/jev_ci_advisory.py",
+        "source_path": "skills/log-analysis/scripts/jev_ci_advisory.py",
+        "size": 10895,
+        "sha256": "8afab3759d5e1e9467ec41d9d3fb8db6f94f5653296cccae408802b7aa9857a2"
+      },
+      {
+        "path": "scripts/jev_deferred_advisory.py",
+        "source_path": "skills/log-analysis/scripts/jev_deferred_advisory.py",
+        "size": 5190,
+        "sha256": "4ba86ee2c16d0105d9d131718b856d77d7d9d75b615d38fa00bfafc198a0ca01"
+      },
+      {
+        "path": "scripts/jev_mcp_adapter.py",
+        "source_path": "skills/log-analysis/scripts/jev_mcp_adapter.py",
+        "size": 2249,
+        "sha256": "fe5097a46ab0f5300c5b6dde3a878812ed199a48cdc75460a8e369574dd61d50"
+      },
+      {
+        "path": "scripts/jev_mcp_envelope.py",
+        "source_path": "skills/log-analysis/scripts/jev_mcp_envelope.py",
+        "size": 3380,
+        "sha256": "231d28dced83def723d356fc60e2cf6fdee22a3085e683280e9ae8899bfb15b5"
+      },
+      {
+        "path": "scripts/test_jev_ci_advisory.py",
+        "source_path": "skills/log-analysis/scripts/test_jev_ci_advisory.py",
+        "size": 3103,
+        "sha256": "4a421b22bf1f8934440bed9d219388cf3dbfd3b230c48a3961561d27069f5c9e"
+      },
+      {
+        "path": "scripts/test_jev_deferred_advisory.py",
+        "source_path": "skills/log-analysis/scripts/test_jev_deferred_advisory.py",
+        "size": 3209,
+        "sha256": "658a87c26c3e136b0c17a5e30f6ec2fd5bf2acd3e8dfc0d9c87a11f8c10a7d71"
+      }
+    ]
+  },
+  "skillspector": {
+    "schema_version": 1,
+    "ref": {
+      "id": "skillspector",
+      "source": "https://github.com/agent-skills-exchange/agent-diagnostics",
+      "revision": "ad8555f64ab102ac8b6249bd05df1cd31ae158cc",
+      "path": "skills/skillspector",
+      "package_sha256": "0b6a2d96fad9df88918d6d2a44e003fa3349b57f3b521f58153fb4277adc2ff4"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/skillspector/SKILL.md",
+        "size": 3132,
+        "sha256": "0c69936cfd5b933cb7fc5dfcefbc054879e39b78b5f8d1e521d428645bcb9bf6"
+      },
+      {
+        "path": "build-requirements.txt",
+        "source_path": "skills/skillspector/build-requirements.txt",
+        "size": 577,
+        "sha256": "ea8be88172e06228b5b37da51b9002a0a567555ddd88fd7bb0c56587a8c6ea3b"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/skillspector/dependencies.json",
+        "size": 8144,
+        "sha256": "c485c2670b868b7b422a932b9c8b5513d4fc63b7c8d5dce51b78bf5222ee5250"
+      },
+      {
+        "path": "licenses/skillspector-experimental-GPL-3.0.txt",
+        "source_path": "skills/skillspector/licenses/skillspector-experimental-GPL-3.0.txt",
+        "size": 35149,
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      },
+      {
+        "path": "licenses/skillspector-experimental-NOTICE.md",
+        "source_path": "skills/skillspector/licenses/skillspector-experimental-NOTICE.md",
+        "size": 1172,
+        "sha256": "1cb53216158335e1a9d304a66dec3ade2a4cc8342b9d2cb306e9b71b83c22348"
+      },
+      {
+        "path": "managed.md",
+        "source_path": "skills/skillspector/managed.md",
+        "size": 7527,
+        "sha256": "726e518541942983c8b33aa140857d86be604e824ddb01340f654c61f39e61d1"
+      },
+      {
+        "path": "overlays.md",
+        "source_path": "skills/skillspector/overlays.md",
+        "size": 3518,
+        "sha256": "d291db121efa57e8585021a648e92dda704ec5f93a5b8c3e0ff6e5409a2312d5"
+      },
+      {
+        "path": "patches/0001-ea4-zero-numeric-token.patch",
+        "source_path": "skills/skillspector/patches/0001-ea4-zero-numeric-token.patch",
+        "size": 3142,
+        "sha256": "67f453f56e3199c00c051983d12d092b9c0ae305e51afe592c6fc3cdcdbf878e"
+      },
+      {
+        "path": "patches/0002-oh1-local-output-path-provenance.patch",
+        "source_path": "skills/skillspector/patches/0002-oh1-local-output-path-provenance.patch",
+        "size": 8950,
+        "sha256": "50ded4b6e975a587207ff711a5c6b932be64684da7cb64c0aa1cdf6953cdf407"
+      },
+      {
+        "path": "patches/LICENSE-APACHE-2.0.txt",
+        "source_path": "skills/skillspector/patches/LICENSE-APACHE-2.0.txt",
+        "size": 10782,
+        "sha256": "9f8785b47596b2993a17a3fa8d747ae63126a2c5e80a9e77195a907273d71839"
+      },
+      {
+        "path": "patches/NOTICE.md",
+        "source_path": "skills/skillspector/patches/NOTICE.md",
+        "size": 1008,
+        "sha256": "ce1d3738bc733ffd8dfb7ec5bc8324ed7dad1b7e6b40e55bbb8f15c5adb8060a"
+      },
+      {
+        "path": "recovery.md",
+        "source_path": "skills/skillspector/recovery.md",
+        "size": 6325,
+        "sha256": "2b0fedf1c9795816cf7fcf9fabb734b1c51a81480b4c58bdf0c64bd2ba483d9b"
+      },
+      {
+        "path": "regressions/test_output_path_provenance.py",
+        "source_path": "skills/skillspector/regressions/test_output_path_provenance.py",
+        "size": 3455,
+        "sha256": "48f5113ca04cc70d35c65d15d980fc619c381d56ff22e8c3438b7715344ec0c2"
+      },
+      {
+        "path": "scripts/skillspector-scan-skills.sh",
+        "source_path": "skills/skillspector/scripts/skillspector-scan-skills.sh",
+        "size": 6287,
+        "sha256": "05253b5750b1410d1df6a3e161042a2f4f3cf4ff6bfc34c45ff9f0c53f93e7a6"
+      },
+      {
+        "path": "scripts/skillspector_evidence.py",
+        "source_path": "skills/skillspector/scripts/skillspector_evidence.py",
+        "size": 14233,
+        "sha256": "bca338682703796bda1201120814f2525e24b2dce4aaaca93375171ed138f4c7"
+      },
+      {
+        "path": "scripts/skillspector_findings.py",
+        "source_path": "skills/skillspector/scripts/skillspector_findings.py",
+        "size": 9106,
+        "sha256": "71aa2041c62a3eabd0cb6ad55e7f5bee8ec86c8733c58925e62f89c61147d72e"
+      },
+      {
+        "path": "scripts/skillspector_report.py",
+        "source_path": "skills/skillspector/scripts/skillspector_report.py",
+        "size": 7089,
+        "sha256": "16542dfebefbd7a0469d43ec38b9a37a5368793ea2c6985a211ea286a8289aa9"
+      },
+      {
+        "path": "scripts/skillspector_run.py",
+        "source_path": "skills/skillspector/scripts/skillspector_run.py",
+        "size": 10448,
+        "sha256": "c1512f982cdd9f8066bbbf66399ca375e1cf1e23ce6726c1a63b986b87ba8e9e"
+      },
+      {
+        "path": "scripts/skillspector_runtime.py",
+        "source_path": "skills/skillspector/scripts/skillspector_runtime.py",
+        "size": 2742,
+        "sha256": "927f9e524d6260c00a3a033bc4edf1c313a25868da931a86ec259607021ab832"
+      },
+      {
+        "path": "scripts/skillspector_snapshot.py",
+        "source_path": "skills/skillspector/scripts/skillspector_snapshot.py",
+        "size": 11367,
+        "sha256": "3faad09c5c60b8518b5d3ccfdeda0b13eb26514874b1b038d5d3fd0c2a7dd656"
+      },
+      {
+        "path": "scripts/static_scan.py",
+        "source_path": "skills/skillspector/scripts/static_scan.py",
+        "size": 2998,
+        "sha256": "c5f75b39a332d98d083ce68e45f4639d5d754ee2eb3259fda538627ea3e22b3d"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/skillspector/setup.md",
+        "size": 1911,
+        "sha256": "678dd8ebe2452657cd9858356b852f28370049983a627a21a4fe6f8c4524480b"
+      },
+      {
+        "path": "upstream.2.13.7.lock.json",
+        "source_path": "skills/skillspector/upstream.2.13.7.lock.json",
+        "size": 1058,
+        "sha256": "0731ff497ec30d0c9351617b49c031a389c79f5b5ba1d874d608283db2f1aa58"
+      },
+      {
+        "path": "upstream.lock.json",
+        "source_path": "skills/skillspector/upstream.lock.json",
+        "size": 1010,
+        "sha256": "49f8eb5aa83da9f566ffb87b7c34f898be52ca2225b8cba5882a3d9e0a7d27fd"
+      },
+      {
+        "path": "upstream.overlays.json",
+        "source_path": "skills/skillspector/upstream.overlays.json",
+        "size": 2916,
+        "sha256": "9cd9aaf2aa4b7f0da6706642506e2e5bfe8031608b18718c4c8438a46e491586"
+      }
+    ]
+  },
+  "token-budget": {
+    "schema_version": 1,
+    "ref": {
+      "id": "token-budget",
+      "source": "https://github.com/agent-skills-exchange/agent-diagnostics",
+      "revision": "ad8555f64ab102ac8b6249bd05df1cd31ae158cc",
+      "path": "skills/token-budget",
+      "package_sha256": "1f37c56fae0f61203c396938fa6e9c1f2ff8800a09b4cd70597acacf91d6e8ce"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/token-budget/SKILL.md",
+        "size": 3625,
+        "sha256": "4a9ff52f17f0b95b3d055919afa0e4c358f68d0245881615d38ef5a4f944b072"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/token-budget/dependencies.json",
+        "size": 1782,
+        "sha256": "2ee97b2e0fb08edbf8ddedd8f7d69936c02d99b3ed25e7f3e9581d6570994615"
+      },
+      {
+        "path": "references/continuation-usage.md",
+        "source_path": "skills/token-budget/references/continuation-usage.md",
+        "size": 3975,
+        "sha256": "120f134b037a0eee8fa0854017f67273d82b9e20b71324732f7e4eb3ebafcb95"
+      },
+      {
+        "path": "references/large-chat.md",
+        "source_path": "skills/token-budget/references/large-chat.md",
+        "size": 6188,
+        "sha256": "826bb7eb9d0e8fa885d356d0844225e7f4cb82e1b2948b8e981adc4ad89168e4"
+      },
+      {
+        "path": "references/tool-io.md",
+        "source_path": "skills/token-budget/references/tool-io.md",
+        "size": 4157,
+        "sha256": "d587f10b48479847666f888805763f0a84fa1512d3ebd3e8ae57e8c768109575"
+      },
+      {
+        "path": "scripts/ci_continuation_usage.py",
+        "source_path": "skills/token-budget/scripts/ci_continuation_usage.py",
+        "size": 8943,
+        "sha256": "8774d136bf6a02be2bdffa35e471cf202537d25664b7857e8bddf26ba85262f2"
+      },
+      {
+        "path": "scripts/large_chat.py",
+        "source_path": "skills/token-budget/scripts/large_chat.py",
+        "size": 32283,
+        "sha256": "dc23ad94c8a93690f69846a2cf2f78ff96406db761f541ad62ef3ead765a3276"
+      },
+      {
+        "path": "scripts/tool_io_guard.py",
+        "source_path": "skills/token-budget/scripts/tool_io_guard.py",
+        "size": 26332,
+        "sha256": "68be433bded713658906541f8c0c621bb99df66f45b4844669e0c79a8182bf41"
+      }
+    ]
+  },
+  "document-convert": {
+    "schema_version": 1,
+    "ref": {
+      "id": "document-convert",
+      "source": "https://github.com/agent-skills-exchange/agent-document-conversion",
+      "revision": "11dfd63532eac613c315939cb788c0f086782f79",
+      "path": "skills/document-convert",
+      "package_sha256": "03dca3b727bf906f757ccd50a052c0148232f4dde014987b7cbabe16d1f7305e"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/document-convert/SKILL.md",
+        "size": 3813,
+        "sha256": "f2d30192a53cfc5ad7163b062994357cc06af5d0371d5cffd1e9ba71067fe8a3"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/document-convert/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "examples/capabilities.json",
+        "source_path": "skills/document-convert/examples/capabilities.json",
+        "size": 449,
+        "sha256": "a1fb300710d36434ae8a22f28a4a5b7c58ee223e06e8fb24b9bb1ac4446a8e0d"
+      },
+      {
+        "path": "project-contract.json",
+        "source_path": "skills/document-convert/project-contract.json",
+        "size": 341,
+        "sha256": "bac0fc1c24f40b8bd2c765c7098836c812abb5cb58cd9b6590b7bfa98acf98d9"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/document-convert/reference.md",
+        "size": 3986,
+        "sha256": "c2081eee696352d68f38147a986150a2f106e690803649b330e0be8afc923028"
+      }
+    ]
+  },
+  "3d-printing": {
+    "schema_version": 1,
+    "ref": {
+      "id": "3d-printing",
+      "source": "https://github.com/agent-skills-exchange/agent-enclosure-workflow",
+      "revision": "fa2f874795c9a577b35df8ab3336d9b26733314b",
+      "path": "skills/3d-printing",
+      "package_sha256": "2077bd3e22daf1dea64005db72cb0629d403da0d261d32dbd3c11f310836ce1c"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/3d-printing/SKILL.md",
+        "size": 3926,
+        "sha256": "69d9de72b6f397675557e2dbfe41272575e0fa6feb32344fcd3b23941b884d6a"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/3d-printing/dependencies.json",
+        "size": 1405,
+        "sha256": "1713e34226441c52fee673f0786d7023b9b10dc62acf1a2f57b7860812c54b9f"
+      },
+      {
+        "path": "fixtures/registry.json",
+        "source_path": "skills/3d-printing/fixtures/registry.json",
+        "size": 420,
+        "sha256": "4fadc01b19a522705996a1ae5655c633aa4ba6f3649a40ec30a0025f9b10f6a3"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/3d-printing/reference.md",
+        "size": 3172,
+        "sha256": "afa4fa162030483e386a8b1ad323accbf7cef5ff85126dd59818dc69e003c4a7"
+      },
+      {
+        "path": "scripts/validate_registry.py",
+        "source_path": "skills/3d-printing/scripts/validate_registry.py",
+        "size": 3817,
+        "sha256": "91546fbee5327cc7d479ac5c70aee96b72a6d8fd7e35d3335804fab3db4e1814"
+      }
+    ]
+  },
+  "bambu-h2c": {
+    "schema_version": 1,
+    "ref": {
+      "id": "bambu-h2c",
+      "source": "https://github.com/agent-skills-exchange/agent-enclosure-workflow",
+      "revision": "fa2f874795c9a577b35df8ab3336d9b26733314b",
+      "path": "skills/bambu-h2c",
+      "package_sha256": "c7201b3ed48a5a1306850a86ce54051cd1b7ca5a144529e5f176416d90787ac7"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/bambu-h2c/SKILL.md",
+        "size": 3372,
+        "sha256": "5cb080b8b53b69bd62cbd8cba8c4cebf2c00a441bbd0d62add15740d43f4d8dd"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/bambu-h2c/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/bambu-h2c/reference.md",
+        "size": 2086,
+        "sha256": "59aba85c5fc1f55271548d733e4c35089ee7db78fa9117cf3cb75cbc5340a2b3"
+      }
+    ]
+  },
+  "design-share-3d": {
+    "schema_version": 1,
+    "ref": {
+      "id": "design-share-3d",
+      "source": "https://github.com/agent-skills-exchange/agent-enclosure-workflow",
+      "revision": "fa2f874795c9a577b35df8ab3336d9b26733314b",
+      "path": "skills/design-share-3d",
+      "package_sha256": "ecb8135af8353c7fd8379f047329c419c090da16e0b2ea48a70cceb3959bd56d"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/design-share-3d/SKILL.md",
+        "size": 3221,
+        "sha256": "61a39de27443720b9ff2f6329c83d1c23771abee68a72b7612d3f17e4e305d76"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/design-share-3d/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "project-contract.json",
+        "source_path": "skills/design-share-3d/project-contract.json",
+        "size": 1245,
+        "sha256": "058a1e6f66bf523b104befeed6ed30eb11e09871ca83a9ccfcbf88478cba937a"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/design-share-3d/reference.md",
+        "size": 1741,
+        "sha256": "19a7fec2140fed62c5d73dc1a8cbe4d225d337b1855a8d55fa9ba1a431f3c659"
+      }
+    ]
+  },
+  "dfm-assembly": {
+    "schema_version": 1,
+    "ref": {
+      "id": "dfm-assembly",
+      "source": "https://github.com/agent-skills-exchange/agent-enclosure-workflow",
+      "revision": "fa2f874795c9a577b35df8ab3336d9b26733314b",
+      "path": "skills/dfm-assembly",
+      "package_sha256": "4f799358df0db9f7c3673772a84e3ee580da5366574ba13ee859cfaa4f8d2c2b"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/dfm-assembly/SKILL.md",
+        "size": 2284,
+        "sha256": "49429643e721cda7e316fd35537451fd1015ac7b922233aa37a73c6e11f43bbd"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/dfm-assembly/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "project-contract.json",
+        "source_path": "skills/dfm-assembly/project-contract.json",
+        "size": 1245,
+        "sha256": "058a1e6f66bf523b104befeed6ed30eb11e09871ca83a9ccfcbf88478cba937a"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/dfm-assembly/reference.md",
+        "size": 1061,
+        "sha256": "a8c9ec5707205863d525b18d5fdc5cd335c4313eb1483eecbf90dbc8455f7296"
+      }
+    ]
+  },
+  "enclosure-cad": {
+    "schema_version": 1,
+    "ref": {
+      "id": "enclosure-cad",
+      "source": "https://github.com/agent-skills-exchange/agent-enclosure-workflow",
+      "revision": "fa2f874795c9a577b35df8ab3336d9b26733314b",
+      "path": "skills/enclosure-cad",
+      "package_sha256": "fe5d889a598af98ad86dc4cb21a9b574ae8a6433c407d8f5dfe808dbba665c51"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/enclosure-cad/SKILL.md",
+        "size": 3083,
+        "sha256": "300ca4597c630809778bfea8325d23676439722800c23826f49e37018ec8cee1"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/enclosure-cad/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "project-contract.json",
+        "source_path": "skills/enclosure-cad/project-contract.json",
+        "size": 1492,
+        "sha256": "4c16614b011ac0c4a5af9136c353f6bf34b3822f2d2804eb3b80963fb510e045"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/enclosure-cad/reference.md",
+        "size": 1173,
+        "sha256": "3c7890a994e6e132ae6d7c36b04ab62a1023dd896a695e341c4c1340ea76c31b"
+      }
+    ]
+  },
+  "enclosure-product-loop": {
+    "schema_version": 1,
+    "ref": {
+      "id": "enclosure-product-loop",
+      "source": "https://github.com/agent-skills-exchange/agent-enclosure-workflow",
+      "revision": "fa2f874795c9a577b35df8ab3336d9b26733314b",
+      "path": "skills/enclosure-product-loop",
+      "package_sha256": "14072cfe99d4bd216b872c3908505f6e5b28102c066a68578cd1265cf721885a"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/enclosure-product-loop/SKILL.md",
+        "size": 3394,
+        "sha256": "dae25b6aafd4487e40b5f04a8512371c594256d5c8ca523550c56b4604dcd3d5"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/enclosure-product-loop/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "project-contract.json",
+        "source_path": "skills/enclosure-product-loop/project-contract.json",
+        "size": 1709,
+        "sha256": "a27d0b552bc3d9453c528fd4daf4cbde79bc26e54e8b19d8da074b5fe4fd2be7"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/enclosure-product-loop/reference.md",
+        "size": 1938,
+        "sha256": "b58ca371067740a70f97ebefe6aedd470a7156c83705218172b9596b3e1701c1"
+      }
+    ]
+  },
+  "enclosure-verify": {
+    "schema_version": 1,
+    "ref": {
+      "id": "enclosure-verify",
+      "source": "https://github.com/agent-skills-exchange/agent-enclosure-workflow",
+      "revision": "fa2f874795c9a577b35df8ab3336d9b26733314b",
+      "path": "skills/enclosure-verify",
+      "package_sha256": "f5c87118c27aee610cbd08c84f7f10ed8a766647d4fb522dca109d3ceb9f7604"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/enclosure-verify/SKILL.md",
+        "size": 2542,
+        "sha256": "94c11720af3131f4b1faf1d04696b41b16103f97e468b9177951222c29f48a25"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/enclosure-verify/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "project-contract.json",
+        "source_path": "skills/enclosure-verify/project-contract.json",
+        "size": 1261,
+        "sha256": "3fdbc0654a6f0140667a73734e49a273113d618c84304de30e103650d52623d9"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/enclosure-verify/reference.md",
+        "size": 4615,
+        "sha256": "01096c296b4b7b4d832125417fd6dead0ec0a5d17668700bad606d4bd907d766"
+      }
+    ]
+  },
+  "removable-lateral-bracing": {
+    "schema_version": 1,
+    "ref": {
+      "id": "removable-lateral-bracing",
+      "source": "https://github.com/agent-skills-exchange/agent-enclosure-workflow",
+      "revision": "fa2f874795c9a577b35df8ab3336d9b26733314b",
+      "path": "skills/removable-lateral-bracing",
+      "package_sha256": "0b143c9a1d38bcf7b328afe14b4a0cf2c9576ed22f5f21f1edc4fd9373ecaf29"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/removable-lateral-bracing/SKILL.md",
+        "size": 10031,
+        "sha256": "e2d163eb928dc234eef7192fc4d715ee1d0d0459a206091c35326795f63f35d3"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/removable-lateral-bracing/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      }
+    ]
+  },
+  "android-aosp-ci": {
+    "schema_version": 1,
+    "ref": {
+      "id": "android-aosp-ci",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/android-aosp-ci",
+      "package_sha256": "b2b7b73cea36933e1525b491def85f1fee82732fa1af44408fbaf34ad8af8281"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/android-aosp-ci/SKILL.md",
+        "size": 2728,
+        "sha256": "12a7167a6a0d881ed460d53ba897be392508de436a38e94fcc2db1bdc8a80933"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/android-aosp-ci/dependencies.json",
+        "size": 2251,
+        "sha256": "987681da2f62a1d7e1465d44116d5ab2fc6cef51cc22e7088e6d5bbe82d0adb6"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/android-aosp-ci/dependency-notes.md",
+        "size": 1598,
+        "sha256": "0d678e718d329bb550c1b32edafce8b5739a8e7c3706b3c16019320e31c8b742"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/android-aosp-ci/reference.md",
+        "size": 2808,
+        "sha256": "48860737e28e1829cb4c34264b802f6377162c54d2a835f936ffc66845b458aa"
+      }
+    ]
+  },
+  "android-flutter-lab": {
+    "schema_version": 1,
+    "ref": {
+      "id": "android-flutter-lab",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/android-flutter-lab",
+      "package_sha256": "b46b065ad389e32ddfac7a8b19b6e9a9550ac4a39fa51833f24ba326390af5c5"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/android-flutter-lab/SKILL.md",
+        "size": 2766,
+        "sha256": "085c59db5e1dd046001e818c03b8f69bf6870d8c0d08c1d7b7781af4f7e0892f"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/android-flutter-lab/dependencies.json",
+        "size": 3292,
+        "sha256": "193338cc3614e3cfdd78494e45ce8f8c57d3de76cacc198b15bbbf002593edcc"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/android-flutter-lab/dependency-notes.md",
+        "size": 1358,
+        "sha256": "f80e4dcd6b49cc8e73dc5007d6b07e45bdb6b468baa530af7852e68dd65106a9"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/android-flutter-lab/reference.md",
+        "size": 5025,
+        "sha256": "c6838110c29382e163f4402eba2f6fae56bbf362638856f78b838fe0a9b5babe"
+      },
+      {
+        "path": "scripts/start-emulator.sh",
+        "source_path": "skills/android-flutter-lab/scripts/start-emulator.sh",
+        "size": 749,
+        "sha256": "3b4faf404dcc304f03062d7d080b49fcf3c1f3c4f445154abfc21bf9cc2345e0"
+      }
+    ]
+  },
+  "audio-testing": {
+    "schema_version": 1,
+    "ref": {
+      "id": "audio-testing",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/audio-testing",
+      "package_sha256": "b65decaa2207d6fa5236edf365c2153c63942ef5213285e96e0d464c6fc04655"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/audio-testing/SKILL.md",
+        "size": 2044,
+        "sha256": "5ecef2a8956c900868fe661479aefe2c0666558240f3c832be044efb7ee6b06e"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/audio-testing/dependencies.json",
+        "size": 1829,
+        "sha256": "7adaec695b85dfa53dd2e0474d88fdfb59e6f78bfbeec2dba23018b5ef318869"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/audio-testing/dependency-notes.md",
+        "size": 970,
+        "sha256": "619ff6e83f5de660d0ed422788e2f24c981b3944065a020575a35e2284c20bbb"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/audio-testing/reference.md",
+        "size": 2632,
+        "sha256": "59a078c34034730f1a129ff5f07ed4405f30f9ee69e6820a309cb373ad9a400f"
+      },
+      {
+        "path": "scripts/assemble_test_conversation.py",
+        "source_path": "skills/audio-testing/scripts/assemble_test_conversation.py",
+        "size": 9192,
+        "sha256": "7d6e0559eb84eb9add2720812349591d8e03945b0661786d0ca1ae8c843a2932"
+      }
+    ]
+  },
+  "board-intake": {
+    "schema_version": 1,
+    "ref": {
+      "id": "board-intake",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/board-intake",
+      "package_sha256": "149b310f7841808c0fedabea589d11953f2fe05fd8592dcd73134a465f922e0d"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/board-intake/SKILL.md",
+        "size": 4710,
+        "sha256": "b6d9e9ad0e4d9ac8c20f07bc56264be1e9bb0fdb06c0af11fe1a990c3d427976"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/board-intake/dependencies.json",
+        "size": 2730,
+        "sha256": "4876ce53db7e753e8248a562370a401791f75c0c3f6ba8e37a5591d656d19231"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/board-intake/dependency-notes.md",
+        "size": 2801,
+        "sha256": "73ecdf0a2cb87072e99b03da4cbed3fb8609ae2922cc40512fe7cf7e9a074820"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/board-intake/reference.md",
+        "size": 7204,
+        "sha256": "626868ff57280f36f899e44b1ae525a28a9b29f20e899026830ee541dcd9bf53"
+      }
+    ]
+  },
+  "bsp-screen-support": {
+    "schema_version": 1,
+    "ref": {
+      "id": "bsp-screen-support",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/bsp-screen-support",
+      "package_sha256": "a32e26a4de5f181ce158570a513ce53f50ed4d684139d0713266a45d58f768b0"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/bsp-screen-support/SKILL.md",
+        "size": 5960,
+        "sha256": "529adbc1765cff04119ffcd7d81791522c5539419bf199a42f3038c9c55fa0ce"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "source_path": "skills/bsp-screen-support/agents/openai.yaml",
+        "size": 237,
+        "sha256": "f17b194f46fed94878285d1fb7438aae7b9ca2c60e518464253e87ab00b9e86b"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/bsp-screen-support/dependencies.json",
+        "size": 1378,
+        "sha256": "5834159b388994ee7d4c7e9c194acb6279a3f777b91f994797343e895dc3b962"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/bsp-screen-support/dependency-notes.md",
+        "size": 1495,
+        "sha256": "fd62688f5ba591a5ea10ad6eb6c938cb8257202a0467b295957534008c3f0091"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/bsp-screen-support/reference.md",
+        "size": 2200,
+        "sha256": "92c5a74fda86dfc3b5f0db98afa2b94bf013989b36b90474ada26061fc286549"
+      },
+      {
+        "path": "references/nxp-imx-display-handoff.md",
+        "source_path": "skills/bsp-screen-support/references/nxp-imx-display-handoff.md",
+        "size": 5546,
+        "sha256": "f6850a9f8f2a2df1908e8644505c9ddd31bc045412b676dcd83f4d921a8f7ba0"
+      },
+      {
+        "path": "references/panel-profile.md",
+        "source_path": "skills/bsp-screen-support/references/panel-profile.md",
+        "size": 1537,
+        "sha256": "89357af05539b6f72c7e90b63acbc8971344ed4a376029ea0ed3a08e61432fe0"
+      }
+    ]
+  },
+  "bsp-splashscreen": {
+    "schema_version": 1,
+    "ref": {
+      "id": "bsp-splashscreen",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/bsp-splashscreen",
+      "package_sha256": "1931773e8b6d475d9069d1079ac64776e8392fefd109fb61b6441c7d2716812a"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/bsp-splashscreen/SKILL.md",
+        "size": 5874,
+        "sha256": "7ba0deb4ce44baf3714a7650bcd7ae513ac00a03c941272d5c0eb70f5352961e"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "source_path": "skills/bsp-splashscreen/agents/openai.yaml",
+        "size": 212,
+        "sha256": "33142260bcb61490b292daf4d304024428ea25a4e41c98f70e585ad5850c40c3"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/bsp-splashscreen/dependencies.json",
+        "size": 2333,
+        "sha256": "37f81a1bc04d1999559d8f2756e2eaec4b3b1dc6eb478ca0d3b8b64ce1b5f7c6"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/bsp-splashscreen/dependency-notes.md",
+        "size": 2506,
+        "sha256": "c4da3237a8ae147dbee971dfe73c1f76d937475999452c3c0e5bd183bb9f8b65"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/bsp-splashscreen/reference.md",
+        "size": 149,
+        "sha256": "ddc49ab01912fbcf3726e11c0e673b38f1630f6c49cb6fe318fefbc62baa1df9"
+      },
+      {
+        "path": "references/drm-handoff.md",
+        "source_path": "skills/bsp-splashscreen/references/drm-handoff.md",
+        "size": 6849,
+        "sha256": "a18a8a1744477f92121501d91871b976a114891f5d4bf47a332a62c530fe766b"
+      }
+    ]
+  },
+  "bus-pirate-lab": {
+    "schema_version": 1,
+    "ref": {
+      "id": "bus-pirate-lab",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/bus-pirate-lab",
+      "package_sha256": "faa829fbc7ee83dd32ad2843c9520f3e3e94a01584898c055b86a6d6d8f92c38"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/bus-pirate-lab/SKILL.md",
+        "size": 3335,
+        "sha256": "7b6b4a5d66588e6e0cb9ec92cd0a7082a8ed5042a12c0f35e8de8ff9e1f9b715"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/bus-pirate-lab/dependencies.json",
+        "size": 2023,
+        "sha256": "1db8322ebaceaa03a2ee757a7503730db8a5f6f16b1d9e4040c82c8ba8186a6e"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/bus-pirate-lab/dependency-notes.md",
+        "size": 4492,
+        "sha256": "db6cbbf4fce8654521b86ba90bf69258864acd046bf78c39db5f53ae7a78b976"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/bus-pirate-lab/reference.md",
+        "size": 7611,
+        "sha256": "8460515bb0353d4cdb30537b7cd7c952c66daf645b31915c00d5bf3a7064e9f3"
+      },
+      {
+        "path": "scripts/bp6",
+        "source_path": "skills/bus-pirate-lab/scripts/bp6",
+        "size": 21222,
+        "sha256": "93edd6d4d414a0bfaa7fff4ccba98bc9fbadd31c3bafabb0ddd69a0f18b39bea"
+      }
+    ]
+  },
+  "cannelloni": {
+    "schema_version": 1,
+    "ref": {
+      "id": "cannelloni",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/cannelloni",
+      "package_sha256": "785ea8c123868a2e95bf846a227eaa9fbec6d83564fdb7df8a2680bbb7819302"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/cannelloni/SKILL.md",
+        "size": 4017,
+        "sha256": "1cf21f00d46ea6bbd1aa5ed279dc1879cad74d53c8bf64a3dc8b1d5bea212b70"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/cannelloni/dependencies.json",
+        "size": 1831,
+        "sha256": "5583e8f0c19d3504d03abfabac83320d68994c3ed4e3c10684aab1f82196d09b"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/cannelloni/dependency-notes.md",
+        "size": 1277,
+        "sha256": "69b2487b0630976026c827d2e16ec1ed5e51dee706b63788849443d1c475a49f"
+      }
+    ]
+  },
+  "cursor-sdk": {
+    "schema_version": 1,
+    "ref": {
+      "id": "cursor-sdk",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/cursor-sdk",
+      "package_sha256": "b16d8c4715a626047a4e71c2ccb7cee7fb916364f627f3cd70fa27dc1931fcc8"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/cursor-sdk/SKILL.md",
+        "size": 1720,
+        "sha256": "7c2e0b04d405add6f8468a9ecf5312652357c8299b267689cbb86f5c74b612b4"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/cursor-sdk/dependencies.json",
+        "size": 2862,
+        "sha256": "ca02df964564d06ffc0848d0a0f8f81899d1e4f9d4771a116d16c87f7b5d55ca"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/cursor-sdk/dependency-notes.md",
+        "size": 1348,
+        "sha256": "0a0a91282587e7debbbc86cadd30014709ba50af3e036850dac60e488ba5ec66"
+      },
+      {
+        "path": "ops-and-troubleshooting.md",
+        "source_path": "skills/cursor-sdk/ops-and-troubleshooting.md",
+        "size": 4114,
+        "sha256": "482fc7e985d2c4ec8f177f2fa75dce7a366421beb137ef838e87308b430d7993"
+      },
+      {
+        "path": "patterns.md",
+        "source_path": "skills/cursor-sdk/patterns.md",
+        "size": 4064,
+        "sha256": "6d34aa5407d736fd02647a8df1955f53db4e0ea80caacde96cc16c8e165ad1b2"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/cursor-sdk/reference.md",
+        "size": 1564,
+        "sha256": "bea736bc80280931a01b7654bc56416ce8f436f2be1ece46808361a8951d41ee"
+      },
+      {
+        "path": "runtime-and-language.md",
+        "source_path": "skills/cursor-sdk/runtime-and-language.md",
+        "size": 3670,
+        "sha256": "cbac0b2646ad3afe46c439bebef4850dbf7e7768c57a33d1a1cbbd004f24a8b2"
+      }
+    ]
+  },
+  "embedded-boot-profiling": {
+    "schema_version": 1,
+    "ref": {
+      "id": "embedded-boot-profiling",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/embedded-boot-profiling",
+      "package_sha256": "1ebf3e1d007b6f86268e8fa74ffd72180398e4098e78085390cdba6f423092b9"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/embedded-boot-profiling/SKILL.md",
+        "size": 4328,
+        "sha256": "acf12a2a33e8e98fdf837c967335d47d2d7c7781a06ee539a27730b2229100f8"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "source_path": "skills/embedded-boot-profiling/agents/openai.yaml",
+        "size": 246,
+        "sha256": "1095deb579c732026c58a1b64442a8952565d6dc477ebaef041654f5ea6aff2b"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/embedded-boot-profiling/dependencies.json",
+        "size": 1367,
+        "sha256": "18c28585b9e1b93047be73f45858f61ba033f13276e53ac015dce5e6e0bab171"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/embedded-boot-profiling/dependency-notes.md",
+        "size": 1298,
+        "sha256": "08d468f4410ee9a436b4a4f3a1906b3cd3f18f59cf4c5cf64a1242cf36fd2f39"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/embedded-boot-profiling/reference.md",
+        "size": 164,
+        "sha256": "00e9249fba22bb3327f166ccf8f5e5259aba92070db37c5d4fb46c2acfd77a50"
+      },
+      {
+        "path": "references/report-template.md",
+        "source_path": "skills/embedded-boot-profiling/references/report-template.md",
+        "size": 1318,
+        "sha256": "443565f4f26d158c97d2101f8865d070601af49a8fa14128b98222c73453825a"
+      }
+    ]
+  },
+  "embedded-engineer": {
+    "schema_version": 1,
+    "ref": {
+      "id": "embedded-engineer",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/embedded-engineer",
+      "package_sha256": "52400e567a3b67099e7c4971260f51bf402a3d976f0e9f9e06e36359fb3408e9"
+    },
+    "files": [
+      {
+        "path": "README.md",
+        "source_path": "skills/embedded-engineer/README.md",
+        "size": 4224,
+        "sha256": "c4d7db22e019c743814f004af520c82fec013a3a2d6f2586ae19c5de281b6afd"
+      },
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/embedded-engineer/SKILL.md",
+        "size": 10695,
+        "sha256": "f385151058a086b3782375e0fe89141c483dc8289085ab4d47aabf734f595733"
+      },
+      {
+        "path": "ci-release-proof-ladder.md",
+        "source_path": "skills/embedded-engineer/ci-release-proof-ladder.md",
+        "size": 10274,
+        "sha256": "71db96b9f279b5a8a2097c2613fc1765d8c07aa0debce2b0887ce7f44e1d97c6"
+      },
+      {
+        "path": "container-ci-bootstrap-and-runner-discovery.md",
+        "source_path": "skills/embedded-engineer/container-ci-bootstrap-and-runner-discovery.md",
+        "size": 2329,
+        "sha256": "259be75fb40129f8654355fc693e50b2bc65f5a6dbfc23aa1a7085fc5fd23588"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/embedded-engineer/dependencies.json",
+        "size": 2923,
+        "sha256": "897b7d70f0df1093ecc365d0881a69952b9bbbca2fa4e8f915a149e140f529b2"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/embedded-engineer/dependency-notes.md",
+        "size": 8248,
+        "sha256": "f22fe6f7d1af0273d2974887a2c2b0a3f9dd4ecbc4e862286d3fb749294c84b8"
+      },
+      {
+        "path": "development-speed-ladder.md",
+        "source_path": "skills/embedded-engineer/development-speed-ladder.md",
+        "size": 8984,
+        "sha256": "941180f67d02c771a4d4176995930a9bae6b897de5372855c806445fc604925f"
+      },
+      {
+        "path": "display-pmu-bench.md",
+        "source_path": "skills/embedded-engineer/display-pmu-bench.md",
+        "size": 6472,
+        "sha256": "f788b0f889b0ecec7349a404c3e3cde7c359175d641285a9ef8486c5c6ceab51"
+      },
+      {
+        "path": "firmware-update-validation.md",
+        "source_path": "skills/embedded-engineer/firmware-update-validation.md",
+        "size": 11463,
+        "sha256": "47ec32ddcfe6a5b09b6ccb6e29cc32a2cab043f018f87326f290c513d1a1ec52"
+      },
+      {
+        "path": "flash-endurance.md",
+        "source_path": "skills/embedded-engineer/flash-endurance.md",
+        "size": 3026,
+        "sha256": "654691030595138822f4ceaaac92dd492cfb6dd85140146a01d3e71c6b6479c8"
+      },
+      {
+        "path": "foundries-ci.md",
+        "source_path": "skills/embedded-engineer/foundries-ci.md",
+        "size": 21145,
+        "sha256": "76648539a1c204737ffba0380637d4dceff59fba35c713cfc61de72df88cc36e"
+      },
+      {
+        "path": "github-ci.md",
+        "source_path": "skills/embedded-engineer/github-ci.md",
+        "size": 7714,
+        "sha256": "fc62cc6cfce2cc5b04b06515ffdb1f488cd58ad448aa8a9e1e2d36c5b7ed3f27"
+      },
+      {
+        "path": "hardware-doc-reading.md",
+        "source_path": "skills/embedded-engineer/hardware-doc-reading.md",
+        "size": 10570,
+        "sha256": "2548ed036ccf2b572da329b0cb6332958b74d122b8ae1a86570d18b2f1b5be00"
+      },
+      {
+        "path": "hotpatching.md",
+        "source_path": "skills/embedded-engineer/hotpatching.md",
+        "size": 3839,
+        "sha256": "2877cfd50cf41063377919f5ff5e459c598b93747d360ce3160f994371196fc5"
+      },
+      {
+        "path": "layer-adoption-gate.md",
+        "source_path": "skills/embedded-engineer/layer-adoption-gate.md",
+        "size": 9139,
+        "sha256": "83ee70fd4d357c9e2f885ae43d3f4e34e8f2b2c4449e470e60b7913cc6038f96"
+      },
+      {
+        "path": "network-audio-bench.md",
+        "source_path": "skills/embedded-engineer/network-audio-bench.md",
+        "size": 2705,
+        "sha256": "190acd2d779142d225ed4b95a63ccc360956705a53735aa111bd298fe9d3e669"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/embedded-engineer/reference.md",
+        "size": 15407,
+        "sha256": "c7e49b30fbc0d1ddcacbeafdc73efd4da1ce01d52e6ff560fd1c1ccfcf5424eb"
+      },
+      {
+        "path": "remote-debugging.md",
+        "source_path": "skills/embedded-engineer/remote-debugging.md",
+        "size": 3969,
+        "sha256": "ec5435b90d4cef963cf8a6714c20b6c298fef4843bb78a1117af685a9baffbd9"
+      },
+      {
+        "path": "repo-policy.md",
+        "source_path": "skills/embedded-engineer/repo-policy.md",
+        "size": 4388,
+        "sha256": "c5f8f68534f92e037366b41bf1fd85be7174170d90a6760b1a3d935cbf895f24"
+      },
+      {
+        "path": "resource-usage-analysis.md",
+        "source_path": "skills/embedded-engineer/resource-usage-analysis.md",
+        "size": 5896,
+        "sha256": "04ff658a8c1545e12e3ad39655a7b9267d0112cced4a0213c4844a2a56cefe71"
+      },
+      {
+        "path": "retained-rtt-capacity-proof.md",
+        "source_path": "skills/embedded-engineer/retained-rtt-capacity-proof.md",
+        "size": 5469,
+        "sha256": "c253d3434f77f433a4c8bfe86d50f68fa944d3f9b35921a7f10bbac2fb16aec4"
+      },
+      {
+        "path": "rootfs-provenance.md",
+        "source_path": "skills/embedded-engineer/rootfs-provenance.md",
+        "size": 4129,
+        "sha256": "4b414fe41f8319bc22b38c7e2fb1dc4aa6a9db49fb24516fce5c8b795b5be620"
+      },
+      {
+        "path": "session-tuning.md",
+        "source_path": "skills/embedded-engineer/session-tuning.md",
+        "size": 2224,
+        "sha256": "33f33b3ae57537328e11cbe0417a7a8aab5b71e0752042014e296a1e51e2b941"
+      },
+      {
+        "path": "stack-safety.md",
+        "source_path": "skills/embedded-engineer/stack-safety.md",
+        "size": 6256,
+        "sha256": "3f8dbc13256a7cbb9a57294ac02ae68fde987dc01da8418828f0180a583a47c5"
+      },
+      {
+        "path": "workflow-templates.md",
+        "source_path": "skills/embedded-engineer/workflow-templates.md",
+        "size": 2017,
+        "sha256": "404f2a1c23743ae3e7aae5ce48610704289e74ebe5f06abcd11af78b5f69bebc"
+      }
+    ]
+  },
+  "godot": {
+    "schema_version": 1,
+    "ref": {
+      "id": "godot",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/godot",
+      "package_sha256": "3d3ab6f6a58d087a3a545489bdb0fe7a8cbd155f5cfef46726b3c9d3859a1444"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/godot/SKILL.md",
+        "size": 6574,
+        "sha256": "62ac87743795099e6ce0dc8c2d5df857c68f5f9d07250395351894286c06998b"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/godot/dependencies.json",
+        "size": 2355,
+        "sha256": "323a5dc187217eb22a7dab51aaf92a6b1a79480ebedfe609c8f54f782f89c731"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/godot/dependency-notes.md",
+        "size": 1300,
+        "sha256": "7e22a6e993e06cff24fa93a52c8593185677284216f26c4341f713709d9cbd09"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/godot/reference.md",
+        "size": 6886,
+        "sha256": "23513070f401fb82af8fe9abfb831f7edb65b340a7b3ac44dc46f9260be59662"
+      },
+      {
+        "path": "references/application-ui-and-product-demos.md",
+        "source_path": "skills/godot/references/application-ui-and-product-demos.md",
+        "size": 3419,
+        "sha256": "044587fe910ba65583ee0bf425531b899ecd7ef111eaa12757344f8a8052fc3e"
+      }
+    ]
+  },
+  "imx-low-power-core": {
+    "schema_version": 1,
+    "ref": {
+      "id": "imx-low-power-core",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/imx-low-power-core",
+      "package_sha256": "6216c064742ee6a308ce24d7ea7853f694c6df5a17e0cf0ffcbb743973b3d3db"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/imx-low-power-core/SKILL.md",
+        "size": 2742,
+        "sha256": "8d4b28bc7e88c16b64c999d1a6a5fa0d1777490e4cfab0b00e76e5ce9d4141ff"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/imx-low-power-core/dependencies.json",
+        "size": 908,
+        "sha256": "9ae45df282c987bd6f71ac13998d6f58fa956f231d428f8d1b3895603f53f1b7"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/imx-low-power-core/dependency-notes.md",
+        "size": 1330,
+        "sha256": "c823216ddaffdbaeababc25ad36c3db6e805c2f0d071d0d6a374f8bc46da8ef9"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/imx-low-power-core/reference.md",
+        "size": 182,
+        "sha256": "7a842189c3c82a47456a1435850af3e20367d5ab8cad42fc9ad9de6a629d0564"
+      }
+    ]
+  },
+  "lmp-board-bringup": {
+    "schema_version": 1,
+    "ref": {
+      "id": "lmp-board-bringup",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/lmp-board-bringup",
+      "package_sha256": "f813fe58f643e64dbb2aa2ce24c70f49db120c3a09f1d77a30a3c9df9c439b54"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/lmp-board-bringup/SKILL.md",
+        "size": 3577,
+        "sha256": "09b4cdab7f24e36bdcba9f755d4e666e0406362bebf50a1081af337c2a309659"
+      },
+      {
+        "path": "bsp-checklist.md",
+        "source_path": "skills/lmp-board-bringup/bsp-checklist.md",
+        "size": 3696,
+        "sha256": "663f965d992844aaca6fcb145497c2edcb7309e279e0848c1f55cae007801b1c"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/lmp-board-bringup/dependencies.json",
+        "size": 2022,
+        "sha256": "9c2d1bca83e8eebc308fa88694be1c83996b6bfef4699546defc6a06355ed045"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/lmp-board-bringup/dependency-notes.md",
+        "size": 3216,
+        "sha256": "dafcde580b2b924316a52e127fad3c1c5022503693ac9ce6a17dce1fddc3deff"
+      },
+      {
+        "path": "flash-loop.md",
+        "source_path": "skills/lmp-board-bringup/flash-loop.md",
+        "size": 6842,
+        "sha256": "a3ec0d0d1a827a2d14db5bc882873758ffa2d8fc08c70ea90d387ea35ddc0081"
+      },
+      {
+        "path": "imx8mm-uuu-fastboot.md",
+        "source_path": "skills/lmp-board-bringup/imx8mm-uuu-fastboot.md",
+        "size": 8070,
+        "sha256": "6c87c00c22f0c5b4fb7555aaf6f064689c77e7e145cdac254d9ff151f963f944"
+      },
+      {
+        "path": "imx93-uuu-fastboot.md",
+        "source_path": "skills/lmp-board-bringup/imx93-uuu-fastboot.md",
+        "size": 10895,
+        "sha256": "ea4b51522d3f1c27d2a8dbe189143c9926c65f3d712a227bc2640d600299b073"
+      },
+      {
+        "path": "imx95-pitfalls.md",
+        "source_path": "skills/lmp-board-bringup/imx95-pitfalls.md",
+        "size": 10797,
+        "sha256": "9c205143df66eaf3acdddc28593df04c08206b25b461256c7f3049e2b67673a9"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/lmp-board-bringup/reference.md",
+        "size": 2306,
+        "sha256": "ffc78859d1ba98a21d28aa76d6d3842d1977d8de53bb3d8dffeab731fda47775"
+      }
+    ]
+  },
+  "mcu-low-power": {
+    "schema_version": 1,
+    "ref": {
+      "id": "mcu-low-power",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/mcu-low-power",
+      "package_sha256": "ab54946d89d4357509c4ed62a29ca2bc8a8e15031658961a7b32aa85257d4410"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/mcu-low-power/SKILL.md",
+        "size": 2504,
+        "sha256": "256de1df0126407cec989ec069c852095b1e1e17ae8fcbf10f246b545c810981"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/mcu-low-power/dependencies.json",
+        "size": 914,
+        "sha256": "16786ae6148c567fc1b4df8f6b033321769d39a763b2ef3179a8e63bfc3f7302"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/mcu-low-power/dependency-notes.md",
+        "size": 1466,
+        "sha256": "6ff113f9a41cdd4fb51a071735c8f88d3877278b03d2fda9719ecb379c1362f8"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/mcu-low-power/reference.md",
+        "size": 5478,
+        "sha256": "5e35cc9cc91ae212b3f32d1c7d1b953b5e315fcdfa6e681a262e14493b7a7b1e"
+      }
+    ]
+  },
+  "mobile-app-release": {
+    "schema_version": 1,
+    "ref": {
+      "id": "mobile-app-release",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/mobile-app-release",
+      "package_sha256": "0fe1a52bebcf67413906c424cb6ea9c02576d30903a0b99dfccf2a63fc848284"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/mobile-app-release/SKILL.md",
+        "size": 4219,
+        "sha256": "516e694ae99357a41e2d0fbf8ce9dd527f0e31347d1ba05d671944e5ade99d7a"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/mobile-app-release/dependencies.json",
+        "size": 2356,
+        "sha256": "db68fa074d1c97e0263233b93931337c8cb62770becd029bf597eac7aece57a0"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/mobile-app-release/dependency-notes.md",
+        "size": 1414,
+        "sha256": "526442a305dbafb765de70e29c8a39d3f6bd67a2e3ce0419adef0bc6c311a682"
+      }
+    ]
+  },
+  "nix-devshell": {
+    "schema_version": 1,
+    "ref": {
+      "id": "nix-devshell",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/nix-devshell",
+      "package_sha256": "b52e616d406c3a0b4c8a7e965794431efa27a048fff8ef7ea75298d94a44586b"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/nix-devshell/SKILL.md",
+        "size": 4476,
+        "sha256": "023622f5f34badb61dd0182b461a24d10b39fd51c95c97d2c5d91a4fce96f5e4"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/nix-devshell/dependencies.json",
+        "size": 1830,
+        "sha256": "49f50e7d276da2926b1dd2c04cf668bac6b55e1f27587ef021e0df5b5c5d1cd9"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/nix-devshell/dependency-notes.md",
+        "size": 3153,
+        "sha256": "e767d34e15261cc1f11cac15d5b97ecaa1842c4cccc295610f39c4ac58299008"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/nix-devshell/reference.md",
+        "size": 5234,
+        "sha256": "5ea99fed40fe06f0a2855b786ae98922e47293efe866b5e3048b195ff08d5f5f"
+      }
+    ]
+  },
+  "renode": {
+    "schema_version": 1,
+    "ref": {
+      "id": "renode",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/renode",
+      "package_sha256": "e837fce53149474e32e1b44934f312a0c980ae2aa1a4c7986430389cd4347e0a"
+    },
+    "files": [
+      {
+        "path": ".gitignore",
+        "source_path": "skills/renode/.gitignore",
+        "size": 138,
+        "sha256": "d617e5ac7d4778b27b0353a29aec3fceceb5ce472be82d3ed8b5d4da5ee4173a"
+      },
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/renode/SKILL.md",
+        "size": 3401,
+        "sha256": "96651fcd1ebb4d2163aced17ea3bd289668b7cba6e56f4c2d974ac290b1e4b41"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/renode/dependencies.json",
+        "size": 2542,
+        "sha256": "5c92bd15e0c210ebe2548b5b41666cae26f1e3c818cc48395a24be4430dd0bb9"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/renode/dependency-notes.md",
+        "size": 6680,
+        "sha256": "58c0de08e63aba306705bf435dd36a0c339a34aad510d66ac55e3bd0074ed889"
+      },
+      {
+        "path": "platforms/frdm_imxrt1186.repl",
+        "source_path": "skills/renode/platforms/frdm_imxrt1186.repl",
+        "size": 7580,
+        "sha256": "7d70d45900a3d2a6414f698ef384e086779c9d1d914df31f5dbd07472700d0ad"
+      },
+      {
+        "path": "platforms/frdm_imxrt1186.robot",
+        "source_path": "skills/renode/platforms/frdm_imxrt1186.robot",
+        "size": 845,
+        "sha256": "c097d336479d8ec1b5192f98f680af864bc75ca3685001ef2b0d4b6a7efb96fd"
+      },
+      {
+        "path": "platforms/frdm_mcxn947_cpu0.repl",
+        "source_path": "skills/renode/platforms/frdm_mcxn947_cpu0.repl",
+        "size": 2635,
+        "sha256": "84f15c5ab0fc62238c2cffbd803e8d31f24396bdd9c0553f550835ff4767fcb9"
+      },
+      {
+        "path": "platforms/frdm_mcxn947_flexcan1_stub.repl",
+        "source_path": "skills/renode/platforms/frdm_mcxn947_flexcan1_stub.repl",
+        "size": 501,
+        "sha256": "3deb52efbcd695307da1ea577cedc4b8fd38866477e1c709efc2756b0a76857b"
+      },
+      {
+        "path": "platforms/frdm_mcxw23-hello.robot",
+        "source_path": "skills/renode/platforms/frdm_mcxw23-hello.robot",
+        "size": 849,
+        "sha256": "a45976968e49eaa7216b32a542fd3b8a761770cf93990d9f6008278616f09456"
+      },
+      {
+        "path": "platforms/frdm_mcxw23.repl",
+        "source_path": "skills/renode/platforms/frdm_mcxw23.repl",
+        "size": 3324,
+        "sha256": "bd8eae7876d2c3d1635a98b83d1f557e940908853fee1fda6f28f8fcf1edf323"
+      },
+      {
+        "path": "platforms/frdm_mcxw23_sensor.repl",
+        "source_path": "skills/renode/platforms/frdm_mcxw23_sensor.repl",
+        "size": 4264,
+        "sha256": "0323d621278657a856124514d37559d694ac2124576b64bda887c939aff7221d"
+      },
+      {
+        "path": "platforms/philosophers.robot",
+        "source_path": "skills/renode/platforms/philosophers.robot",
+        "size": 844,
+        "sha256": "342bbbcf6a49d1f5d035ef48b4c053f02080abe46857a21af99f406fd4c47829"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/renode/reference.md",
+        "size": 3940,
+        "sha256": "1dcd4c6948ac1921e637fe0d003a93cc1f87b7c06181c6dadcf2d38a4bd2ad5e"
+      },
+      {
+        "path": "scripts/canhub_tap.py",
+        "source_path": "skills/renode/scripts/canhub_tap.py",
+        "size": 975,
+        "sha256": "94aa9eda952a70400ecc93e008cea20446706c16ca66cff5ef1a5fe9bae44dc8"
+      },
+      {
+        "path": "scripts/find-vtor.py",
+        "source_path": "skills/renode/scripts/find-vtor.py",
+        "size": 2151,
+        "sha256": "61095f0200e87e9fa9e9801fd36eaf766ca9d04a9364107e4ec7a33f7fbaaeb2"
+      },
+      {
+        "path": "scripts/ident_chain.py",
+        "source_path": "skills/renode/scripts/ident_chain.py",
+        "size": 1056,
+        "sha256": "6f95c99561aa0fbb8ba38de2bd95a48dba6e6deca8db06fcba1d1e5175252c7d"
+      },
+      {
+        "path": "scripts/pydev/mcxn947_gpio0.py",
+        "source_path": "skills/renode/scripts/pydev/mcxn947_gpio0.py",
+        "size": 1300,
+        "sha256": "ec75988560ee97b3eb2c0710fb160762caeb1ff505a334475c8cd429464c4fa7"
+      },
+      {
+        "path": "scripts/pydev/mcxn947_lpflexcomm.py",
+        "source_path": "skills/renode/scripts/pydev/mcxn947_lpflexcomm.py",
+        "size": 513,
+        "sha256": "c1abeaefcc6d7b68b804211ebe30a41c49bc935991d1c43b96fd38625fa3154f"
+      },
+      {
+        "path": "scripts/pydev/mcxn947_scg.py",
+        "source_path": "skills/renode/scripts/pydev/mcxn947_scg.py",
+        "size": 822,
+        "sha256": "28d9eaf95994cd3a8a97e23c786b46ec692d0cd6c58c771ab99e49b7d375ce06"
+      },
+      {
+        "path": "scripts/pydev/mcxn947_spc.py",
+        "source_path": "skills/renode/scripts/pydev/mcxn947_spc.py",
+        "size": 475,
+        "sha256": "c4ec7f9f6a2b181edef8cfe8c8cdcc5bc6e16d3291896064df631fdde9cfec78"
+      },
+      {
+        "path": "scripts/pydev/mcxn947_syscon.py",
+        "source_path": "skills/renode/scripts/pydev/mcxn947_syscon.py",
+        "size": 1127,
+        "sha256": "5ce14cc691da3abe30d561d097556553062a6784365263feff1153f9538e86a6"
+      },
+      {
+        "path": "scripts/pydev/mcxw23_anactrl.py",
+        "source_path": "skills/renode/scripts/pydev/mcxw23_anactrl.py",
+        "size": 405,
+        "sha256": "9d6c4560f50e73e7b0ebbfb13515551ca25f6b1dc1df1cd8e226f45a0956ded0"
+      },
+      {
+        "path": "scripts/pydev/mcxw23_flexcomm_i2c.py",
+        "source_path": "skills/renode/scripts/pydev/mcxw23_flexcomm_i2c.py",
+        "size": 5771,
+        "sha256": "1c94821a8289491855fd3ad31d5d7ddf5f83f54754f77616777d3a3e312ceab5"
+      },
+      {
+        "path": "scripts/pydev/mcxw23_flexcomm_spi.py",
+        "source_path": "skills/renode/scripts/pydev/mcxw23_flexcomm_spi.py",
+        "size": 9140,
+        "sha256": "a8b1f523dba6403d2f40e48353045caeaee9773ed0ef6d4b99875a9e5624c1a6"
+      },
+      {
+        "path": "scripts/pydev/mcxw23_lpc_gpio.py",
+        "source_path": "skills/renode/scripts/pydev/mcxw23_lpc_gpio.py",
+        "size": 2161,
+        "sha256": "ac45190827cfab30e9efb0a7b953821a0f5d16f0fad9e688bf041dacb6161ba3"
+      },
+      {
+        "path": "scripts/pydev/mcxw23_pmc.py",
+        "source_path": "skills/renode/scripts/pydev/mcxw23_pmc.py",
+        "size": 824,
+        "sha256": "50326789f9fb7439363be1e5bc1650bfb4ea957f33775af6b4bed102f994fafe"
+      },
+      {
+        "path": "scripts/pydev/mcxw23_radio.py",
+        "source_path": "skills/renode/scripts/pydev/mcxw23_radio.py",
+        "size": 1367,
+        "sha256": "0f3b08d1e18a19a8188152ac17ed4c3ee7dee682113fd711cde3a087566929fc"
+      },
+      {
+        "path": "scripts/pydev/mcxw23_radio_phy.py",
+        "source_path": "skills/renode/scripts/pydev/mcxw23_radio_phy.py",
+        "size": 373,
+        "sha256": "3c92558ff6de294e540952e4d3b7f248991964f1145b1966a6b28a8382e1f2b5"
+      },
+      {
+        "path": "scripts/pydev/mcxw23_radio_phy_done.py",
+        "source_path": "skills/renode/scripts/pydev/mcxw23_radio_phy_done.py",
+        "size": 110,
+        "sha256": "c6519c8f5799fac188e13b0609a9264d10792151ad9c0ff634a65bedbe6a572c"
+      },
+      {
+        "path": "scripts/pydev/mcxw23_syscon.py",
+        "source_path": "skills/renode/scripts/pydev/mcxw23_syscon.py",
+        "size": 943,
+        "sha256": "e817afc5cfb6e65ef0b9f875949e8fb2347c9a4696468ee4b5b7fcb1e2411a9e"
+      },
+      {
+        "path": "scripts/pydev/mcxw23_trng.py",
+        "source_path": "skills/renode/scripts/pydev/mcxw23_trng.py",
+        "size": 687,
+        "sha256": "2c41d1e669e2cda102ee9cf865d918533002199d9e5bc7f41973822c1550b1f1"
+      },
+      {
+        "path": "scripts/pydev/mcxw23_usart.py",
+        "source_path": "skills/renode/scripts/pydev/mcxw23_usart.py",
+        "size": 1699,
+        "sha256": "949c387bc79a74aacd66570ded904c29b4b1fd8761f7213d2a703d0d50e5087f"
+      },
+      {
+        "path": "scripts/pydev/rt118x_anatop.py",
+        "source_path": "skills/renode/scripts/pydev/rt118x_anatop.py",
+        "size": 802,
+        "sha256": "4fee364bf5ea4ba1cf496cf8bd2fba75b7078b428c95c1ee27cb9e16154a503b"
+      },
+      {
+        "path": "scripts/pydev/rt118x_ccm.py",
+        "source_path": "skills/renode/scripts/pydev/rt118x_ccm.py",
+        "size": 281,
+        "sha256": "9c9c023110e892b115babf0df9c86c8eab6468e4e4e88af6adf02ca8de62d636"
+      },
+      {
+        "path": "scripts/pydev/rt118x_flexcan.py",
+        "source_path": "skills/renode/scripts/pydev/rt118x_flexcan.py",
+        "size": 878,
+        "sha256": "b9c8326877aed0b88d3646c71127f09edd341f329b76db2a55ddda738c1ddda9"
+      },
+      {
+        "path": "scripts/pydev/rt118x_gpc.py",
+        "source_path": "skills/renode/scripts/pydev/rt118x_gpc.py",
+        "size": 301,
+        "sha256": "d2f52744e7e58a0ba0cabd6b449c18f00a0f552f0f8c57bd732def595f05202a"
+      },
+      {
+        "path": "scripts/pydev/rt118x_s3mu.py",
+        "source_path": "skills/renode/scripts/pydev/rt118x_s3mu.py",
+        "size": 979,
+        "sha256": "6cd7d7bd04fa74bce2a294a1697ee26675a4c3d3d8b1851424d96189138ed666"
+      },
+      {
+        "path": "scripts/pydev/rt118x_xcache.py",
+        "source_path": "skills/renode/scripts/pydev/rt118x_xcache.py",
+        "size": 223,
+        "sha256": "d30a9e9848d6b48da9e2d732e9e538ae826b262dd6afc494cf52d4c80a02dcb3"
+      }
+    ]
+  },
+  "u-boot": {
+    "schema_version": 1,
+    "ref": {
+      "id": "u-boot",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/u-boot",
+      "package_sha256": "58bd6d7161b5543c04d30878eba3f9ee473eed6f82936e253c80f520f7199424"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/u-boot/SKILL.md",
+        "size": 5315,
+        "sha256": "00db10dacc7cde63c43cffb4886565d303aa3e4db7422dd10f11b1aa21d0e166"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/u-boot/dependencies.json",
+        "size": 1398,
+        "sha256": "9e20756f4fb88671403227dd16abf524a71f1b02b574e59ec497568551301ad9"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/u-boot/dependency-notes.md",
+        "size": 1211,
+        "sha256": "cc58be192f15becf3a6a04c92eee01121c88f6c34a56af3ca982da7ef1500d98"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/u-boot/reference.md",
+        "size": 199,
+        "sha256": "d65126355a89caab2709690594cadcc0e64c09148b5deecd4d67f746f7a9c9df"
+      },
+      {
+        "path": "references/early-display.md",
+        "source_path": "skills/u-boot/references/early-display.md",
+        "size": 1366,
+        "sha256": "8eae39b1339c9afe7efe82007b03a157aab1557394c0831c802b795536192477"
+      },
+      {
+        "path": "references/one-shot-testing.md",
+        "source_path": "skills/u-boot/references/one-shot-testing.md",
+        "size": 1953,
+        "sha256": "e4edfc6a1e86391155cdc37b5141bb3b8d3171e83ae6012357d29ffb47d57c20"
+      }
+    ]
+  },
+  "usb-hardware-tracing": {
+    "schema_version": 1,
+    "ref": {
+      "id": "usb-hardware-tracing",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/usb-hardware-tracing",
+      "package_sha256": "cb05f93ddaca5b6a15f7fe09ad68564c763758c612550092ed5894b48e9fb38d"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/usb-hardware-tracing/SKILL.md",
+        "size": 4602,
+        "sha256": "98914e2438a90c1ae4eb2635406467b43e92ad337c3e9e456f0e44cc407c4bee"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/usb-hardware-tracing/dependencies.json",
+        "size": 2775,
+        "sha256": "c960459ceb1ed3cc77bd81e476d4512fae57ceba8878267e21f84c159c490a43"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/usb-hardware-tracing/dependency-notes.md",
+        "size": 1404,
+        "sha256": "0d89dfd6ed68c432e5b785cc7b7655879f62a937ea3fb42322eb5aa9b51a5393"
+      },
+      {
+        "path": "references/linux-usbmon.md",
+        "source_path": "skills/usb-hardware-tracing/references/linux-usbmon.md",
+        "size": 4326,
+        "sha256": "09eca861c30048560d061f69d7c7471cc5a0a88ef4a8cc1e563ba155d0e4fa18"
+      }
+    ]
+  },
+  "video-streaming": {
+    "schema_version": 1,
+    "ref": {
+      "id": "video-streaming",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/video-streaming",
+      "package_sha256": "0c15089eb521cf230ce7925587a4448334eead1ada2dbdf727a252f6868b9e44"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/video-streaming/SKILL.md",
+        "size": 3497,
+        "sha256": "0c318f9453548993672fdbedfe67c3e8033605f6c2bf27db388a0c6c3dc20889"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/video-streaming/dependencies.json",
+        "size": 1191,
+        "sha256": "754c5fda4f537fa2781567eaf4a0d34489bb66cdde8f4db95750b5ed50199c42"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/video-streaming/dependency-notes.md",
+        "size": 1054,
+        "sha256": "db9408661703ef87ea33645984186da79c521bc07d078fc0c987fad49f49c547"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/video-streaming/reference.md",
+        "size": 6336,
+        "sha256": "8652f4f31e62b0aed92930679f7b273c12f29f2ad2997f03de4f980fcc80881c"
+      }
+    ]
+  },
+  "weston-browser-lab": {
+    "schema_version": 1,
+    "ref": {
+      "id": "weston-browser-lab",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/weston-browser-lab",
+      "package_sha256": "6c5295a3b080e9e71c6ec0da6cab0709a8e20faf799476c5b1d6b378a20426e1"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/weston-browser-lab/SKILL.md",
+        "size": 3648,
+        "sha256": "03fc6d6a9755a3e549bc47ccafc25c4a1f5ad9b96349e5511e1d012fccf473ee"
+      },
+      {
+        "path": "agents/openai.yaml",
+        "source_path": "skills/weston-browser-lab/agents/openai.yaml",
+        "size": 245,
+        "sha256": "853edd1228de71f1db9a5e58c11ccd25053e13cfd457218547bf63ed903e9e2c"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/weston-browser-lab/dependencies.json",
+        "size": 3265,
+        "sha256": "326b54b2228bf7eff9299ed98ddc3fbb088162ebaf4436d8e2934a553e94ba65"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/weston-browser-lab/dependency-notes.md",
+        "size": 2970,
+        "sha256": "7d64af8ed15f2d6a9239b62513bca2ebd42c800fa9b19c65afc84b6ca8a9627d"
+      },
+      {
+        "path": "scripts/remote_input.py",
+        "source_path": "skills/weston-browser-lab/scripts/remote_input.py",
+        "size": 12161,
+        "sha256": "a5727b72e169f66b96430a73e6eaf5b2f68c44fc3bc17e2920ceb4cc8354beaf"
+      }
+    ]
+  },
+  "zephyr-imx-rt-project": {
+    "schema_version": 1,
+    "ref": {
+      "id": "zephyr-imx-rt-project",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/zephyr-imx-rt-project",
+      "package_sha256": "896c155768ce12388b12d1addbe51305ec54e2d283cf017f3625bc425eb47cb6"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/zephyr-imx-rt-project/SKILL.md",
+        "size": 9791,
+        "sha256": "c4ac93e41222dea562430f9fea89479beb7794b8f94232ea442ca6659a20ca2c"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/zephyr-imx-rt-project/dependencies.json",
+        "size": 4067,
+        "sha256": "e65277e6ab7e4acd0b8688c6461f627784a3aedb500280d49c2486c31fe80a88"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/zephyr-imx-rt-project/dependency-notes.md",
+        "size": 3741,
+        "sha256": "e620030e411a5f4c2801d76606f0235621dda2872ef7bc21e6908205680804ca"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/zephyr-imx-rt-project/reference.md",
+        "size": 10402,
+        "sha256": "a6bafa37c370a4136b87207f689d047871110fd9560389e5d870f0cf9a070d3a"
+      }
+    ]
+  },
+  "zephyr-systemview-jlink": {
+    "schema_version": 1,
+    "ref": {
+      "id": "zephyr-systemview-jlink",
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979",
+      "path": "skills/zephyr-systemview-jlink",
+      "package_sha256": "751eaab50439b17316a43276497f7e29d125af9344e131fb78ef278eb2c78c1a"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/zephyr-systemview-jlink/SKILL.md",
+        "size": 5716,
+        "sha256": "a8e3a21e814943de04be7bdfa992a4dddf5a2062207312df7c614513b2f1b861"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/zephyr-systemview-jlink/dependencies.json",
+        "size": 2333,
+        "sha256": "127b6befdee0c9ab433eb4bb815bce3fbb977ef5db871963f9b80a9c311773c7"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/zephyr-systemview-jlink/dependency-notes.md",
+        "size": 3044,
+        "sha256": "7d07f8a9ce236c1b5d4cc8384ed92c8f7c8d91471a45d4ab8fe0ad079e060034"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/zephyr-systemview-jlink/reference.md",
+        "size": 5761,
+        "sha256": "d6b87882d420ea81c26529dc27515ea4fd14fcb760aa478a7b6ae77203809860"
+      }
+    ]
+  },
+  "agent-runtime-security": {
+    "schema_version": 1,
+    "ref": {
+      "id": "agent-runtime-security",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/agent-runtime-security",
+      "package_sha256": "61577720b24414177d71c269dd47801f1cf76205a0dc9a5b09b70f6bc5f7aba2"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/agent-runtime-security/SKILL.md",
+        "size": 3570,
+        "sha256": "dfbadca2c732a1e19abf7ef3ab32cc5089d992a08766251807ae97c4cdaeeba9"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/agent-runtime-security/dependencies.json",
+        "size": 3658,
+        "sha256": "c327e9ba75eba796f5c4c773ac3fdf52afa47f2820fcfe26e109a12d4d81eb2b"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/agent-runtime-security/dependency-notes.md",
+        "size": 1398,
+        "sha256": "746f02dc4c92919994f7288e0b5c43b947883ee24818e8c992ba7aa284962453"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/agent-runtime-security/reference.md",
+        "size": 11518,
+        "sha256": "7910bb1812850b2978bfd10d14594e8daaf3ae0f777779ac27cf3e857c5e5e4b"
+      }
+    ]
+  },
+  "browser-authenticated-research": {
+    "schema_version": 1,
+    "ref": {
+      "id": "browser-authenticated-research",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/browser-authenticated-research",
+      "package_sha256": "fc837ae0d13022b0b449aadfd2fb94cc3b9adb0be4a93ebb6d3099323407bc5e"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/browser-authenticated-research/SKILL.md",
+        "size": 4022,
+        "sha256": "29b83d456450f43e4404e61d590bed4995fd80d9722ea06f8e9fe8130b09ee2e"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/browser-authenticated-research/dependencies.json",
+        "size": 4152,
+        "sha256": "eb1a430455d39b35efb1573504c8a0cdab72a7a67aa0f053bc50da728981306e"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/browser-authenticated-research/dependency-notes.md",
+        "size": 735,
+        "sha256": "25d686d6d5ce6ff4eedaf91ca29a1ff7bb368cb5bee8f3f56cdadb0a048d7cdc"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/browser-authenticated-research/reference.md",
+        "size": 6316,
+        "sha256": "0267cb1480de28c7eef242715db3c149c264dd8022e44ba6197bc6230fbd298b"
+      }
+    ]
+  },
+  "cursor-worker": {
+    "schema_version": 1,
+    "ref": {
+      "id": "cursor-worker",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/cursor-worker",
+      "package_sha256": "03102a1dca456ddfe7a7fef38ee753b968f0039f24df7784f1337d97d24c3cd3"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/cursor-worker/SKILL.md",
+        "size": 3244,
+        "sha256": "44cebaaa8f496cc225cda79e117bbd3d44d7f92c48101832c672372a87b3a229"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/cursor-worker/dependencies.json",
+        "size": 4121,
+        "sha256": "eec1e9e1544d356e442a9697fd6aa9f8da40d257902d84a84a91d5be443aeb84"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/cursor-worker/dependency-notes.md",
+        "size": 735,
+        "sha256": "25d686d6d5ce6ff4eedaf91ca29a1ff7bb368cb5bee8f3f56cdadb0a048d7cdc"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/cursor-worker/reference.md",
+        "size": 3644,
+        "sha256": "4ef95627cf15460898d52cca406170a9ffb5fca0562d7c122af4261632539e65"
+      }
+    ]
+  },
+  "foundries-self-hosted": {
+    "schema_version": 1,
+    "ref": {
+      "id": "foundries-self-hosted",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/foundries-self-hosted",
+      "package_sha256": "1c3c3e5ab1798c0d4af11be0084fef4d0226f719dcd40eede667a9d3dd09810f"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/foundries-self-hosted/SKILL.md",
+        "size": 3646,
+        "sha256": "ae130f3c0088d79c2a66a1fd47c177429d8b03fb899aba8b89f34606f5052843"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/foundries-self-hosted/dependencies.json",
+        "size": 6069,
+        "sha256": "807a554d8a12c40aa9ca927ed7e8f421def201b567c60675bd862674801366e5"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/foundries-self-hosted/dependency-notes.md",
+        "size": 1167,
+        "sha256": "0ec979ab0f831bf517b7ce07353931832276715bf25cd10bebdaf79b0aa3becf"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/foundries-self-hosted/reference.md",
+        "size": 10751,
+        "sha256": "cf245f6d47141e6a40b6309fad944f00626b1227895f932be7d82b24ac3504bc"
+      }
+    ]
+  },
+  "framework-borg-vorta": {
+    "schema_version": 1,
+    "ref": {
+      "id": "framework-borg-vorta",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/framework-borg-vorta",
+      "package_sha256": "4ffe579860acfb0436c1a1ba528ac60aa08d4300a87564c07ec39e0d5108a024"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/framework-borg-vorta/SKILL.md",
+        "size": 3486,
+        "sha256": "f321324e2b09b69513f0c442e0ccb6a5f0a37b738537ee0191eb2891142fc41b"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/framework-borg-vorta/dependencies.json",
+        "size": 4196,
+        "sha256": "311211d6de9a2cfb22299937af1b570bb1662ec41d92c39453634822df0624a0"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/framework-borg-vorta/dependency-notes.md",
+        "size": 1048,
+        "sha256": "24f07110d5c0d66c440b3dbefda6de759f0dcbd45ae7968ad44101098ccfa927"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/framework-borg-vorta/reference.md",
+        "size": 5087,
+        "sha256": "cc09d532b6c905bf057ed9403f2948a870565deb4aeb044a17902e3347f7ccb4"
+      }
+    ]
+  },
+  "harness-capsules": {
+    "schema_version": 1,
+    "ref": {
+      "id": "harness-capsules",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/harness-capsules",
+      "package_sha256": "58fcf0a39085a047eae57f324afd137aa106cb7211c30bfd765984218a9ecfd7"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/harness-capsules/SKILL.md",
+        "size": 4348,
+        "sha256": "9a80503b9a1bc8f49a913bf10484205ee212aaeade47103b167b65d57428afbb"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/harness-capsules/dependencies.json",
+        "size": 2286,
+        "sha256": "6e08a929c2c7e2a65eae64a4152b964d293f32373441df5cf33da06480e7c495"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/harness-capsules/dependency-notes.md",
+        "size": 735,
+        "sha256": "25d686d6d5ce6ff4eedaf91ca29a1ff7bb368cb5bee8f3f56cdadb0a048d7cdc"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/harness-capsules/reference.md",
+        "size": 4669,
+        "sha256": "0cdfae302adb2d9b40be7b48371c6da40c3748fb593b03c0357054db4673d9fe"
+      }
+    ]
+  },
+  "hetzner-robot": {
+    "schema_version": 1,
+    "ref": {
+      "id": "hetzner-robot",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/hetzner-robot",
+      "package_sha256": "971f5777346271f74b61d40a1779c93baf3908e4e1032cdb4d7adcf4b6384ea6"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/hetzner-robot/SKILL.md",
+        "size": 3349,
+        "sha256": "c843193378b6d65a64e374ae4395b091184049ea395dd5741d0b514ae7d2ef87"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/hetzner-robot/dependencies.json",
+        "size": 5511,
+        "sha256": "3f244549ed6ca72c5423fe3c2f0f26455d8abeca2e08acc959c8b95d5b8a538c"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/hetzner-robot/dependency-notes.md",
+        "size": 1021,
+        "sha256": "96c93d4c7694439dbf5b41b6f0eba703fc9ad42f46b7b06a9ffa7d656a18b70a"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/hetzner-robot/reference.md",
+        "size": 7450,
+        "sha256": "31eee6dbf221be05beccd38731b2385d84557bb538254ee47e38b8a7ca19a757"
+      }
+    ]
+  },
+  "host-access": {
+    "schema_version": 1,
+    "ref": {
+      "id": "host-access",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/host-access",
+      "package_sha256": "762939546837c77d2858d708ad1e7139f98031141cfce51f1bf359ae3e5eb1ac"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/host-access/SKILL.md",
+        "size": 3240,
+        "sha256": "c8b8bf8abb4845bcf1dbbe3c835707e62fb89d2d1ef0042095c9d79a061e8284"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/host-access/dependencies.json",
+        "size": 12061,
+        "sha256": "d99f8073de3db45440a74d007c778e37ffcde65c5c15ea1a411e4e9c9f2488f7"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/host-access/dependency-notes.md",
+        "size": 1256,
+        "sha256": "be2e5b9fe86602c8284074f48e04b38133b89f4a1f57d7cd7fef65b308937a74"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/host-access/reference.md",
+        "size": 12429,
+        "sha256": "6f7db9bfa523723bb21786ce302283555fb76b932924b26969e5ea1d73642c61"
+      }
+    ]
+  },
+  "kill-switch": {
+    "schema_version": 1,
+    "ref": {
+      "id": "kill-switch",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/kill-switch",
+      "package_sha256": "b249274609429199c678918ecc165737b19622089d2de5396aa47df12c56a086"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/kill-switch/SKILL.md",
+        "size": 3011,
+        "sha256": "e9662d7ba1164d51ad0ff37779888c7cd846480dbaa3553a6844384d46ebc506"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/kill-switch/dependencies.json",
+        "size": 8486,
+        "sha256": "755e3d889e288e03c8a26e0f8c08938c2218a5f817144ed4049593a301b1c0c6"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/kill-switch/dependency-notes.md",
+        "size": 1308,
+        "sha256": "bde2a0b9bf3c518993e17fe333386c61c2f9e5e73a66e7011703380bd48b0ba0"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/kill-switch/reference.md",
+        "size": 8169,
+        "sha256": "1fcaf5acbe9a6fdde9fee30b8558299ce4c1e814f92d8bfaea220d4ef7cc7379"
+      },
+      {
+        "path": "scripts/kill_ai.py",
+        "source_path": "skills/kill-switch/scripts/kill_ai.py",
+        "size": 3114,
+        "sha256": "246153cbb0195c32fe59ec5ac5aaa92ea54473abdbce430fbf8364463fedbd91"
+      },
+      {
+        "path": "scripts/sudo-askpass-gui.sh",
+        "source_path": "skills/kill-switch/scripts/sudo-askpass-gui.sh",
+        "size": 11449,
+        "sha256": "53bcc01c96be1f6779e0fc945b4dc6a178b9dc27c9e031c2431e875b8668354c"
+      },
+      {
+        "path": "scripts/sudo-gui.sh",
+        "source_path": "skills/kill-switch/scripts/sudo-gui.sh",
+        "size": 212,
+        "sha256": "d7f755f2cf2ae31a09572b20d364a4ac32efd8510ecd0261f79b091897ef3906"
+      },
+      {
+        "path": "scripts/test_kill_ai.py",
+        "source_path": "skills/kill-switch/scripts/test_kill_ai.py",
+        "size": 2325,
+        "sha256": "bafb1d637a1039afae0e179b781c48811487ce89ef3604b0b0acdba922ebac6f"
+      },
+      {
+        "path": "scripts/test_sudo_askpass_gui.py",
+        "source_path": "skills/kill-switch/scripts/test_sudo_askpass_gui.py",
+        "size": 24106,
+        "sha256": "6c635073b6e057777bb45d8009d517cf30187ed3d48cb9e6bd2ba17d8123a7f8"
+      }
+    ]
+  },
+  "lab-board-ssh": {
+    "schema_version": 1,
+    "ref": {
+      "id": "lab-board-ssh",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/lab-board-ssh",
+      "package_sha256": "e6937e3236e8b568067b8405c5c33b11672bdabac24bc701bb9274676d884501"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/lab-board-ssh/SKILL.md",
+        "size": 4620,
+        "sha256": "82931d8b39ac92d77b1098d1297f2bcdd99147439f22e876f1460f0f795f46b2"
+      },
+      {
+        "path": "board-registry.example.yaml",
+        "source_path": "skills/lab-board-ssh/board-registry.example.yaml",
+        "size": 732,
+        "sha256": "536597224ef979011db742a498fe423df68c9a7634c97879048e33d2e32bdebe"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/lab-board-ssh/dependencies.json",
+        "size": 3713,
+        "sha256": "7dd23066d5fda7255e493202ccef0b6aaf6a915e53c8c4d1c0403c49ccfc4d36"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/lab-board-ssh/dependency-notes.md",
+        "size": 902,
+        "sha256": "4c87c25c376f8cdfc9bffa8cda8fdcf6c1ec1435cac12b353e0a313491d980b8"
+      },
+      {
+        "path": "inventory-review.md",
+        "source_path": "skills/lab-board-ssh/inventory-review.md",
+        "size": 1160,
+        "sha256": "e15c2604ddb3da43ed04a5cbc4233b2815ad10579e7d96dada2da2b94c8cd79a"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/lab-board-ssh/reference.md",
+        "size": 5370,
+        "sha256": "506fbc99a5157609386e42b3f7066b2d9b55b585220d151e859a9c2062072765"
+      }
+    ]
+  },
+  "mender-hosted": {
+    "schema_version": 1,
+    "ref": {
+      "id": "mender-hosted",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/mender-hosted",
+      "package_sha256": "bacbfeb1fabae22686798a4b2b595b24981baea46e4d5f2e70f65656a50f8603"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/mender-hosted/SKILL.md",
+        "size": 3032,
+        "sha256": "a0433fa41793eaad03e15e3891964380e9d51b05269f6c22aff4215ea5526758"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/mender-hosted/dependencies.json",
+        "size": 5599,
+        "sha256": "d05f3f43c71818e928d66e64a23578351bf883bf643a35ffc58b7e8950b6ce7a"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/mender-hosted/dependency-notes.md",
+        "size": 1312,
+        "sha256": "8d77fe8da73279be92156c4f558bf48b8d779259fbcb05132a2bdec4b963b8eb"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/mender-hosted/reference.md",
+        "size": 8812,
+        "sha256": "5dda4813680806d5a25ae6335e50f63c58c1476690e87e1156659d873ae929e5"
+      }
+    ]
+  },
+  "nixos-agent-host": {
+    "schema_version": 1,
+    "ref": {
+      "id": "nixos-agent-host",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/nixos-agent-host",
+      "package_sha256": "a7b8bb4e02905cbeb0a60219af5f6d8ca071a4da0efe5180b3e83f6865961258"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/nixos-agent-host/SKILL.md",
+        "size": 3062,
+        "sha256": "2d1fa31ebced033d0d41aec66237e6e9081fb74a3271369c99a980a4c6b351b4"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/nixos-agent-host/dependencies.json",
+        "size": 3248,
+        "sha256": "41a08c9848f26c06b1d576b3a20c7b059f97c7d3249d5b0f22639ea3d7ba1e5d"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/nixos-agent-host/dependency-notes.md",
+        "size": 735,
+        "sha256": "25d686d6d5ce6ff4eedaf91ca29a1ff7bb368cb5bee8f3f56cdadb0a048d7cdc"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/nixos-agent-host/reference.md",
+        "size": 5426,
+        "sha256": "b6bdd19d51cda9db658f676d64f341e1a50a51069e16e4c2d26540ae7710905f"
+      }
+    ]
+  },
+  "ops-security": {
+    "schema_version": 1,
+    "ref": {
+      "id": "ops-security",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/ops-security",
+      "package_sha256": "ae3fe5a92ce7f95a7dde7bb983718d2ccf12ebc5ee87218c8bb1a8a4c0a04985"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/ops-security/SKILL.md",
+        "size": 3083,
+        "sha256": "e32584863cb72e6a1f9c6099dabe00c8d032be6593df3ee36058551d2dc50a6d"
+      },
+      {
+        "path": "approval-and-secrets.md",
+        "source_path": "skills/ops-security/approval-and-secrets.md",
+        "size": 7363,
+        "sha256": "77cb17e773ed92070dd51a8cc12196e1af4ce39d7faab01c494bcb39f5842d27"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/ops-security/dependencies.json",
+        "size": 5602,
+        "sha256": "a4a3984a91c0e9b82cb60bda55336fb220e8439397af8b44be3d78ce20008f65"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/ops-security/dependency-notes.md",
+        "size": 1476,
+        "sha256": "888079b58f45f189621856ea22afe2ab13d8bfb74af62ae51d295fca7cc9bbe0"
+      },
+      {
+        "path": "infrastructure-maintenance.md",
+        "source_path": "skills/ops-security/infrastructure-maintenance.md",
+        "size": 8314,
+        "sha256": "e5a054ca23338b8690b0963c80a21c8aae09054859e10fbe80cf5758fa5c0a86"
+      },
+      {
+        "path": "project-authority.md",
+        "source_path": "skills/ops-security/project-authority.md",
+        "size": 9405,
+        "sha256": "2118ca772e28a514cda24975333f4617e9a532cf2a91e1a9243742ea34ca1988"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/ops-security/reference.md",
+        "size": 1907,
+        "sha256": "a0cb35a19bc3da699cfe55f4d561df8b8682342917044ad1eb1e373c9e575707"
+      },
+      {
+        "path": "scripts/approval_presentation.py",
+        "source_path": "skills/ops-security/scripts/approval_presentation.py",
+        "size": 7205,
+        "sha256": "e8cb491cfd1b744e797aa2f0e4dff8f9711e20c40e260aa34c5f4588888c6dba"
+      },
+      {
+        "path": "scripts/briar_comms_window.py",
+        "source_path": "skills/ops-security/scripts/briar_comms_window.py",
+        "size": 2506,
+        "sha256": "c71186a234c87c40519a61ea2939e52ceffceada07a3db77fa93a47b33c22283"
+      },
+      {
+        "path": "scripts/test_approval_presentation.py",
+        "source_path": "skills/ops-security/scripts/test_approval_presentation.py",
+        "size": 7716,
+        "sha256": "195d48080144c4de6f6dc7efe46e691faf66c414e4540306cf4cfbe54b7cefe3"
+      }
+    ]
+  },
+  "windows-vm-access": {
+    "schema_version": 1,
+    "ref": {
+      "id": "windows-vm-access",
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd",
+      "path": "skills/windows-vm-access",
+      "package_sha256": "67a3849cb2e609eaf7fc5b9cd38d92aa939750cdb212536887c888ec63b90084"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/windows-vm-access/SKILL.md",
+        "size": 10213,
+        "sha256": "6d184715456de4b5ddb469ed7c3dc1a11df6eeb1fde7e1dc4b9453c16e04224d"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/windows-vm-access/dependencies.json",
+        "size": 4341,
+        "sha256": "c2d95e0c49434d5e45ce813ec950344a749a45254759aa0b9459d24bf465e719"
+      },
+      {
+        "path": "dependency-notes.md",
+        "source_path": "skills/windows-vm-access/dependency-notes.md",
+        "size": 2103,
+        "sha256": "5944ceefaebb7df3ee2547848f6cf08372361ea6b9682b9301a4e8bc2f8a0608"
+      },
+      {
+        "path": "references/access-record.md",
+        "source_path": "skills/windows-vm-access/references/access-record.md",
+        "size": 2317,
+        "sha256": "6f964391b2c06927025e3062f88d1a864e96e3aea0a58496995ebd63530eba19"
+      },
+      {
+        "path": "references/native-windows-gui.md",
+        "source_path": "skills/windows-vm-access/references/native-windows-gui.md",
+        "size": 6689,
+        "sha256": "50f9ce6d5103b43f736496c4abc780809b636048de8ed42737beba3c0671382e"
+      },
+      {
+        "path": "references/virtualbox-storage.md",
+        "source_path": "skills/windows-vm-access/references/virtualbox-storage.md",
+        "size": 5233,
+        "sha256": "135fbb3be6bb59a37d62d49f8d8552c55bef19cb988bfc5793ca9504a6bc2dfd"
+      },
+      {
+        "path": "scripts/windows-ps-stdin.sh",
+        "source_path": "skills/windows-vm-access/scripts/windows-ps-stdin.sh",
+        "size": 1201,
+        "sha256": "1b12803b2886091fe061af23fc16420053bf22430669e570aa84496d057b0b47"
+      }
+    ]
+  },
+  "canva-mcp": {
+    "schema_version": 1,
+    "ref": {
+      "id": "canva-mcp",
+      "source": "https://github.com/agent-skills-exchange/agent-media-workflows",
+      "revision": "5147e48d5fb30bf0b99e9c6ce68c5c15a35ad2f2",
+      "path": "skills/canva-mcp",
+      "package_sha256": "72d050141e6993a0ceb490b251987ab8e0f58713b0fcf6849ba0ba2a1655c115"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/canva-mcp/SKILL.md",
+        "size": 2529,
+        "sha256": "a10e3b4670c45e65474705837843ff7f5aedbc58a86510fd4706bffc1bf57be4"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/canva-mcp/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/canva-mcp/reference.md",
+        "size": 2102,
+        "sha256": "dd4ec4900a8adf14a28a9344103162f7c36b0a5e42055b9f0c97d49767feb692"
+      }
+    ]
+  },
+  "kanso-ma-ux": {
+    "schema_version": 1,
+    "ref": {
+      "id": "kanso-ma-ux",
+      "source": "https://github.com/agent-skills-exchange/agent-media-workflows",
+      "revision": "5147e48d5fb30bf0b99e9c6ce68c5c15a35ad2f2",
+      "path": "skills/kanso-ma-ux",
+      "package_sha256": "56093ac4562e9dea01556400963e0b2b2a79e07e669f73fc9c78743a021a9e5f"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/kanso-ma-ux/SKILL.md",
+        "size": 2118,
+        "sha256": "369c9cc0c7bade7adfe0fcf37a0996f94e571ad25889f3b026e65c70ae68a7c4"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/kanso-ma-ux/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      }
+    ]
+  },
+  "marketing-collateral": {
+    "schema_version": 1,
+    "ref": {
+      "id": "marketing-collateral",
+      "source": "https://github.com/agent-skills-exchange/agent-media-workflows",
+      "revision": "5147e48d5fb30bf0b99e9c6ce68c5c15a35ad2f2",
+      "path": "skills/marketing-collateral",
+      "package_sha256": "2966648d10f01e8c79849c589d39d22668ff8cbd945628d82f8f7a3c3cd26706"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/marketing-collateral/SKILL.md",
+        "size": 2513,
+        "sha256": "ba5469c7cf8fa12eb76da414107daea636c5f51543d6ed988018d76170cbc0da"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/marketing-collateral/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/marketing-collateral/reference.md",
+        "size": 1545,
+        "sha256": "dda65691569c960a6159be854c77af0314e4b8d516afa3127d26b2b3e372b5d3"
+      }
+    ]
+  },
+  "presentation-iteration": {
+    "schema_version": 1,
+    "ref": {
+      "id": "presentation-iteration",
+      "source": "https://github.com/agent-skills-exchange/agent-media-workflows",
+      "revision": "5147e48d5fb30bf0b99e9c6ce68c5c15a35ad2f2",
+      "path": "skills/presentation-iteration",
+      "package_sha256": "5b2109ad1625fb2abe66931aefea975402fa7b68126c5d3f2cb1740e40a7be97"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/presentation-iteration/SKILL.md",
+        "size": 5180,
+        "sha256": "d6d3c5219c9f13d9c9fb4e2aa60e893ee30792d3ae51174cdd1f200c3f59fca0"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/presentation-iteration/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "project-contract.json",
+        "source_path": "skills/presentation-iteration/project-contract.json",
+        "size": 514,
+        "sha256": "57425ea99db5b5ab3d9a87c52a7624beae32fb6a3cf61b777508665ae5f01793"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/presentation-iteration/reference.md",
+        "size": 2771,
+        "sha256": "129fc67763be58e547545e62c433f2a6ad6ffe08da912a22a9e44b9486d80149"
+      }
+    ]
+  },
+  "screen-capture": {
+    "schema_version": 1,
+    "ref": {
+      "id": "screen-capture",
+      "source": "https://github.com/agent-skills-exchange/agent-media-workflows",
+      "revision": "5147e48d5fb30bf0b99e9c6ce68c5c15a35ad2f2",
+      "path": "skills/screen-capture",
+      "package_sha256": "5594f0e6d7f485d16c63bedb97fcfaf2b205bb891dbd66cbf3b6df21f5217f02"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/screen-capture/SKILL.md",
+        "size": 4952,
+        "sha256": "ddba48a04b229fe8e3ad8734b589f123e71ec0e6e0e28d821cf5b7c788d3da6f"
+      },
+      {
+        "path": "capability-intent.md",
+        "source_path": "skills/screen-capture/capability-intent.md",
+        "size": 1354,
+        "sha256": "d2d98a71f05aa6b6ff4f47665e251e67ef905afb06dc5e2d1e6cb6a92fb2d4b8"
+      },
+      {
+        "path": "capture-modes.md",
+        "source_path": "skills/screen-capture/capture-modes.md",
+        "size": 2464,
+        "sha256": "e1770b317dc6e895390178ffd3aa7c20f787d597f89433862888fdc343e33df4"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/screen-capture/dependencies.json",
+        "size": 2416,
+        "sha256": "c336b886109fc12dafded7f2fa1772134bded3d7601335246981b33e4890c218"
+      },
+      {
+        "path": "native-wayland.md",
+        "source_path": "skills/screen-capture/native-wayland.md",
+        "size": 2532,
+        "sha256": "7c3e2d3bfd1aa92cda7eb4ac07b975ca02b79ad559ba4bb43137dcb4c82f96de"
+      },
+      {
+        "path": "phone-audio-demo.md",
+        "source_path": "skills/screen-capture/phone-audio-demo.md",
+        "size": 2517,
+        "sha256": "56ca672f1d4c5f21583960a78b6f775210fe88e5e36ebcec9bbb1a01f6e766cc"
+      },
+      {
+        "path": "project-contract.json",
+        "source_path": "skills/screen-capture/project-contract.json",
+        "size": 669,
+        "sha256": "d3deb8d25b5577ccaa54c08fb490bff845c9e99e78c9b57daaebdadf4246d846"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/screen-capture/reference.md",
+        "size": 1928,
+        "sha256": "83d8475675f1f1e9c1a0f2073d0d5da5194429cbbc3dc10c1b9ff0aed39cf9d3"
+      },
+      {
+        "path": "remote-capture.md",
+        "source_path": "skills/screen-capture/remote-capture.md",
+        "size": 1978,
+        "sha256": "cf565f5ab84b4b49f3e1395054e1c327502f097d0df3a3b08c6a811277e37fd3"
+      },
+      {
+        "path": "scripts/gstreamer_crop.py",
+        "source_path": "skills/screen-capture/scripts/gstreamer_crop.py",
+        "size": 1305,
+        "sha256": "bd42a258d0360f578474c9325341dd38a656d2cf07e57ef94210c36b0f8e013f"
+      },
+      {
+        "path": "scripts/portal_capture_contract.py",
+        "source_path": "skills/screen-capture/scripts/portal_capture_contract.py",
+        "size": 5136,
+        "sha256": "08f4bb05cceee6009b7b55c1671865cb4baa42d77e12401957abad47b8718a24"
+      },
+      {
+        "path": "scripts/portal_consent_store.py",
+        "source_path": "skills/screen-capture/scripts/portal_consent_store.py",
+        "size": 5353,
+        "sha256": "c23e3af6871f84c5f0fc5c2362ae6fae8cd0c1fc68b646eb61a453fbfe307b99"
+      },
+      {
+        "path": "scripts/remote_capture_contract.py",
+        "source_path": "skills/screen-capture/scripts/remote_capture_contract.py",
+        "size": 3560,
+        "sha256": "a906b7ec27071267cb6ae5549b6e710eedb24d33ee65c1cf8c7464aaa810e8d9"
+      },
+      {
+        "path": "scripts/x11_capture_contract.py",
+        "source_path": "skills/screen-capture/scripts/x11_capture_contract.py",
+        "size": 2890,
+        "sha256": "33f36995c30d81d1f80d2098511bfdf0c843d84076b884cdffaa731cd91cf736"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/screen-capture/setup.md",
+        "size": 1960,
+        "sha256": "5f312290d64990bfaefaf05def5120a2a040d67cfc46e9247dc447ea4240b968"
+      },
+      {
+        "path": "x11-window.md",
+        "source_path": "skills/screen-capture/x11-window.md",
+        "size": 1569,
+        "sha256": "3ecce655f43d61537eafe98a965e766bf6f5bbdf1741a55b27fec6d29bae2381"
+      }
+    ]
+  },
+  "social-platform-image-sizes": {
+    "schema_version": 1,
+    "ref": {
+      "id": "social-platform-image-sizes",
+      "source": "https://github.com/agent-skills-exchange/agent-media-workflows",
+      "revision": "5147e48d5fb30bf0b99e9c6ce68c5c15a35ad2f2",
+      "path": "skills/social-platform-image-sizes",
+      "package_sha256": "bccfa85797bda759220292b494701c882523fb284594a5d920f3c700f57f5f4e"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/social-platform-image-sizes/SKILL.md",
+        "size": 2068,
+        "sha256": "72207bd7d21d0a28ca17b98ab099576030e492ab81fe8538b2570f3e912e04a6"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/social-platform-image-sizes/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/social-platform-image-sizes/reference.md",
+        "size": 1160,
+        "sha256": "0ae6495888bba71d44aff03a66ed5ce3cf64f90c312f4d2678a19701bc59563d"
+      }
+    ]
+  },
+  "team-bio-portraits": {
+    "schema_version": 1,
+    "ref": {
+      "id": "team-bio-portraits",
+      "source": "https://github.com/agent-skills-exchange/agent-media-workflows",
+      "revision": "5147e48d5fb30bf0b99e9c6ce68c5c15a35ad2f2",
+      "path": "skills/team-bio-portraits",
+      "package_sha256": "3d86881af3109d9b211e009579d64b3174be90f28be2fd0ec8019aee0bb7d409"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/team-bio-portraits/SKILL.md",
+        "size": 2538,
+        "sha256": "6fcea1362456d3c040aa082f56acd631429628743fa90208a869b417c644a7cf"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/team-bio-portraits/dependencies.json",
+        "size": 2070,
+        "sha256": "fa7ae7bfb03aaa095e4b94c266d56795ff831065f2758e0cc3434b916b4d5416"
+      },
+      {
+        "path": "pillow.lock.json",
+        "source_path": "skills/team-bio-portraits/pillow.lock.json",
+        "size": 388,
+        "sha256": "43ae48fe1a99fc6ea48792ddc888ed18b86083a141490e080e5b08d53ac72700"
+      },
+      {
+        "path": "scripts/contact_sheet.py",
+        "source_path": "skills/team-bio-portraits/scripts/contact_sheet.py",
+        "size": 3419,
+        "sha256": "e2cf5b271346a51803d23029f02eeddaf627c01b7c4ac70de9e6f59619cf16e2"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/team-bio-portraits/setup.md",
+        "size": 2366,
+        "sha256": "95685da304372384f422a4ed3104277abf0bba6251d40dc6376f39ea95638ce3"
+      }
+    ]
+  },
+  "video-production": {
+    "schema_version": 1,
+    "ref": {
+      "id": "video-production",
+      "source": "https://github.com/agent-skills-exchange/agent-media-workflows",
+      "revision": "5147e48d5fb30bf0b99e9c6ce68c5c15a35ad2f2",
+      "path": "skills/video-production",
+      "package_sha256": "3b85267a4c3af1d30c7c7dadd8c3ada4513237fd6a72be1a8224ef513d962ca9"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/video-production/SKILL.md",
+        "size": 4529,
+        "sha256": "bbd266535286950457dea765b10d19fabf990913363f416ae2ee70bbca2a2794"
+      },
+      {
+        "path": "ai-narrated-browser-demo.md",
+        "source_path": "skills/video-production/ai-narrated-browser-demo.md",
+        "size": 2935,
+        "sha256": "f659e12d5bba551648991a87329e4b1aea9631549baf0c7fbb8b63b63e38edcd"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/video-production/dependencies.json",
+        "size": 395,
+        "sha256": "28779d3117241983e2860b934dcb11c9b0ecc5bf3d9e745ad5786accae5e5baa"
+      },
+      {
+        "path": "phone-caption-editing.md",
+        "source_path": "skills/video-production/phone-caption-editing.md",
+        "size": 1573,
+        "sha256": "04678671aedbd9bb2a9e0cec83071be89b28818eec3a7156bfa70f7de5e6cd39"
+      },
+      {
+        "path": "project-contract.json",
+        "source_path": "skills/video-production/project-contract.json",
+        "size": 587,
+        "sha256": "eb9d196b6b5f73d1f8400a783e530dd1a2d9794731946a40864df30ac3b7441b"
+      },
+      {
+        "path": "quality-profiles.md",
+        "source_path": "skills/video-production/quality-profiles.md",
+        "size": 1755,
+        "sha256": "ad12ab7d6a67c25c95ed8698b27605a459c291c7171a26d89f67bf8406ef2ada"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/video-production/reference.md",
+        "size": 2763,
+        "sha256": "d3ba0fbf11468f664e527aab185111792c8516dbd214ad1433a4b200dd47c65c"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/video-production/setup.md",
+        "size": 855,
+        "sha256": "cd675087234003d189bbec190b4cab45ba7c666fa79de3fe5014deee4ed133a7"
+      }
+    ]
+  },
+  "website-branding-process": {
+    "schema_version": 1,
+    "ref": {
+      "id": "website-branding-process",
+      "source": "https://github.com/agent-skills-exchange/agent-media-workflows",
+      "revision": "5147e48d5fb30bf0b99e9c6ce68c5c15a35ad2f2",
+      "path": "skills/website-branding-process",
+      "package_sha256": "f88b6b1036934904ea68431ce396be9a2555965019e7caa6689a48316a183dd6"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/website-branding-process/SKILL.md",
+        "size": 3033,
+        "sha256": "7827bea8db6c1f4cb89b044149bdc603dbba280bcec00063adbcfe3c965520c1"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/website-branding-process/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/website-branding-process/reference.md",
+        "size": 5896,
+        "sha256": "650c81373e64733b590e441f8c96b20360e7dfb6d9f7374e77f77e09dec680d2"
+      }
+    ]
+  },
+  "hardware-specification-review": {
+    "schema_version": 1,
+    "ref": {
+      "id": "hardware-specification-review",
+      "source": "https://github.com/agent-skills-exchange/agent-specification-practices",
+      "revision": "06c0ffb867b52b2b4d2e98b22fc5f940eb845384",
+      "path": "skills/hardware-specification-review",
+      "package_sha256": "2e8795acccd90890c1d602c6d17f8b668e03eef6a76e0dda1e1681e78bb1f6dd"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/hardware-specification-review/SKILL.md",
+        "size": 7888,
+        "sha256": "eb9b11905950de425ec75272f1b665dcf23b809c75cc0db4933ea71fd231ae8e"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/hardware-specification-review/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "project-contract.json",
+        "source_path": "skills/hardware-specification-review/project-contract.json",
+        "size": 1310,
+        "sha256": "f0edc5d0d179117eada5c6d84289ad595879ed3e04e22b52fe2bc64de43a4402"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/hardware-specification-review/reference.md",
+        "size": 11049,
+        "sha256": "67fc8de0788e816b8cd0841c782776bdc07d3768cbd4e65780d6d30940c5ce87"
+      }
+    ]
+  },
+  "specification-document": {
+    "schema_version": 1,
+    "ref": {
+      "id": "specification-document",
+      "source": "https://github.com/agent-skills-exchange/agent-specification-practices",
+      "revision": "06c0ffb867b52b2b4d2e98b22fc5f940eb845384",
+      "path": "skills/specification-document",
+      "package_sha256": "fc3e3654dcc8121d56eebf12a2c48aff0ff2b592f657cb79b65935309218f30d"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/specification-document/SKILL.md",
+        "size": 4753,
+        "sha256": "ef938b6cd7f91c0e64f771db29cea6edf626b63abf32943623348bb0bb7f5a9c"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/specification-document/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "project-contract.json",
+        "source_path": "skills/specification-document/project-contract.json",
+        "size": 950,
+        "sha256": "7bdbfa255a2040e8d8c4497077784d2c2cf6bc76f22f0d66c4a964f5ea750539"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/specification-document/reference.md",
+        "size": 6051,
+        "sha256": "796e45382a12c872311494801603860b7adc33cb62f333c402aee2d35f82c336"
+      },
+      {
+        "path": "templates/specification.md",
+        "source_path": "skills/specification-document/templates/specification.md",
+        "size": 1481,
+        "sha256": "6260c0d83eabc4010c8225a2c12917fc19076af328eea7d23f62740bae4ff554"
+      }
+    ]
+  },
+  "local-delegate": {
+    "schema_version": 1,
+    "ref": {
+      "id": "local-delegate",
+      "source": "https://github.com/agent-skills-exchange/agent-tool-selection",
+      "revision": "0e8f36add8fa29bc10cb6734d03e1610833a3c89",
+      "path": "skills/local-delegate",
+      "package_sha256": "ea945dd101179742dfc68d9315963c8a2a09df30160fbaea7ac2a7deab217d1a"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/local-delegate/SKILL.md",
+        "size": 2654,
+        "sha256": "55eadeaa29c10d894dc8e21b37dd08d21498ed029e6297e8cc39bad8d96dc420"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/local-delegate/dependencies.json",
+        "size": 1686,
+        "sha256": "0952ea1de42b83b64716760f9fc3fb93f77a238090f2301a0657f0272340ed81"
+      },
+      {
+        "path": "examples/endpoints.json",
+        "source_path": "skills/local-delegate/examples/endpoints.json",
+        "size": 254,
+        "sha256": "5cdec6de1ad6a5c5e62e2ec2488edc8dc8978eac128a201d337deaa07047408c"
+      },
+      {
+        "path": "migration-boundary.md",
+        "source_path": "skills/local-delegate/migration-boundary.md",
+        "size": 3746,
+        "sha256": "2ee808e9edf8c3e351788badbe3c4c870bd42261a002f495f872daa4a9fee7a7"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/local-delegate/reference.md",
+        "size": 3004,
+        "sha256": "9a53bc0b24f6db866e49142bfcef21428ec7e61f8b3cc77e3642c46bd6002362"
+      },
+      {
+        "path": "runtime.md",
+        "source_path": "skills/local-delegate/runtime.md",
+        "size": 6026,
+        "sha256": "63a7bdb78e27dea7617de7ebd46949634d855a7976588e290806dadb25af251e"
+      },
+      {
+        "path": "scripts/local_llm_agent.py",
+        "source_path": "skills/local-delegate/scripts/local_llm_agent.py",
+        "size": 3029,
+        "sha256": "32c23bd1b3b8e7d2ef69a3c8251794ce6773201efabecec66f558bc34e404a7d"
+      },
+      {
+        "path": "scripts/local_llm_cli.py",
+        "source_path": "skills/local-delegate/scripts/local_llm_cli.py",
+        "size": 6060,
+        "sha256": "de79e032e6d12e0ba94e58b7319fee84b772870ff9b012c438527174332d9f89"
+      },
+      {
+        "path": "scripts/local_llm_compare.py",
+        "source_path": "skills/local-delegate/scripts/local_llm_compare.py",
+        "size": 10119,
+        "sha256": "ded8d298788cde0b0c59fe638e9a27b08310f7c42146c99905ebdea47406abff"
+      },
+      {
+        "path": "scripts/local_llm_cost.py",
+        "source_path": "skills/local-delegate/scripts/local_llm_cost.py",
+        "size": 8500,
+        "sha256": "d28a7f38abc23d4a58cc8b5d42233e9f29257fcba7b791f73e17dfb8de3b6851"
+      },
+      {
+        "path": "scripts/local_llm_endpoints.py",
+        "source_path": "skills/local-delegate/scripts/local_llm_endpoints.py",
+        "size": 5272,
+        "sha256": "37be40bda98be100426e2bf6bd431046b89be4fcbbbf0bf1298bd4328bb380e1"
+      },
+      {
+        "path": "scripts/local_llm_route.py",
+        "source_path": "skills/local-delegate/scripts/local_llm_route.py",
+        "size": 5819,
+        "sha256": "55d8159916390b22889b05458f2a14e53a7bceab268d0f18c3c0ac1dce6c7fe0"
+      }
+    ]
+  },
+  "local-inference-kaizen": {
+    "schema_version": 1,
+    "ref": {
+      "id": "local-inference-kaizen",
+      "source": "https://github.com/agent-skills-exchange/agent-tool-selection",
+      "revision": "0e8f36add8fa29bc10cb6734d03e1610833a3c89",
+      "path": "skills/local-inference-kaizen",
+      "package_sha256": "fa4c283062c1b5114772b9637793e248c1107bf9a3b0888f0f9988dc2e2acfba"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/local-inference-kaizen/SKILL.md",
+        "size": 2071,
+        "sha256": "3966f075def7950d9b580284dd17c6d730dfcceba9d1f4b917a664417e16e0a2"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/local-inference-kaizen/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      }
+    ]
+  },
+  "preferred-tools": {
+    "schema_version": 1,
+    "ref": {
+      "id": "preferred-tools",
+      "source": "https://github.com/agent-skills-exchange/agent-tool-selection",
+      "revision": "0e8f36add8fa29bc10cb6734d03e1610833a3c89",
+      "path": "skills/preferred-tools",
+      "package_sha256": "e7d99aad99a6026b757910cb47d280156e47930883a75370c4132654ab03f065"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/preferred-tools/SKILL.md",
+        "size": 2323,
+        "sha256": "a076d9b810cd16fb057cafcdc5a34d1f8ba9a3b45571715ab7cea8b28b1797b9"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/preferred-tools/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "examples/catalogue.md",
+        "source_path": "skills/preferred-tools/examples/catalogue.md",
+        "size": 939,
+        "sha256": "d08b383794ffdad93b57dc70e215e6014128db026900f3d1b9e7b0f47da6bc7e"
+      }
+    ]
+  },
+  "action-risk-colour": {
+    "schema_version": 1,
+    "ref": {
+      "id": "action-risk-colour",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/action-risk-colour",
+      "package_sha256": "cd776a69b3a22d8b1ab97482a0b279df5b2fd730786cf05926ceebff624f66f3"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/action-risk-colour/SKILL.md",
+        "size": 3076,
+        "sha256": "e3f08caab74245003a27192db866ad99d536a65429a4b2f103216768113de60c"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/action-risk-colour/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/action-risk-colour/reference.md",
+        "size": 1487,
+        "sha256": "dbecd152f502a06740dc90c74988cff5c49d84656a01b5b3a38403872bb936fd"
+      }
+    ]
+  },
+  "agent-collaboration": {
+    "schema_version": 1,
+    "ref": {
+      "id": "agent-collaboration",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/agent-collaboration",
+      "package_sha256": "38d903e4a7e38f8034b1d47a27dcff21756f911743f71ccb3578b6bd36be55a8"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/agent-collaboration/SKILL.md",
+        "size": 4955,
+        "sha256": "5409a864a15e2661a5a94a4aa03f9c842dd03c153d65d7233ef4a92edc7d005e"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/agent-collaboration/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "discovery.md",
+        "source_path": "skills/agent-collaboration/discovery.md",
+        "size": 1237,
+        "sha256": "37dc8c195c5b79c057b5df784c1284e7b72377164b72d7a1ff6e9ce8fe46200f"
+      },
+      {
+        "path": "handoff.md",
+        "source_path": "skills/agent-collaboration/handoff.md",
+        "size": 1343,
+        "sha256": "33f3ce71b935dd74b65aafe3283133f888e3781962d33c06f8c3bce4c10d5c86"
+      },
+      {
+        "path": "integration-review.md",
+        "source_path": "skills/agent-collaboration/integration-review.md",
+        "size": 3463,
+        "sha256": "7af84d65aab04780cc0c1f0afa689744d0128433625f0f513d38984aa1c5785a"
+      },
+      {
+        "path": "lane-check.md",
+        "source_path": "skills/agent-collaboration/lane-check.md",
+        "size": 2613,
+        "sha256": "78000e35d065a5c30dcf597f87724c1a8c6ff831c699eb4b90d14ef110b4f821"
+      },
+      {
+        "path": "recovery.md",
+        "source_path": "skills/agent-collaboration/recovery.md",
+        "size": 2383,
+        "sha256": "8c091e91066fd3b6127840c867b4182e46ed5f1ae86eac8df8c73d1812e0b793"
+      },
+      {
+        "path": "retirement.md",
+        "source_path": "skills/agent-collaboration/retirement.md",
+        "size": 1814,
+        "sha256": "d3ba2f58026f17e2d80970dec72278e88f1689f5f1949c46c7aa2de184e17da2"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/agent-collaboration/setup.md",
+        "size": 2364,
+        "sha256": "90c30437f7ded596211c2a6975644897bea5c5502d0e69b60525d0a690626779"
+      }
+    ]
+  },
+  "anticipate-delivery": {
+    "schema_version": 1,
+    "ref": {
+      "id": "anticipate-delivery",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/anticipate-delivery",
+      "package_sha256": "d75dffc48ebfc1042211684e6d2282ca4c0d4c0028d97d7b3ed9d96f8a7cddf8"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/anticipate-delivery/SKILL.md",
+        "size": 8408,
+        "sha256": "2b787704086779421f2fb99198f1d642f393fb8cb82298500dce48e3de2610d5"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/anticipate-delivery/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      }
+    ]
+  },
+  "ask-multiple-choice": {
+    "schema_version": 1,
+    "ref": {
+      "id": "ask-multiple-choice",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/ask-multiple-choice",
+      "package_sha256": "59d0cbecb254161bbe154872a6e611dfba074259162374b7ba51c04387c11193"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/ask-multiple-choice/SKILL.md",
+        "size": 4086,
+        "sha256": "bcd1d340b13961589809494174cff34b6dd12d28f36b97590ab1a38aacb5157a"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/ask-multiple-choice/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/ask-multiple-choice/reference.md",
+        "size": 1750,
+        "sha256": "c8716806f1793b14803e5284d284f03df4ef9cd3ef0e54c685938fc3ba7aebe6"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/ask-multiple-choice/setup.md",
+        "size": 1023,
+        "sha256": "15d1663b8c081bfce8a83771e8fd9c7d4fee3f7b9290aeb62a2bbe1934b96110"
+      }
+    ]
+  },
+  "experience-aware-collaboration": {
+    "schema_version": 1,
+    "ref": {
+      "id": "experience-aware-collaboration",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/experience-aware-collaboration",
+      "package_sha256": "8d4a18b13cd379a7215fb810d38da4b45b0a9bca48c2f721ec740577fd8dcd16"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/experience-aware-collaboration/SKILL.md",
+        "size": 5117,
+        "sha256": "9b71c25ac0fa38494e9e48fa311413cae7ff1ec6864d580796513f7141d02ee4"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/experience-aware-collaboration/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/experience-aware-collaboration/reference.md",
+        "size": 4273,
+        "sha256": "f0178c5cac5e98008c1db25cfec70daac006d6e0d8f7bb59a5fd5b90192ab504"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/experience-aware-collaboration/setup.md",
+        "size": 1713,
+        "sha256": "5cf8dc9b4ebe21205681b35f8cf874dbacbc7e7dfb578c4347659cd330b58600"
+      },
+      {
+        "path": "templates/brief.md",
+        "source_path": "skills/experience-aware-collaboration/templates/brief.md",
+        "size": 1237,
+        "sha256": "a644822626e01d835135ec66886bf772c171834809a08784d2683bf54b3f5bf9"
+      }
+    ]
+  },
+  "github-pr-submission": {
+    "schema_version": 1,
+    "ref": {
+      "id": "github-pr-submission",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/github-pr-submission",
+      "package_sha256": "4f662b0c13a9a073298f3265eefa6ebd4d22e77e9438908644c23adc5f5225c6"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/github-pr-submission/SKILL.md",
+        "size": 4483,
+        "sha256": "d8d13fe7e7182ae9f11f2b28d0c86bb9514686cefe7da42f60e3428fa163ca41"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/github-pr-submission/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/github-pr-submission/reference.md",
+        "size": 3911,
+        "sha256": "ce2ffef9edd382698ec2e646119b0bffc84ebd6cb8dc2e1613266a8abdd81e2a"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/github-pr-submission/setup.md",
+        "size": 1175,
+        "sha256": "b53600595a398d5dc644a775408d248eb31cf60f112af2d519bf4bc6a77e5280"
+      }
+    ]
+  },
+  "karma-feedback": {
+    "schema_version": 1,
+    "ref": {
+      "id": "karma-feedback",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/karma-feedback",
+      "package_sha256": "21e18cb5d11d68f29f470ce606e4487aebdb24a657212d3409f89b107462cefb"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/karma-feedback/SKILL.md",
+        "size": 3008,
+        "sha256": "3c620b76e6b967554b498536c6dad743c1fd94d3b78cbfcb4baec164612d7d97"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/karma-feedback/dependencies.json",
+        "size": 1350,
+        "sha256": "64c97221272f5d53f9ef0c09ddfd805002603d8df1b10809dc08cea31f504871"
+      },
+      {
+        "path": "scripts/karma.py",
+        "source_path": "skills/karma-feedback/scripts/karma.py",
+        "size": 5828,
+        "sha256": "a12d534911705e6e3b4195a7c38b55a571566b041e282b45f54b71b499f909bc"
+      },
+      {
+        "path": "scripts/test_karma.py",
+        "source_path": "skills/karma-feedback/scripts/test_karma.py",
+        "size": 6267,
+        "sha256": "5ca7be243fa2543eeead0f8c02e7af8dc8926d8308ab455ba54bcffb3353c024"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/karma-feedback/setup.md",
+        "size": 2750,
+        "sha256": "d9f338acf9d4b5e1029501e75af914797b755f3a18fdb7e1e6c3b145e6677518"
+      }
+    ]
+  },
+  "kyosei": {
+    "schema_version": 1,
+    "ref": {
+      "id": "kyosei",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/kyosei",
+      "package_sha256": "c6441b91dcfb0a11cc7b056e041019e084ac831e2ab7a9a31213e749d474e1fe"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/kyosei/SKILL.md",
+        "size": 1842,
+        "sha256": "c2843ac15254234d25d0b7bf164c4d304ff5186c372a36e9a2c2caf2a5071563"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/kyosei/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      }
+    ]
+  },
+  "muda-jidoka": {
+    "schema_version": 1,
+    "ref": {
+      "id": "muda-jidoka",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/muda-jidoka",
+      "package_sha256": "212f37c1d371b924d3b8be9edfdf069cbd53aeeb7e29fa493a74d1c97709fc53"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/muda-jidoka/SKILL.md",
+        "size": 2112,
+        "sha256": "f1905e5afa645960ac812a4d9c4166145f2d7a78353a495de4fe92f4e94aa4e2"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/muda-jidoka/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/muda-jidoka/reference.md",
+        "size": 1660,
+        "sha256": "d4356dbaf29c405615a9d0ac306d04edbb1e1da3a22f037e9d864412bf985277"
+      }
+    ]
+  },
+  "parallel-agent-lanes": {
+    "schema_version": 1,
+    "ref": {
+      "id": "parallel-agent-lanes",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/parallel-agent-lanes",
+      "package_sha256": "2b8ea12f8cf7d51e85d92181d0d0df35b302e313d22ebef29c6bce0b6e336729"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/parallel-agent-lanes/SKILL.md",
+        "size": 3638,
+        "sha256": "9eb2590fd6c6ccab886ca22c409914a37f3aa2c9f05be9b46d1757408a1fb7d2"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/parallel-agent-lanes/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/parallel-agent-lanes/reference.md",
+        "size": 3365,
+        "sha256": "8814f8c64a2a7e9465ffd190697ab72f75bf394b614ab0a3e247b95c8bb2729a"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/parallel-agent-lanes/setup.md",
+        "size": 1596,
+        "sha256": "96178c17f0abd06d0ae2a5a2c48bea19117b8c8dad640de64f1958abc6c5a487"
+      },
+      {
+        "path": "templates.md",
+        "source_path": "skills/parallel-agent-lanes/templates.md",
+        "size": 1580,
+        "sha256": "488003749887bd60e1e8a952d00e42c3f87e2b4bd916ac7d090040fa7c996d60"
+      }
+    ]
+  },
+  "poka-yoke": {
+    "schema_version": 1,
+    "ref": {
+      "id": "poka-yoke",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/poka-yoke",
+      "package_sha256": "4f361cb98572e1e87e8aab4bfa68a1ab23e703a8399d38c6e49a59d010b6d94d"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/poka-yoke/SKILL.md",
+        "size": 7389,
+        "sha256": "f4b849a3ed944b5755521226f33946a5e1c531bf8565c9da65bdd0bcd9a86391"
+      },
+      {
+        "path": "android-validation.md",
+        "source_path": "skills/poka-yoke/android-validation.md",
+        "size": 2338,
+        "sha256": "bf03799faf26eda661a30c6a9dd18c4c5ac398759b5e5b671f66101ba4f67121"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/poka-yoke/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      }
+    ]
+  },
+  "preloop": {
+    "schema_version": 1,
+    "ref": {
+      "id": "preloop",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/preloop",
+      "package_sha256": "14586dd376eef208862ba9d2b58ae23fe910494e7c3d4b2fae2d34b7c5b2af3b"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/preloop/SKILL.md",
+        "size": 4873,
+        "sha256": "9492f09d66a62666aad92dad70c9b984cd7c518294042b37ed787a445a4a9eda"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/preloop/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "native.md",
+        "source_path": "skills/preloop/native.md",
+        "size": 2871,
+        "sha256": "cdce1f4ca391adcebd1d9618a2036678a8f0aa1aa2a0f98221b152ddad494448"
+      },
+      {
+        "path": "recovery.md",
+        "source_path": "skills/preloop/recovery.md",
+        "size": 4297,
+        "sha256": "a4887d176181c878e3d358929861b417e5d6a1f9476ea02fe35e79bbf60eea62"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/preloop/setup.md",
+        "size": 1508,
+        "sha256": "719375af4e4202e9ee3d501d91183f67152c9e59b66f922091b1d25e53523e5c"
+      }
+    ]
+  },
+  "project-management": {
+    "schema_version": 1,
+    "ref": {
+      "id": "project-management",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/project-management",
+      "package_sha256": "36fb598b8bd1943f5f9714e0f6af9e3f612d6b764a698238073b7413f3d097ff"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/project-management/SKILL.md",
+        "size": 8418,
+        "sha256": "0eeca7722a517a06e3826705c25b55a2b439d4f34e911c3096c285f6130d6cf6"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/project-management/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "references/estimation-and-resourcing.md",
+        "source_path": "skills/project-management/references/estimation-and-resourcing.md",
+        "size": 5396,
+        "sha256": "0e460071817a7cd07e84ca0f3c6bf4119498193124a5df5ca3bbbf4b77984c90"
+      },
+      {
+        "path": "references/requirements-and-scope.md",
+        "source_path": "skills/project-management/references/requirements-and-scope.md",
+        "size": 4131,
+        "sha256": "8aca1cde0584e6911563e8a5361692e80831d89574d40e68ceda7e888ffab472"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/project-management/setup.md",
+        "size": 1419,
+        "sha256": "75b0c680892c03cd22d54536157114875db2e35e82ced48cc2c98767e3427be0"
+      },
+      {
+        "path": "status.md",
+        "source_path": "skills/project-management/status.md",
+        "size": 3042,
+        "sha256": "f60660501c1302bc95202521b815bb994b20422b9dbbae878dd81fb5fe8ee262"
+      },
+      {
+        "path": "templates/delivery-ledger.csv",
+        "source_path": "skills/project-management/templates/delivery-ledger.csv",
+        "size": 430,
+        "sha256": "b5309b7cf9cee21c0c02fa5e175e32a629573e28bb68c3fed4f386a2611fb6e7"
+      },
+      {
+        "path": "templates/issue.md",
+        "source_path": "skills/project-management/templates/issue.md",
+        "size": 1994,
+        "sha256": "cfad91b6801d8f4a70ad4ebfe744dafadf4ebc9a3662750c801a1ad8aeff6d92"
+      }
+    ]
+  },
+  "respect-for-people": {
+    "schema_version": 1,
+    "ref": {
+      "id": "respect-for-people",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/respect-for-people",
+      "package_sha256": "2e86f2aeb8554fd0aaef21f2fc45f7cb184aa23be3bdc82039499eef4e72da92"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/respect-for-people/SKILL.md",
+        "size": 2136,
+        "sha256": "7365d4c8981892fca5b8b4a25848af6c77ef64df69bf1d60ec47dbd943c1ec7c"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/respect-for-people/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/respect-for-people/reference.md",
+        "size": 1238,
+        "sha256": "d91f261ec8958c4bc19311f11be6aba3b241565a9809e181fc9058df771a40c4"
+      }
+    ]
+  },
+  "review": {
+    "schema_version": 1,
+    "ref": {
+      "id": "review",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/review",
+      "package_sha256": "805edb20cfd6523c971e5969cfa41fcedb31b312f71f6cd0ab49ecf21583265b"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/review/SKILL.md",
+        "size": 4550,
+        "sha256": "b5bbbad38e9e2f30bb6dede7af7f2b8f596a54b7c88087fe067689c576e009d4"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/review/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/review/reference.md",
+        "size": 2597,
+        "sha256": "5a0d889e2e33244d333d6c1b31e8edcfd5cbcc4c40f7980e409d739339ccf1ae"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/review/setup.md",
+        "size": 1234,
+        "sha256": "9b34a530419d06d391289016ad245fb0bc8c2f4fbac38278eabd86d47732acb1"
+      }
+    ]
+  },
+  "shoshin-known-unknowns": {
+    "schema_version": 1,
+    "ref": {
+      "id": "shoshin-known-unknowns",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/shoshin-known-unknowns",
+      "package_sha256": "297ee21bad7dab87921895b60fcc9a8fb8abe5e1a955c85e04d7d27949cfb762"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/shoshin-known-unknowns/SKILL.md",
+        "size": 1643,
+        "sha256": "a87ec6e7e65fb247403f7e07224858c8b3ea5fdb6799f6c26250b59bf1363656"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/shoshin-known-unknowns/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/shoshin-known-unknowns/reference.md",
+        "size": 1478,
+        "sha256": "b0611f5c19b6d27baea2de75897718d4182365830d35225f9b5a93f249146e03"
+      }
+    ]
+  },
+  "skill-authoring": {
+    "schema_version": 1,
+    "ref": {
+      "id": "skill-authoring",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/skill-authoring",
+      "package_sha256": "24ec77dd28cea2a69916752458ab7981ed2f07d43df296499de30af60b460d56"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/skill-authoring/SKILL.md",
+        "size": 6274,
+        "sha256": "33138bf0b11a2037c6c4fd3db8a49ed8babe8bd12e348de58ad2fad2ce7a0c99"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/skill-authoring/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/skill-authoring/reference.md",
+        "size": 5165,
+        "sha256": "442789977548004f9642078b8577e4b280cb51648df0af57994e748b588f2fa6"
+      },
+      {
+        "path": "setup.md",
+        "source_path": "skills/skill-authoring/setup.md",
+        "size": 1947,
+        "sha256": "0400b1285126a11aaa660188b7dfb69c0245cb412833a2d9c55e0314c49838ba"
+      },
+      {
+        "path": "templates/skill.md",
+        "source_path": "skills/skill-authoring/templates/skill.md",
+        "size": 1299,
+        "sha256": "0265733bf3d0cc5c23d0b93abb53995167ed8854b63b4456caae0d291c0bd008"
+      }
+    ]
+  },
+  "toyota-way-practices": {
+    "schema_version": 1,
+    "ref": {
+      "id": "toyota-way-practices",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/toyota-way-practices",
+      "package_sha256": "c5f8391dee1c3132de1e2dff5c138d9e17ac45c35b46a1efebc9ce88f979b742"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/toyota-way-practices/SKILL.md",
+        "size": 2250,
+        "sha256": "1cbdd7a93ec29a91201e5f475bbcf46770f3a873a3395c54df9396d45eb6e453"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/toyota-way-practices/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "physical-context.md",
+        "source_path": "skills/toyota-way-practices/physical-context.md",
+        "size": 2591,
+        "sha256": "56f94d4fb4f193a0bf81f14131f5cc9acecc66c1d0747cde84a51c9402686350"
+      }
+    ]
+  },
+  "working-patterns": {
+    "schema_version": 1,
+    "ref": {
+      "id": "working-patterns",
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288",
+      "path": "skills/working-patterns",
+      "package_sha256": "7a1c66fcf12c6b02955a54cfa7f3a0b145a9c8a5b6758c3b3bfedd1b1c549747"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/working-patterns/SKILL.md",
+        "size": 5361,
+        "sha256": "45e29724de78393bba90a3e815590f667f28e9ba523a1f46bb731489f1bcbfab"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/working-patterns/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      },
+      {
+        "path": "templates.md",
+        "source_path": "skills/working-patterns/templates.md",
+        "size": 1057,
+        "sha256": "bb59d968eee9a0c44820c62c06e2ed8ce637fcf91ca0e0600e03b51a4be0aa92"
+      }
+    ]
+  },
+  "audience-aware-communication": {
+    "schema_version": 1,
+    "ref": {
+      "id": "audience-aware-communication",
+      "source": "https://github.com/agent-skills-exchange/audience-aware-communication",
+      "revision": "60b4a0cbd503c8eb9b6059a778ccd10e38221af7",
+      "path": "skills/audience-aware-communication",
+      "package_sha256": "804ae2bbad9104830bcd723eb727cd2fcf0d8e852d2c7da7665e789333c99463"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/audience-aware-communication/SKILL.md",
+        "size": 3144,
+        "sha256": "cd3c3214b0f211f20250411ab34e597a469917d1293156ebc0b4a46b91e0ca81"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/audience-aware-communication/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      }
+    ]
+  },
+  "communication-review": {
+    "schema_version": 1,
+    "ref": {
+      "id": "communication-review",
+      "source": "https://github.com/agent-skills-exchange/audience-aware-communication",
+      "revision": "60b4a0cbd503c8eb9b6059a778ccd10e38221af7",
+      "path": "skills/communication-review",
+      "package_sha256": "7e6b50471be2db2449f7dd370d3c6992ab554548dd805f5686d55c9e3408f6ec"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/communication-review/SKILL.md",
+        "size": 2436,
+        "sha256": "70727fed701328fae059e7627e7cc8a36ea76234d7b79587514bf61e6a5cfcb0"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/communication-review/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      }
+    ]
+  },
+  "journalistic-editing": {
+    "schema_version": 1,
+    "ref": {
+      "id": "journalistic-editing",
+      "source": "https://github.com/agent-skills-exchange/audience-aware-communication",
+      "revision": "60b4a0cbd503c8eb9b6059a778ccd10e38221af7",
+      "path": "skills/journalistic-editing",
+      "package_sha256": "b8a08fe84649a622ddc04afe368938c0d03609ceadc7bc26e1b38375e16f78a2"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/journalistic-editing/SKILL.md",
+        "size": 2938,
+        "sha256": "80857700f1a7d542dfd8c3dd8f8c8e8c8cb107970c845829dd7968957a7ef3e4"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/journalistic-editing/dependencies.json",
+        "size": 539,
+        "sha256": "6e07598acf5b2df18d64246f60b13c3a47851d2c7c5be9118a417efccb86ea70"
+      }
+    ]
+  },
+  "people-aware-comms": {
+    "schema_version": 1,
+    "ref": {
+      "id": "people-aware-comms",
+      "source": "https://github.com/agent-skills-exchange/audience-aware-communication",
+      "revision": "60b4a0cbd503c8eb9b6059a778ccd10e38221af7",
+      "path": "skills/people-aware-comms",
+      "package_sha256": "ef9945767b67100e24ecc005a764aadfdedd1acc56f5ef948dcb956afe368cdb"
+    },
+    "files": [
+      {
+        "path": "SKILL.md",
+        "source_path": "skills/people-aware-comms/SKILL.md",
+        "size": 3644,
+        "sha256": "c50d97158d554313905c7ed764cc3368665d27d991c35f445f5c4b56d605dbee"
+      },
+      {
+        "path": "dependencies.json",
+        "source_path": "skills/people-aware-comms/dependencies.json",
+        "size": 1390,
+        "sha256": "02d2573f5aa307d1c86da7111797b4a761569eca1862a8336a080c6d15af66b4"
+      },
+      {
+        "path": "reference.md",
+        "source_path": "skills/people-aware-comms/reference.md",
+        "size": 3375,
+        "sha256": "4c6b2e6dd5c4496a04a93ba5817abba2f745f3803082483690b7a1f999166122"
+      },
+      {
+        "path": "scripts/exact_directory.py",
+        "source_path": "skills/people-aware-comms/scripts/exact_directory.py",
+        "size": 3052,
+        "sha256": "6679680c3b055f85b8cfbba877a468eae94d1b93e81c8588cc8122acd1ea6984"
+      }
+    ]
+  }
+}
