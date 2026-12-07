@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "release": "marketplace-2026.12.07",
+  "core_implementation_revision": "d2aa6729962df0bd21eed4eed4dce8b46567ed6e",
+  "activation_approved": false,
+  "collections": [
+    {
+      "source": "https://github.com/agent-skills-exchange/agent-communication-workflows",
+      "revision": "7cdecb62c38c3d439e09ae204fe41668ea84155c"
+    },
+    {
+      "source": "https://github.com/agent-skills-exchange/agent-diagnostics",
+      "revision": "ad8555f64ab102ac8b6249bd05df1cd31ae158cc"
+    },
+    {
+      "source": "https://github.com/agent-skills-exchange/agent-document-conversion",
+      "revision": "11dfd63532eac613c315939cb788c0f086782f79"
+    },
+    {
+      "source": "https://github.com/agent-skills-exchange/agent-enclosure-workflow",
+      "revision": "fa2f874795c9a577b35df8ab3336d9b26733314b"
+    },
+    {
+      "source": "https://github.com/agent-skills-exchange/agent-engineering-workflows",
+      "revision": "8fb0049d8c9d1a69450504498563f136578ff979"
+    },
+    {
+      "source": "https://github.com/agent-skills-exchange/agent-host-operations",
+      "revision": "e7db7696e62eff7b0de1e1cd095ea6d8cca4babd"
+    },
+    {
+      "source": "https://github.com/agent-skills-exchange/agent-media-workflows",
+      "revision": "5147e48d5fb30bf0b99e9c6ce68c5c15a35ad2f2"
+    },
+    {
+      "source": "https://github.com/agent-skills-exchange/agent-specification-practices",
+      "revision": "06c0ffb867b52b2b4d2e98b22fc5f940eb845384"
+    },
+    {
+      "source": "https://github.com/agent-skills-exchange/agent-tool-selection",
+      "revision": "0e8f36add8fa29bc10cb6734d03e1610833a3c89"
+    },
+    {
+      "source": "https://github.com/agent-skills-exchange/agent-working-practices",
+      "revision": "6ad9fce712303e7f89e15b45372989f050123288"
+    },
+    {
+      "source": "https://github.com/agent-skills-exchange/audience-aware-communication",
+      "revision": "60b4a0cbd503c8eb9b6059a778ccd10e38221af7"
+    }
+  ],
+  "qualified_artifacts": {
+    "package-catalog.json": "d8f47aeb307d32065981e5576e65fed5c3c679311b15a2162771392439c0d37c",
+    "package-locks.json": "0391e08301d42cae40677096f58efc1b5adffe208721234c93003c7de096503b"
+  },
+  "support": "Source catalogue and dependency planning; not turnkey installation, scanner admission or live service/headless qualification."
+}
