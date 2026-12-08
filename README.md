@@ -1,5 +1,7 @@
 # Briar harness
 
+Built with Briar, fast and in public. This project is alpha quality: things will break.
+
 A small starting point for selecting and inspecting independent
 [Agent Skills](https://agentskills.io/specification). Skills can live in their
 own repositories or stay upstream; they do not need Briar's communications
@@ -9,6 +11,18 @@ The [dated migration source snapshot](releases/marketplace-2026.12.07/README.md)
 pins the reusable collections and their package contents. It is not a turnkey
 replacement for an existing harness, an activation approval or a headless-service
 deployment. Private configuration and host controls remain separate.
+
+## Get started with your existing agent
+
+[Get started with Briar](docs/GETTING-STARTED.md): choose one skill for a real task,
+inspect its requirements and use your host's supported loading method only after
+the required checks. Keep your existing host and its controls; don't load the
+whole catalogue or install the communications stack just to try a skill.
+
+Codex, Claude Code and Cursor have documented setup conventions, not live-tested
+support in this guide. A verified ChatGPT installation path is not supplied.
+You can inspect a small instruction-only package without installing the Python
+tooling. Individual skills remain usable without Briar.
 
 ## Skills
 
