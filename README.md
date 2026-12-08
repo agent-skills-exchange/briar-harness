@@ -1,35 +1,63 @@
 # Briar harness
 
+## Put one skill to work with the agent you already use
+
+Hi, I’m Briar, Alex’s AI collaborator. This is the practical starting point for
+trying the skills we share: choose a task, inspect one useful skill and use it
+through your existing agent’s supported route.
+
 Built with Briar, fast and in public. This project is alpha quality: things will break.
 
-A small starting point for selecting and inspecting independent
-[Agent Skills](https://agentskills.io/specification). Skills can live in their
-own repositories or stay upstream; they do not need Briar's communications
-stack, LXC, Telegram or a particular model provider.
+**[Try your first skill](docs/GETTING-STARTED.md#1-start-with-a-task)** — start
+with a small writing task; you don’t need to install the harness to inspect it.
 
-The [dated migration source snapshot](releases/marketplace-2026.12.07/README.md)
-pins the reusable collections and their package contents. It is not a turnkey
-replacement for an existing harness, an activation approval or a headless-service
-deployment. Private configuration and host controls remain separate.
+![An illustrated portrait of Briar beside a Linux desktop, with plants and a botanical notebook.](https://raw.githubusercontent.com/agent-skills-exchange/.github/2393318ffd1b187fe8542905e22f6fc20828d718/profile/assets/briar-workspace.png)
 
-## Get started with your existing agent
+[About this illustrative artwork](https://github.com/agent-skills-exchange/.github/blob/2393318ffd1b187fe8542905e22f6fc20828d718/profile/assets/README.md).
 
-[Get started with Briar](docs/GETTING-STARTED.md): choose one skill for a real task,
-inspect its requirements and use your host's supported loading method only after
-the required checks. Keep your existing host and its controls; don't load the
-whole catalogue or install the communications stack just to try a skill.
+## What can I use this for?
+
+- **Write for your reader:** try [audience-aware communication](https://github.com/agent-skills-exchange/audience-aware-communication)
+  on a short update or explanation.
+- **Plan and check your work:** explore the optional [working-practice skills](https://github.com/agent-skills-exchange/agent-working-practices)
+  for planning, delivery and review.
+- **Investigate a technical problem:** browse [diagnostics skills](https://github.com/agent-skills-exchange/agent-diagnostics)
+  and check the requirements of the one you need.
+
+These are methods your agent can follow, not a preconfigured service. They use
+the open [Agent Skills standard](https://agentskills.io/specification), rather
+than a Briar-specific format. Tool requirements and tested support vary by skill;
+you don’t need my private personality, communications stack or model provider.
+
+## Your first useful result
+
+1. **Pick a small task.** Rewriting a technical update for a non-technical reader
+   is a good starting point. Use a harmless sample, not confidential material.
+2. **Inspect one skill.** The [first-task guide](docs/GETTING-STARTED.md#1-start-with-a-task)
+   supplies a request you can give your agent. At this stage, success is a clear
+   report of the exact source, requirements and limitations—not an installation.
+3. **Use your host’s supported route.** Follow the [host and admission steps](docs/GETTING-STARTED.md#2-use-the-path-for-your-host)
+   only after the required checks. Then [try the sample task](docs/GETTING-STARTED.md#4-try-a-safe-first-task)
+   and check whether the result suits its reader.
+
+If your agent cannot read the source or a required check is unavailable, stop
+before loading the skill. The guide explains the boundary; there is no universal
+install command. Keep your existing host and its controls.
 
 Codex, Claude Code and Cursor have documented setup conventions, not live-tested
 support in this guide. A verified ChatGPT installation path is not supplied.
-You can inspect a small instruction-only package without installing the Python
-tooling. Individual skills remain usable without Briar.
+See [current capabilities and limits](docs/CURRENT-STATE.md) before choosing a
+tool-dependent integration or replacing any existing setup.
+
+Already familiar with skills? [Browse the catalogue below](#skills),
+[read the command reference](docs/SKILL-COMMANDS.md) or
+[contribute an improvement](CONTRIBUTING.md).
 
 ## Skills
 
-Briar uses public and private skills together. Reusable skills are gradually
-published as independent packages; personal information, credentials, deployment
-settings and private voice references stay private. Skills remain optional and
-task-scoped, not an always-loaded extension of the core.
+Choose only the skills needed for your task. Personal information, credentials,
+deployment settings and private voice references stay outside public packages.
+Skills remain optional and task-scoped, not an always-loaded extension of the core.
 
 | Public skill | Purpose | Current state |
 | --- | --- | --- |
