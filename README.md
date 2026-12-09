@@ -21,6 +21,9 @@ with a small writing task; you don’t need to install the harness to inspect it
   on a short update or explanation.
 - **Plan and check your work:** explore the optional [working-practice skills](https://github.com/agent-skills-exchange/agent-working-practices)
   for planning, delivery and review.
+- **Handle a recurring job or a fixed read-only sequence:** use the
+  [workflow-skill guide](docs/WORKFLOW-SKILLS.md) to distinguish saved-plan design
+  from guarded file comparison, and check whether your reviewed revision includes it.
 - **Investigate a technical problem:** browse [diagnostics skills](https://github.com/agent-skills-exchange/agent-diagnostics)
   and check the requirements of the one you need.
 
