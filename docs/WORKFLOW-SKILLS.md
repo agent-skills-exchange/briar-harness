@@ -7,6 +7,12 @@ including the existing catalogue pin, may not contain them. Inspect an accepted
 immutable revision containing the complete skill before activation. A candidate
 PR or this guide alone is not delivery, static admission or host installation.
 
+Both skills were first published together at immutable revision
+[`71773e3f76b75ad2997b8b6dc7586ba78ccca587`](https://github.com/agent-skills-exchange/agent-working-practices/tree/71773e3f76b75ad2997b8b6dc7586ba78ccca587).
+Use that revision, or a later separately accepted revision, as the source for
+the inspection below. Publication alone does not clear a static finding or
+activate either skill in your host.
+
 | What you want to do | Skill and directory | Requirements and boundary |
 | --- | --- | --- |
 | Design or correct a recurring workflow | `saved-workflows`, `skills/saved-workflows` | Instruction-only guidance for validated saved plans, typed unknowns, idempotency, traceable writes and live gates. No scheduler, executor, network or credentials. |
